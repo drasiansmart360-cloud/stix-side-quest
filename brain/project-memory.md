@@ -1,0 +1,31 @@
+# Project memory: everything we did (auto-loaded every session)
+
+Compact record of the whole project so far. Full word-for-word chat: `Sessions/2026-11-07 to 11-09 Full cloud chat transcript.md`. Update this file at the end of every session (add to the timeline, update "Where we are now").
+
+## Where we are now (update every session)
+- **Channel live and set up:** StixSideQuest · @StixSideQuest · ID `UC0TJx-hQfy2fKQpYN7E5rgQ`. Done: profile pic, banner, About text, keywords, US/English, not made for kids, phone verified, 2-Step, contact email.
+- **Left on the channel:** ID/video verification (for Test & Compare), upload defaults.
+- **Laptop (ASUS ROG Strix G16, Windows):** steps 1–3 ✔ (11-08): Node 26, Git 2.56, Python 3.12 (use `py`; the `python`/`python3` aliases open the MS Store), Playwright + Chromium installed at the project root (`package.json`), `.gitignore` (node_modules, *.zip), test render of EP02–EP10 thumbnails OK. Johnny's remaining checklist: [[08 Remaining setup]]; he'll say "setup done". Left: step 4 (private GitHub repo `stix-side-quest` + Obsidian Git, custom base path "Stix Side Quest", 10-min auto backup). **Don't publish anything until steps 1–4 are done.**
+- **Next after setup:** step 6, Johnny records 1–3 min on his Tonor mic → `voice/johnny-sample.wav` → set up Chatterbox (free voice clone) → build EP01 in Remotion → launch (target was Thu 12 Nov; shift dates if needed).
+- **To add on the laptop:** `permissions.allow` entry `mcp__Composio_for_you__COMPOSIO_MULTI_EXECUTE_TOOL` in `.claude/settings.json` (Johnny asked to always allow it; keep the hooks).
+
+## Timeline
+- **11-07** Johnny asked for an animated (2D, 3D when it fits) faceless channel: 1 long-form every 2 days (8+ min) + 2 Shorts/day, monetized, about $4K/month. Asked for a "Claude YouTube Management Team", 3 test thumbnails per video, a dashboard, his own voice (youtube.com/mrjohnnybaby), and research on what made animated channels succeed.
+- Researched YPP: from **1 Feb 2027** new channels need 1,000 subs + **8,000** watch hrs/365d or **20M** Shorts views/90d. Big risk: the **inauthentic content** policy (mass-produced/templated content). Test & Compare = up to 3 thumbnails/titles, judged on watch time share.
+- First concept "Stick to the Budget" (paycheck-to-paycheck stories); the handle was taken, so we switched niche.
+- Higgsfield image generation needed a paid plan → all art is **coded** (SVG → PNG via Playwright). Mascot **Stix**: stickman with a gold-coin head and a "!" quest marker.
+- **11-08** Johnny picked niche **A: Stix Side Quest**, side hustles & money moves with real math, game-framed (Level 0 / Side Quest / Boss Fight / What If You…). Audience US 13–30 (core 18–30).
+- Johnny's answers (48 questions): story not info-dump; "you" POV or named characters (Marcus OK); Stix has short voice lines filling dead space; lots of SFX but balanced; mixed beautiful caption fonts; $0 tools; free copyright-safe music only; weekly script approval; he publishes first; Central time; 2 Shorts/day (1 standalone + 1 cliffhanger preview of the long-form).
+- Thumbnails v2 from Johnny's pasted spec (one focal point, ≤3 words, extreme emotion, bottom-right clear). His favorite: **A "$60K / STILL BROKE?"**.
+- Wrote **EP01** (Level 0, broke on $60K), **EP02** (DoorDash weekends, about $9.55/hr real), **EP03** (minimum payment, 21.3 yrs / $11,287 interest). Beat sheets EP04–EP10, 38 Shorts, 30 thumbnails, all titles/descriptions/tags (`metadata/november-uploads.json`).
+- Johnny's line for EP01 0:40: "you're broker than you realize… you larp your true income."
+- Built **stix-improve** (self-improving loop + audit + session retro), session hooks, style bible, `johnny-profile.md`, mistakes log (16 entries), Obsidian setup (`CLAUDE.md`, `_Home`, `Sessions/`).
+- Johnny created the Gmail + channel, connected YouTube to Claude (Composio). Claude set the About text and keywords.
+- **11-09** Laptop back. Johnny renamed the channel to **StixSideQuest/@StixSideQuest** (option A), uploaded the banner, turned on 2-Step and added the contact email. Asked to always allow Composio multi-execute.
+
+## Key numbers & links
+- Dashboard: https://claude.ai/artifact/MeRGUhckUhgRyY57hgFaod (team, board, log, YPP gauges; Johnny can edit)
+- IRS 2026 mileage rate 72.5¢/mi · SE tax 15.3% on 92.35% of profit · FICO: payment history 35%, amounts owed 30%
+- Posting (CT): long-form 1 pm weekdays / 11 am weekends; Shorts 12 pm + 6:30 pm
+- Voice plan: Chatterbox (MIT, free) on the ROG; Stix = Johnny's voice pitched up; turn on the synthetic-content disclosure for cloned voice
+- Upload tip: if Test & Compare is inconclusive, YouTube keeps the **first** thumbnail uploaded → upload Johnny's favorite first

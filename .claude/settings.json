@@ -1,0 +1,31 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/record_session.py\" 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/.claude/hooks/record_session.py\" 2>/dev/null || py \"$CLAUDE_PROJECT_DIR/.claude/hooks/record_session.py\" 2>/dev/null || true",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/retro_reminder.py\" 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/.claude/hooks/retro_reminder.py\" 2>/dev/null || py \"$CLAUDE_PROJECT_DIR/.claude/hooks/retro_reminder.py\" 2>/dev/null || true",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "mcp__Composio_for_you__COMPOSIO_MULTI_EXECUTE_TOOL"
+    ]
+  }
+}
