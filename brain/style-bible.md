@@ -38,7 +38,9 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - **Narrator = "Voice B":** a Kokoro-82M style blend, **50% am_fenrir + 50% am_adam** (`stix-tools/stix-video/voices/fenrir50_adam50.pt`), speed 0.95, no pitch shift. Generate with `tools/gen_vo_kokoro.py`.
 - Johnny's path to it: rejected his pitched clone ("I do not like this voice AT ALL, it sounds like the voice was just deepened"). Liked Fenrir but "just a bit too high pitched… needs a little more deepness like Adam, but not exactly to how deep his voice is". Picked **B** from the blends.
 - License: Kokoro is Apache 2.0 → free and monetization-safe. Tick "Altered or synthetic content" on uploads.
-- **Stix** stays Johnny's Chatterbox clone pitched up (`gen_vo.py`, who="stix").
+- ~~**Stix** stays Johnny's Chatterbox clone pitched up~~ superseded 2026-11-08 ↓
+- **Stix voice (2026-11-08, Johnny picked lineup "B"):** Johnny: "I want it to sound like a realistic human (non-copyright… monetized) that is experiencing what is happening with realistic human outputs" + "Stix should have a male-like voice". → Johnny's own Chatterbox clone, **no pitch shift**, high emotion (exaggeration 0.95, cfg 0.25, temp 0.85), `gen_vo.py` who="stix". Write Stix lines *acted*, with real reactions in the text ("Ohhh... no. No, no, no.", "Haha!", "Ugh...", "Bro...", "Wait. Wait, wait, wait..."). Lineup file: `previews/stix-voice-lineup.wav` (A Chatterbox default, B Johnny clone ✔, C Kokoro Puck).
+- Dia (Nari Labs, Apache 2.0) could add real gasps/laughs/sighs, but installing it was blocked by the permission check; it needs Johnny's OK.
 - Never ElevenLabs (paid for monetization) and never clone a voice we don't have rights to.
 
 ## Narrator voice history (2026-11-08)
@@ -54,6 +56,10 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
   - Built 11-08 (`Gags2.tsx`): JawDrop (boing), ScratchFreeze "YEP, THAT'S YOU." (record scratch + grayscale freeze), SmokingCalc (fizz), WalletMoths, SweatFlood. EP01 used so far: hook 4 + JawDrop + ScratchFreeze.
   - Ideas next: jaw drops to the floor, piggy bank cracks, sweat flood, brain loading bar, freeze-frame + record scratch "yep, that's you", calculator smoking, wallet moths, receipt unrolling forever.
 - Frequency: about 1 every 20–30 s in long-form and 1–2 per Short (until Johnny says otherwise). Never repeat the same gag twice in one video.
+
+## Background sets change with the words (2026-11-08, Johnny)
+- Johnny: "I want the background scenes to change every so often… keeping it on one same background can be repetitive and boring, build some new scenes… but make sure it correlates to what is being said."
+- Sets in `stix-video/src/components/Sets.tsx`: bedroom (reality / gut-check), dream (fantasy money), taxoffice (taxes / deductions), bank (take-home, interest, balances), office (job / salary), street (car), kitchen (food / delivery). Switch with `SetSwitch` (whip-pan + whoosh) on the line that names the place; about every 5–10 s, never mid-sentence. Add new sets when a topic needs one (gym, mall, phone UI, map…).
 
 ## Emotion color coding (2026-11-08, Johnny)
 - Johnny: "color code scenes where emotion is visually shown on screen (just for example: I am angry -> red is shown on the screen or utilized to depict anger/the emotion felt)."

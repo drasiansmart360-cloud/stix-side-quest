@@ -20,6 +20,10 @@ Lobe: [[Sessions lobe]]
 
 - Johnny: "use the voice that I chose" → **Voice B** (Kokoro 50% Fenrir + 50% Adam). HQ regenerated all narrator lines; this session re-rendered the hook + paycheck previews in Voice B.
 
+- Johnny: background sets should change and match the words → 6 new sets (`Sets.tsx`) + whip-pan `SetSwitch`, wired into the hook and paycheck scenes.
+- Johnny: Stix should sound like a realistic human reacting, male → lineup A/B/C → he picked **"B"** (his own clone, no pitch shift, high emotion). Stix lines rewritten with reactions; h02, p02, p06, m04, m11 regenerated. Previews: `previews/ep01-hook-v2-preview.mp4`, `previews/ep01-paycheck-v2-preview.mp4`.
+- Blocked: installing Dia (real gasps/laughs) was denied by the permission check. Needs Johnny's OK.
+
 ## Open questions
 - None for this scene. Johnny to watch the Voice B previews.
 
