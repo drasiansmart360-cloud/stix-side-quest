@@ -44,6 +44,7 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 
 ## Schedule & process
 - Central time. Long-form every 2 days (1 pm weekdays / 11 am weekends); Shorts 12 pm + 6:30 pm.
+- 2026-11-08 Johnny: "be ready to upload at the times you were scheduled (the most peak hours) starting tomorrow… but just for these startup videos, let me do the final touch or publish it after everything is set up." → For the launch videos, Claude renders, uploads as **Private** with title/description/tags/thumbnail, and lists the publish times. Johnny does the final touch and presses publish.
 - Johnny approves scripts **weekly** until he hands that over. Johnny publishes at first; later Claude may publish.
 - Launch once EP01 + 2 Shorts are ready. Weekly performance recap after launch (YouTube connector).
 - Johnny can edit the dashboard too.
