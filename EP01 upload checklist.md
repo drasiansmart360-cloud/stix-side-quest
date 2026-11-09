@@ -58,3 +58,14 @@ The video shows two dashed boxes there. Line the elements up on top of them:
 ## Open for Johnny
 - Spoken outro says "I'm Johnny" over the AI (Kokoro) narrator. The description now discloses the AI voice; keep the line or change it?
 - Shield math: the spoken line says the card is gone in "about nineteen months"; the shield-first lower third says ≈23 months. The description avoids both numbers. Fine as is?
+
+## Upload status (2026-11-09 17:44 CT)
+- Johnny uploaded all 3 in Studio as Private:
+  - EP01: https://youtu.be/cotgyyMjht4
+  - Short: https://youtube.com/shorts/WS2APu09ztU
+  - Short: https://youtube.com/shorts/5JsvOqf0FsI
+- Filling titles/descriptions/tags/category through the Composio connection is **blocked until the YouTube API quota resets (midnight Pacific = 2 am CT)**: `quotaExceeded` on 11-09 evening.
+- Next: after the reset, run YOUTUBE_GET_VIDEO_DETAILS_BATCH on the 3 IDs (match each Short by its length: A 49.6 s, B 47.8 s), then YOUTUBE_UPDATE_VIDEO with title/description/tags/category 27 from metadata/november-uploads.json, privacy_status stays private.
+- Johnny in Studio: Altered/synthetic = Yes, not made for kids, thumbnails A/B/C Test & Compare (EP01).
+- Auto-uploader (`stix-video/tools/yt_upload.py` + `stix-tools/composio-env`) is built, but 3 Composio API keys (ck_, ak_, fresh ak_) got 401 from backend.composio.dev. Ask Composio support which key type the Python SDK needs.
+

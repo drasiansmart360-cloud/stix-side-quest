@@ -48,3 +48,4 @@ Claude posts a status update every 2 hours while building. Johnny makes the fina
 - 11-09 02:51 · Voice B locked (Kokoro Fenrir+Adam), all EP01 narration redone; hook + paycheck re-rendered in Voice B; own theme music, set changes, emotion grades and new gags added (EP01 session). Stix = SFX only (TODO). ETA Wed 11 Nov **at risk**: ~7.5 min of scenes left.
 - 11-09 04:51 · 2-hour check: no new renders since 02:51 (EP01 session idle overnight). Still ~18%. Next: 1:50 "Follow the money" scene.
 - 11-09 06:51 · 2-hour check: no change (EP01 session still idle). 2-hour auto-updates paused to save tokens; restart them in the EP01 session when building resumes.
+- 2026-11-09 17:44: Pair 1 uploaded as Private by Johnny (EP01 cotgyyMjht4, Shorts WS2APu09ztU + 5JsvOqf0FsI). Details fill waits for the YouTube quota reset (2 am CT).
