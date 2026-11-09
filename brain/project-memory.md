@@ -12,6 +12,21 @@ Compact record of the whole project so far. Full word-for-word chat: `Sessions/2
   - `stix-video/`: Remotion 4.0.541. `tools/gen_vo.py <lines.json>` makes VO per line → `public/<ep>/vo/*.wav` + `durations.json` (Stix = rubberband pitch 1.38; trims only start/end silence). `tools/gen_sfx.py` synthesizes SFX with ffmpeg (no samples). `src/components/Stix.tsx` (same coin face as the thumbnails; moods neutral/shocked/despair/determined/happy; poses), `Caption.tsx` (mixed fonts: Poppins narration, Anton emphasis via *word*, Bangers for Stix, Marker for notes; captions on the right half), `src/ep01/Hook.tsx` (timeline built from measured clip lengths).
   - Hook test rendered: `out/ep01-hook-test.mp4` (30.6 s). Mix is at −18 LUFS; **master the final to −14 LUFS** for YouTube.
   - Not in git yet (the vault repo only covers the vault). TODO: own private repo or copy `src/` + `tools/` back.
+- **Hook v2 (11-08 late):**
+  - Voice: Johnny said v1 was "a little robotic".
+    - New reference `voice_ref/ref.wav` = the most expressive 10.5 s of his sample (32.97–43.47 s). Chatterbox only reads about the first 10 s, and the old sample opened with 3.5 s of silence.
+    - Best-of-3 takes per sentence, picked by pitch movement + pace.
+    - One-word fragments merged into the next sentence (Chatterbox glitched on "So…").
+    - His real breath before new thoughts, human-length pauses, room tone + small reflection.
+  - Visuals: Johnny said "a lot of blank spots, change the camera angle".
+    - `Camera.tsx`: keyframed punch-ins, pans and shakes on every sentence cue (`segments.json` = real sentence start times).
+    - `Room.tsx`: a bedroom set that goes dark → lit, plus particles and a HUD.
+    - Props pop in on every sentence.
+  - Music: original, composed in code (`tools/gen_music.py`: tense pad + 85 BPM lo-fi), ducked under the voice. Swap for Audio Library tracks if Johnny signs in to YouTube in the browser pane.
+  - SFX: whoosh on slide-ins, tick on each caption chunk, hit / riser / switch / sting / drip.
+  - Preview: `previews/ep01-hook-v2-preview.mp4` (gitignored). SendUserFile to the phone failed with a network error.
+- **Pairs:** Johnny's term "pair" = long-form + its 2 Shorts. Tracker: `Pairs.md`. A 2-hour update cron runs in this session only (dies when the session ends; recreate it in new sessions while building).
+- **Security (11-08):** Defender scan of the vault, Downloads voice file and stix-tools: no threats. `integrity_check.py` found 138 files OK. Fixed the garbled filename "07 Laptop setup ΓÇö…" → "—" (it broke the _Home link).
 - **Launch timing (Claude's estimate, 11-08):** EP01 fully rendered about Wed 11 Nov → keep Thu 12 Nov 1 pm CT. Day 1 Shorts are possible sooner. Johnny publishes the launch videos himself; Claude uploads them as Private, ready to go.
 - **Needed from Johnny:** voice check on the hook test, EP01 script OK (no [ASK JOHNNY] lines left; the only grep hit is the key line), 2–3 YouTube Audio Library music picks. Note: `shorts/day01-shorts.md` says Short 1 at 11:00 am, but the style bible says 12 pm. Fix it when the dates are shifted.
 - **Next after setup (old plan):** step 6, Johnny records 1–3 min on his Tonor mic → `voice/johnny-sample.wav` → set up Chatterbox (free voice clone) → build EP01 in Remotion → launch (target was Thu 12 Nov; shift dates if needed).

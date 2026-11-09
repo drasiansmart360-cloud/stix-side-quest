@@ -24,7 +24,15 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 ## Shorts
 - 2 a day: **one standalone on its own topic + one cliffhanger preview** cut from the latest long-form (it should feel like a cliffhanger).
 - TikTok/Instagram (2026-11-08, Johnny: "C"): post the 35–55 s Shorts as-is on TikTok + IG now (reach only; TikTok Creator Rewards pays only for videos over 1 min). Add a 61–90 s TikTok cut of each long-form once we're near 10K TikTok followers. Setup: [[09 TikTok + Instagram setup]].
-- Structure should follow Johnny's reference Instagram reel (he'll send it after the laptop is back; update this section then).
+- **Shorts structure (2026-11-08, from Johnny's reference reel 1, robin_linkerpro): 8 blocks.** Hook → Lead → Body 1 → Open loop → Body 2 → Open loop → Body 3 → CTA. In our 35–55 s:
+  - Hook (0–2 s) breaks the scroll pattern: number or shock.
+  - Lead (to ~10 s) gives the reason to stay.
+  - Each body is one fact with its real math.
+  - Each open loop is one curiosity line ("but that's not even the worst part…").
+  - The CTA points to the long-form or a follow.
+  - **Cliffhanger Shorts** hold back the last body: the CTA becomes "full quest on the channel".
+- Caption style borrowed from reel 2 (raycfu): a big two-tone title at the top (white + **gold keywords**) with a small open-loop subtitle under it, on top of our mixed caption fonts.
+- Skipped from reel 2: the "comment a keyword → get a DM link" funnel. It needs a DM automation tool, we have no product to send yet, and YouTube doesn't support it. Revisit when there's a free guide or affiliate link to give away.
 
 ## Visuals
 - Consistently **2D**. 3D is allowed whenever a scene calls for it (full permission).
@@ -43,6 +51,8 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - Honest: every number in a title appears in the video; never claim we did something we didn't.
 
 ## Schedule & process
+- **"The pair"** (Johnny, 2026-11-08) = one long-form + its 2 Shorts on the same day. He'll ask "when's the next pair done / how many pairs this week / projected". Answer from [[Pairs]] (keep it current). While building, post an update every 2 hours.
+- 2026-11-08: Johnny wants every file he sends or Claude works on scanned for malware (Windows Defender `MpCmdRun -Scan -ScanType 3 -File <path> -DisableRemediation`) and checked for corruption (`.claude/skills/stix-improve/scripts/integrity_check.py`). Report findings; fix broken code; ask before deleting anything.
 - Central time. Long-form every 2 days (1 pm weekdays / 11 am weekends); Shorts 12 pm + 6:30 pm.
 - 2026-11-08 Johnny: "be ready to upload at the times you were scheduled (the most peak hours) starting tomorrow… but just for these startup videos, let me do the final touch or publish it after everything is set up." → For the launch videos, Claude renders, uploads as **Private** with title/description/tags/thumbnail, and lists the publish times. Johnny does the final touch and presses publish.
 - Johnny approves scripts **weekly** until he hands that over. Johnny publishes at first; later Claude may publish.
