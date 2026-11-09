@@ -34,7 +34,14 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - Caption style borrowed from reel 2 (raycfu): a big two-tone title at the top (white + **gold keywords**) with a small open-loop subtitle under it, on top of our mixed caption fonts.
 - Skipped from reel 2: the "comment a keyword → get a DM link" funnel. It needs a DM automation tool, we have no product to send yet, and YouTube doesn't support it. Revisit when there's a free guide or affiliate link to give away.
 
-## Narrator voice (2026-11-08)
+## ✅ CHANNEL VOICE (locked 2026-11-08, until Johnny says otherwise)
+- **Narrator = "Voice B":** a Kokoro-82M style blend, **50% am_fenrir + 50% am_adam** (`stix-tools/stix-video/voices/fenrir50_adam50.pt`), speed 0.95, no pitch shift. Generate with `tools/gen_vo_kokoro.py`.
+- Johnny's path to it: rejected his pitched clone ("I do not like this voice AT ALL, it sounds like the voice was just deepened"). Liked Fenrir but "just a bit too high pitched… needs a little more deepness like Adam, but not exactly to how deep his voice is". Picked **B** from the blends.
+- License: Kokoro is Apache 2.0 → free and monetization-safe. Tick "Altered or synthetic content" on uploads.
+- **Stix** stays Johnny's Chatterbox clone pitched up (`gen_vo.py`, who="stix").
+- Never ElevenLabs (paid for monetization) and never clone a voice we don't have rights to.
+
+## Narrator voice history (2026-11-08)
 - Johnny: v1 "a little robotic"; v2 "a little more better, but blend a little of a deep-narrated story-teller voice to sound more professional (not robotic), make it also sound more clear (I feel like I hear distortion)".
 - Reference he loves: the narrator of his Sociology Honors Project video (`stix-tools/refs/socio.wav`): 83 Hz deep, 160 wpm, expressive (5.7 semitones of pitch movement), short pauses (0.5 s), heavy lows, soft mids, airy top.
 - Rule: blend **toward** that style with Johnny's own clone (−2.4 semitones, matched EQ, livelier, shorter pauses). Never clone the reference voice itself unless Johnny confirms whose voice it is and that it's OK to use (consent/licensing). Measure with `tools/voice_compare.py`.

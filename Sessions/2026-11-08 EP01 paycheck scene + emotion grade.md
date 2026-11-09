@@ -18,8 +18,10 @@ Lobe: [[Sessions lobe]]
 - "color code scenes where emotion is visually shown on screen (… I am angry -> red is shown on the screen …)"
 - Via the HQ session: voice A rejected ("I do not like this voice AT ALL, it sounds like the voice was just deepened"). Voice generation is paused until he picks from the lineup (his clone with no pitch shift, or Kokoro voices). Then all VO gets regenerated, and the scenes re-time automatically.
 
+- Johnny: "use the voice that I chose" → **Voice B** (Kokoro 50% Fenrir + 50% Adam). HQ regenerated all narrator lines; this session re-rendered the hook + paycheck previews in Voice B.
+
 ## Open questions
-- Voice pick (handled in the HQ session).
+- None for this scene. Johnny to watch the Voice B previews.
 
 ## Next steps
 1. Build the 1:50 "Follow the money" scene (bucket + pipes, receipt total, takeout stack, the car eats, −$248 puddle; gags SmokingCalc, WalletMoths, SweatFlood; grade anger/sad/shock), using the m01–m12 clips as timing placeholders.
