@@ -1,7 +1,7 @@
 ---
 tags: [stix-side-quest, tracker]
 status: active
-updated: 2026-11-09 04:51 CT
+updated: 2026-11-09 06:51 CT
 ---
 # 🎮 Pair tracker
 
@@ -47,3 +47,4 @@ Claude posts a status update every 2 hours while building. Johnny makes the fina
 - 11-08 23:02 · EP01 section 2 voice done (p01–p06, 46 s, clean peaks). Next: section 2 animation (5K coin, 3 bite monsters, $3,880 reveal, gag).
 - 11-09 02:51 · Voice B locked (Kokoro Fenrir+Adam), all EP01 narration redone; hook + paycheck re-rendered in Voice B; own theme music, set changes, emotion grades and new gags added (EP01 session). Stix = SFX only (TODO). ETA Wed 11 Nov **at risk**: ~7.5 min of scenes left.
 - 11-09 04:51 · 2-hour check: no new renders since 02:51 (EP01 session idle overnight). Still ~18%. Next: 1:50 "Follow the money" scene.
+- 11-09 06:51 · 2-hour check: no change (EP01 session still idle). 2-hour auto-updates paused to save tokens; restart them in the EP01 session when building resumes.
