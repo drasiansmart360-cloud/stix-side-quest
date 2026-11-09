@@ -7,18 +7,18 @@ status: active
 Both are **optional reach boosters** for the Shorts. YouTube stays the main channel. Sign up with the **same Gmail** as YouTube, on your phone.
 
 ## What to type (both apps)
-| Field | Put this |
-|---|---|
-| Username | `stixsidequest` (if taken: `stix.sidequest` → `stixsidequest.hq`) |
-| Name | `Stix Side Quest` |
-| Profile photo | `branding/profile-picture.png` (email it to yourself or save it to Google Drive, then pick it on your phone) |
-| Bio (TikTok max 80 chars) | `Side hustles & money moves, with the real math 🪙❗ New quest every 2 days` |
+| Field                      | Put this                                                                                                                                                  |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Username                   | `stixsidequest` (if taken: `stix.sidequest` → `stixsidequest.hq`)                                                                                         |
+| Name                       | `Stix Side Quest`                                                                                                                                         |
+| Profile photo              | `branding/profile-picture.png` (email it to yourself or save it to Google Drive, then pick it on your phone)                                              |
+| Bio (TikTok max 80 chars)  | `Side hustles & money moves, with the real math 🪙❗ New quest every 2 days`                                                                               |
 | Bio (Instagram, 150 chars) | `Your paycheck is the main quest. These are the side quests 🪙❗` ↵ `Side hustles & money moves, real math.` ↵ `Narrated by Johnny · not financial advice` |
-| Link | `youtube.com/@StixSideQuest` (TikTok only allows a bio link once you have enough followers. Add it when the option shows up) |
-| Birthday | Your real one. You must be 18+ for any payouts |
+| Link                       | `youtube.com/@StixSideQuest` (TikTok only allows a bio link once you have enough followers. Add it when the option shows up)                              |
+| Birthday                   | Your real one. You must be 18+ for any payouts                                                                                                            |
 
 ## TikTok settings
-- [ ] Keep it a **Personal account**. Don't switch to Business: Business accounts **can't join Creator Rewards** and lose most trending sounds.
+- [x] Keep it a **Personal account**. Don't switch to Business: Business accounts **can't join Creator Rewards** and lose most trending sounds.
 - [ ] Settings → Privacy → **Public account** (private accounts can't earn)
 - [ ] Settings → Security → **2-step verification** ON
 - [ ] Every post that uses the Chatterbox voice clone: **More options → AI-generated content → ON**. It doesn't lower reach, and it protects the account.
