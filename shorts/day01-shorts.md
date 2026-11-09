@@ -2,7 +2,7 @@
 
 Rule: one **standalone** Short on its own topic + one **cliffhanger preview** cut from the long-form. The structure will be updated once Johnny shares the reference reel.
 
-## Short 1 — STANDALONE — 11:00 am CT
+## Short 1 — STANDALONE — 12:00 pm CT
 **Title:** Is DoorDash actually worth it? (real math)
 `[V]` Stix on a scooter, a phone showing "$18.50 for this order!" `[SFX]` notification ding
 **JOHNNY:** That delivery app says you made eighteen-fifty on one order. Nice. But hold on…

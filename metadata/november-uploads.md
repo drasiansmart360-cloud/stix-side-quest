@@ -17,27 +17,27 @@ You make $60,000 a year and your bank app says $3.17, nine days before payday. W
 In this video:
 • Why $60K is really about $3,880 a month
 • The minimum payment treadmill
-• The car that eats 22% of your pay
-• 3 moves that flip −$248/month to +$220
+• The car that eats 22% of your take-home
+• 2 moves that flip −$248/month to +$220, and a 3rd that takes down the card
 
 Chapters:
 0:00 $3.17 and nine days to go
-0:40 The paycheck isn't what you think
-1:50 Follow the money
-3:50 Leak #1: the minimum payment treadmill
-5:00 Leak #2: the car that ate your budget
-6:00 Leak #3: the spending you don't feel
-6:50 The fix: three moves
-8:00 The shield: a $1,000 cushion
-8:45 Are you stuck on Level 0?
-9:20 The next quest
-9:40 Your one move this week
+0:30 The paycheck isn't what you think
+1:16 Follow the money
+2:31 Leak #1: the minimum payment treadmill
+3:20 Leak #2: the car that ate your budget
+4:02 Leak #3: the spending you don't feel
+4:40 The fix: three moves
+6:09 The shield: a $1,000 cushion
+6:47 Are you stuck on Level 0?
+7:18 The next quest
+7:44 Your one move this week
 
 Notes: Take-home varies by state, benefits and deductions. Interest math assumes 24% APR on $6,200 with fixed payments.
-Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
+This is education, not financial advice. Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -82,7 +82,7 @@ Notes: Example pay only: delivery pay varies by city, time and tips. Car cost us
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -129,7 +129,7 @@ Notes: Example: $6,200 balance, 24% APR, minimum = 1% of balance + interest (flo
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -162,7 +162,7 @@ Notes: Example numbers: 20 items at $8, 14 sold at $28, ~13.25% + $0.40/order in
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -195,7 +195,7 @@ Notes: Example: $15/hr × 20 hrs × 2 weeks = $600 gross; FICA 7.65% = $45.90. F
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -228,7 +228,7 @@ Notes: Pay varies a lot by location; check local rates. Overtime rules depend on
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -261,7 +261,7 @@ Notes: Late fees and credit reporting vary by company; read your plan's terms.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -294,7 +294,7 @@ Notes: Illustrative: ~$152/month, 7% average annual return compounded monthly, b
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -327,7 +327,7 @@ Notes: Rates vary widely; examples only. Read contracts carefully, especially us
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -360,7 +360,7 @@ Notes: Examples at 9% APR. Your rate depends on credit and lender.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-Narrated by Johnny.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
 
 #sidehustle #personalfinance #moneytips
 ```

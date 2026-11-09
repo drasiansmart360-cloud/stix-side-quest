@@ -1,7 +1,7 @@
 ---
 tags: [stix-side-quest, tracker]
 status: active
-updated: 2026-11-09 06:51 CT
+updated: 2026-11-09 09:08 CT
 ---
 # 🎮 Pair tracker
 
@@ -11,7 +11,7 @@ Claude posts a status update every 2 hours while building. Johnny makes the fina
 ## Pair 1 (launch) · Thu 12 Nov
 | Video | What | Status | Done |
 |---|---|---|---|
-| Long-form EP01 | "Why You're Broke on $60K a Year" (~9.5 min) | 🟡 0:00 hook + 0:40 paycheck scenes done in Voice B ✔ · 1:50 "Follow the money" voice ready, scene next · 6 sections left | ~18% (pipeline ~85%) |
+| Long-form EP01 | "Why You're Broke on $60K a Year" (8:19) | 🟡 Built, 8:19; final render `previews/ep01-full-final.mp4` in progress · chapters + description updated 11-09 · upload prep: [[EP01 upload checklist]] | built; final render + Private upload left |
 | Short A (standalone) | from [[day01-shorts]] Short 1 | ⚪ Not started (rebuild to the 8-block structure) | 0% |
 | Short B (cliffhanger) | EP01 hook cut, vertical 9:16 | ⚪ Not started (reuses the hook) | 0% |
 | Upload as Private + metadata/thumbnail | | ⚪ | 0% |

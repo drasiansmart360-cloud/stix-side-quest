@@ -3,6 +3,7 @@
 Compact record of the whole project so far. Full word-for-word chat: `Sessions/2026-11-07 to 11-09 Full cloud chat transcript.md`. Update this file at the end of every session (add to the timeline, update "Where we are now").
 
 ## Where we are now (update every session)
+- **EP01 BUILT (11-09):** `stix-tools/stix-video/previews/ep01-full-final.mp4`, 8:19, -14 LUFS. Day-1 Shorts: `previews/shorts-day01-A-final.mp4` (49.6 s), `-B-final.mp4` (47.8 s). Stix = sounds only everywhere; theme music everywhere. New: `Scene.tsx` data-driven engine (sections = data in `src/ep01/Sections.tsx`), `Ink.tsx` kit, `Gags3.tsx`, `src/shorts/Vertical.tsx`. Render per section: `sh tools/render_ep01.sh [Part]`, then `sh tools/master_ep01.sh`. Upload steps: [[EP01 upload checklist]]. **Waiting on Johnny:** watch + answer [[Questions for Johnny]] "EP01 build choices (11-09)". Session: [[2026-11-09 EP01 full build + Day-1 Shorts]].
 - **Channel live and set up:** StixSideQuest · @StixSideQuest · ID `UC0TJx-hQfy2fKQpYN7E5rgQ`. Done: profile pic, banner, About text, keywords, US/English, not made for kids, phone verified, 2-Step, contact email.
 - **Left on the channel:** ID/video verification (for Test & Compare), upload defaults.
 - **Laptop (ASUS ROG Strix G16, Windows):** steps 1–3 ✔ (11-08): Node 26, Git 2.56, Python 3.12 (use `py`; the `python`/`python3` aliases open the MS Store), Playwright + Chromium installed at the project root (`package.json`), `.gitignore` (node_modules, *.zip), test render of EP02–EP10 thumbnails OK. Git repo pushed to private GitHub `drasiansmart360-cloud/stix-side-quest` (branch main, commits as Johnny / his Gmail; Git Credential Manager signed in). Johnny's remaining checklist: [[08 Remaining setup]]; he'll say "setup done". Left: Obsidian Git plugin from step 4 (private GitHub repo `stix-side-quest` + Obsidian Git, custom base path "Stix Side Quest", 10-min auto backup). **Don't publish anything until steps 1–4 are done.**
@@ -46,6 +47,7 @@ Compact record of the whole project so far. Full word-for-word chat: `Sessions/2
 - Built **stix-improve** (self-improving loop + audit + session retro), session hooks, style bible, `johnny-profile.md`, mistakes log (16 entries), Obsidian setup (`CLAUDE.md`, `_Home`, `Sessions/`).
 - Johnny created the Gmail + channel, connected YouTube to Claude (Composio). Claude set the About text and keywords.
 - **11-09** Laptop back. Johnny renamed the channel to **StixSideQuest/@StixSideQuest** (option A), uploaded the banner, turned on 2-Step and added the contact email. Asked to always allow Composio multi-execute.
+- **11-09** Johnny away until 5 pm: "create the whole video" + "split these tasks into YouTube agents". Claude built all of EP01 + both Day-1 Shorts with 3 parallel agents (Reviewer, Publisher, Shorts producer).
 
 ## Key numbers & links
 - Dashboard: https://claude.ai/artifact/MeRGUhckUhgRyY57hgFaod (team, board, log, YPP gauges; Johnny can edit)

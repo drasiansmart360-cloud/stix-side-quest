@@ -1,11 +1,29 @@
 ---
 tags: [stix-side-quest, questions]
-status: done
-updated: 2026-11-08
+status: active
+updated: 2026-11-09
 ---
 # ❓ Questions for Johnny
 
 > ✅ **2026-11-08 23:03: Johnny: "defaults OK".** All defaults below are now decisions (voice A, script OK, original music, 12 / 1 / 6:30 pm, AI disclosure on, gag pace, Stix voice kept, 9:16 cuts yes, Claude picks topics, style-match only). New questions go in a new section below.
+
+## EP01 build choices (11-09): what Claude picked while you were out
+> ✅ **2026-11-09: Johnny: "defaults OK".** All 11 defaults are now decisions.
+Watch: `C:/Users/johnt/stix-tools/stix-video/previews/ep01-full-final.mp4` (8:19) + `shorts-day01-A-final.mp4` + `shorts-day01-B-final.mp4`. Reply by number or **"defaults OK"**.
+1. **Music:** our own Stix Quest Theme (`theme_bed`) under the whole video; the sting on every section title card. *Default: keep*
+2. **Stix's sounds** (your clone, no words): groan, laugh, sigh, angry huff, gasp, "hmm heh", cheer, "hmph". Any that sound off? *Default: keep*
+3. **Section title cards** (paper slam, ~2.6 s): FOLLOW THE MONEY · LEAK #1/#2/#3 · THE FIX · THE SHIELD · LEVEL 0? · THE NEXT QUEST. *Default: keep*
+4. **Rewritten lines:**
+   - "It's not illegal. But it should feel like it." (Stix's "that's illegal" setup is gone)
+   - "So until the shield hits a thousand, split…" (the math needs about 9 months, not "a couple")
+   - *Default: keep*
+5. **Shield math on screen:** a lower third says shield-first pays the card in ≈23 months (vs 19). *Default: keep*
+6. **Slang is low:** with Stix's lines gone, EP01 has 1 slang moment (target 4–8). ✅ Johnny: "Yes, add slang". Done: "Lowkey, that one stings", "Fr, that's a lot", "No cap", "that's valid".
+7. **Outro "I'm Johnny"** is said by the AI narrator (disclosed in the description). Keep it, or record that line yourself? *Default: keep*
+8. **AI disclosure line** was added to EP02–EP10 descriptions too. *Default: OK*
+9. **Short A** title card says "IS DOORDASH ACTUALLY WORTH IT?" (brand named only in the title, no logos). *Default: keep*
+10. **Short B** was extended from 22 s to 48 s with EP01's real numbers; it hides the $4,128 total as the cliffhanger. *Default: keep*
+11. **End screen:** last 12 s, left = "Best for viewer" video, right = Subscribe. *Default: keep*
 
 Answer by number, or just say **"defaults OK"** and Claude uses the default for each. Claude keeps building in the meantime and never publishes, deletes or pays without you.
 

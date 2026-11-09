@@ -117,3 +117,13 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - Pair 1 times (CT): Short A 12:00 pm · EP01 1:00 pm · Short B 6:30 pm. "Altered or synthetic content = Yes" on every cloned-voice upload.
 - Gags: about 1 every 20–30 s in long-form, 1–2 per Short. Stix's voice stays as is. Export 9:16 files of every Short for TikTok/IG. Claude picks topics (lean on [[Story worlds]]).
 
+## Autonomy + parallel agents (2026-11-09, Johnny)
+- Johnny: "you have full permission to do tasks and work without me… if there needs to be my input tell me what you selected… and ask if I want to change, but until then create the whole video".
+- Johnny: "split these tasks into YouTube agents, and reloop it to process the videomaking faster than doing 1 task at a time" → run independent jobs (Shorts, Publisher prep, Reviewer fact-check) as parallel agents; the long-form editor keeps its own files so agents never edit the same file.
+
+## Decisions 2026-11-09 ("defaults OK" on EP01 build choices)
+- Stix Quest Theme under every video + sting on section title cards. Paper-slam section title cards (~2.6 s). Stix sounds-only set approved.
+- Narrator slang beats right after facts ("Lowkey", "Fr", "No cap", "valid"): Johnny said "Yes, add slang".
+- On-screen estimate lower thirds for every derived number; outro keeps "I'm Johnny" in the AI narrator voice (disclosed). AI-disclosure line on every description.
+- Short B cliffhanger hides the big total; end screen = last 12 s (video left, subscribe right).
+

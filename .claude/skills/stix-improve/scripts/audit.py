@@ -6,6 +6,7 @@ Writes brain/audit-report.md and prints a summary. Exit code 1 if any FAIL.
 Each check maps to a row in brain/mistakes-log.md. When a mistake repeats, add a check here.
 """
 import json, re, sys
+sys.stdout.reconfigure(encoding="utf-8")  # Windows console is cp1252
 from pathlib import Path
 
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[4]
@@ -28,7 +29,7 @@ scripts = {}
 for p in sorted((ROOT / "scripts").glob("ep*.md")):
     if "_v" in p.stem: continue
     ep = p.name[:4].upper()
-    text = p.read_text()
+    text = p.read_text(encoding="utf-8")
     scripts[ep] = text
     spoken = [re.sub(r"\*", "", m) for m in re.findall(r"^\*\*(?:JOHNNY|STIX):\*\*\s*(.+)$", text, re.M)]
     words = sum(len(s.split()) for s in spoken)
@@ -52,7 +53,7 @@ for p in sorted((ROOT / "scripts").glob("ep*.md")):
 
 # ---------- metadata ----------
 meta_path = ROOT / "metadata" / "november-uploads.json"
-meta = json.loads(meta_path.read_text()) if meta_path.exists() else []
+meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else []
 for m in meta:
     titles = m.get("titles") or [m.get("title")]
     key = m.get("episode") or f"Short {m['date']} {m['time']}"
@@ -93,15 +94,15 @@ for d in sorted((ROOT / "thumbnails").glob("ep*")):
 # ---------- stale docs (mistake #11) ----------
 for p in list(ROOT.glob("*.md")) + list((ROOT / "scripts").glob("*.md")) + list((ROOT / "shorts").glob("*.md")):
     if p.name in STALE_SKIP: continue
-    t = p.read_text()
+    t = p.read_text(encoding="utf-8")
     for pat, why in STALE.items():
         if re.search(pat, t): add("WARN", "stale doc", p.name, f"mentions '{pat.strip(chr(92)+'b')}': {why}")
 
 # ---------- session retros (learn from every session) ----------
 pend, done = ROOT / "brain" / "pending-retros.jsonl", ROOT / "brain" / "reviewed-sessions.txt"
-reviewed = set(done.read_text().split()) if done.exists() else set()
+reviewed = set(done.read_text(encoding="utf-8").split()) if done.exists() else set()
 if pend.exists():
-    for line in pend.read_text().splitlines():
+    for line in pend.read_text(encoding="utf-8").splitlines():
         try: sid = json.loads(line).get("session_id")
         except Exception: continue
         if sid and sid not in reviewed: add("TODO", "retro", sid[:8], "session not reviewed yet: run step 0")
@@ -112,6 +113,6 @@ rows.sort(key=lambda r: (order[r[0]], r[1], r[2]))
 counts = {k: sum(1 for r in rows if r[0] == k) for k in order}
 out = ["# Audit report", "", f"FAIL {counts['FAIL']} · WARN {counts['WARN']} · TODO {counts['TODO']} · OK {counts['OK']}", "",
        "| Level | Area | Item | Detail |", "|---|---|---|---|"] + [f"| {a} | {b} | {c} | {d} |" for a, b, c, d in rows]
-(ROOT / "brain" / "audit-report.md").write_text("\n".join(out) + "\n")
+(ROOT / "brain" / "audit-report.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 print("\n".join(out))
 sys.exit(1 if counts["FAIL"] else 0)
