@@ -19,17 +19,17 @@ Both are **optional reach boosters** for the Shorts. YouTube stays the main chan
 
 ## TikTok settings
 - [x] Keep it a **Personal account**. Don't switch to Business: Business accounts **can't join Creator Rewards** and lose most trending sounds.
-- [ ] Settings → Privacy → **Public account** (private accounts can't earn)
-- [ ] Settings → Security → **2-step verification** ON
-- [ ] Every post that uses the Chatterbox voice clone: **More options → AI-generated content → ON**. It doesn't lower reach, and it protects the account.
-- [ ] Upload the **original video file**, never a download from YouTube (no other app's watermark)
+- [x] Settings → Privacy → **Public account** (private accounts can't earn)
+- [x] Settings → Security → **2-step verification** ON
+- [x] Every post that uses the Chatterbox voice clone: **More options → AI-generated content → CON**. It doesn't lower reach, and it protects the account.
+- [x] Upload the **original video file**, never a download from YouTube (no other app's watermark)
 
 ## Instagram settings
-- [ ] Settings → Account type and tools → **Switch to professional → Creator** → category **Education** (or "Personal finance")
-- [ ] Account privacy → **Public**
-- [ ] Accounts Center → Password and security → **Two-factor authentication** ON
-- [ ] On each Reel using the voice clone: **Advanced settings → Add AI label → ON**
-- [ ] Post the clean file (no TikTok logo). Instagram pushes reposts with watermarks less
+- [x] Settings → Account type and tools → **Switch to professional → Creator** → category **Education** (or "Personal finance")
+- [x] Account privacy → **Public**
+- [x] Accounts Center → Password and security → **Two-factor authentication** ON
+- [x] On each Reel using the voice clone: **Advanced settings → Add AI label → ON**
+- [x] Post the clean file (no TikTok logo). Instagram pushes reposts with watermarks less
 
 ## Monetization: what unlocks money
 **TikTok Creator Rewards** (Creator tools → Creator Rewards Program → Apply):
@@ -44,7 +44,7 @@ Both are **optional reach boosters** for the Shorts. YouTube stays the main chan
 - Check monetization status in the dashboard: a red icon shows what's missing
 
 ## Decision for Johnny
-- [ ] TikTok pays only for 1-min+ videos. Options: **A)** post our 35–55 s Shorts as-is (reach only, $0 there) · **B)** make a 61–90 s TikTok cut of each long-form cliffhanger (eligible once you hit 10K) · **C)** both. Claude recommends **C**, starting with A until 10K followers.
+- [x] TikTok pays only for 1-min+ videos. Options: **A)** post our 35–55 s Shorts as-is (reach only, $0 there) · **B)** make a 61–90 s TikTok cut of each long-form cliffhanger (eligible once you hit 10K) · **C)** both. Claude recommends **C**, starting with A until 10K followers.
 
 ## Music rule (all platforms)
 YouTube Audio Library tracks are free to use, but on TikTok/IG they can still get flagged. Safer: post with our voice + SFX only, or add a sound from TikTok's **Commercial Music Library** / Instagram's licensed audio inside the app.
