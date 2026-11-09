@@ -44,8 +44,15 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - Johnny: "a heart pumps through his chest going up and down with a heart pumping sound. These types of unique edits for a quick 2-3 sec clip should be implemented throughout the video and shorts."
 - Each gag is a 2–3 s visual joke on a key line, with its own SFX. Library: `stix-video/src/components/Gags.tsx`.
   - Built: HeartPump (heartbeat), SoulLeave (ghost whistle), DollarEyes (cha-ching), WingedBills (flutter).
+  - Built 11-08 (`Gags2.tsx`): JawDrop (boing), ScratchFreeze "YEP, THAT'S YOU." (record scratch + grayscale freeze), SmokingCalc (fizz), WalletMoths, SweatFlood. EP01 used so far: hook 4 + JawDrop + ScratchFreeze.
   - Ideas next: jaw drops to the floor, piggy bank cracks, sweat flood, brain loading bar, freeze-frame + record scratch "yep, that's you", calculator smoking, wallet moths, receipt unrolling forever.
 - Frequency: about 1 every 20–30 s in long-form and 1–2 per Short (until Johnny says otherwise). Never repeat the same gag twice in one video.
+
+## Emotion color coding (2026-11-08, Johnny)
+- Johnny: "color code scenes where emotion is visually shown on screen (just for example: I am angry -> red is shown on the screen or utilized to depict anger/the emotion felt)."
+- Every scene gets an emotion grade (`MoodGrade` in `stix-video/src/components/Kit.tsx`): a screen-wide color wash + colored vignette that blends (~0.5 s) between beats. Captions and HUD stay ungraded so they're always readable.
+- Palette: **anger = red** · **sad = blue** · **shock = hot yellow** (anger and shock throb) · **joy = warm gold** · **hope = green** · **dread = purple** · **shame/embarrassed = pink** · calm = no grade (brand teal).
+- Use it in long-form and Shorts. Pick the feeling of the *beat* (money getting taken = anger, reality check = sad, comfort line = hope).
 
 ## Editing rhythm (from Johnny's reference video, 2026-11-08)
 - New framing every ~2–3 s (reference median shot 2.3 s): wide → medium → close-up, push-ins, a shake on impacts.
