@@ -34,6 +34,24 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - Caption style borrowed from reel 2 (raycfu): a big two-tone title at the top (white + **gold keywords**) with a small open-loop subtitle under it, on top of our mixed caption fonts.
 - Skipped from reel 2: the "comment a keyword → get a DM link" funnel. It needs a DM automation tool, we have no product to send yet, and YouTube doesn't support it. Revisit when there's a free guide or affiliate link to give away.
 
+## Narrator voice (2026-11-08)
+- Johnny: v1 "a little robotic"; v2 "a little more better, but blend a little of a deep-narrated story-teller voice to sound more professional (not robotic), make it also sound more clear (I feel like I hear distortion)".
+- Reference he loves: the narrator of his Sociology Honors Project video (`stix-tools/refs/socio.wav`): 83 Hz deep, 160 wpm, expressive (5.7 semitones of pitch movement), short pauses (0.5 s), heavy lows, soft mids, airy top.
+- Rule: blend **toward** that style with Johnny's own clone (−2.4 semitones, matched EQ, livelier, shorter pauses). Never clone the reference voice itself unless Johnny confirms whose voice it is and that it's OK to use (consent/licensing). Measure with `tools/voice_compare.py`.
+- No echo/reverb or noise beds on the VO (they caused smear/"distortion"). Leveling = two-pass linear loudnorm.
+
+## Signature gags (2026-11-08, Johnny's idea)
+- Johnny: "a heart pumps through his chest going up and down with a heart pumping sound. These types of unique edits for a quick 2-3 sec clip should be implemented throughout the video and shorts."
+- Each gag is a 2–3 s visual joke on a key line, with its own SFX. Library: `stix-video/src/components/Gags.tsx`.
+  - Built: HeartPump (heartbeat), SoulLeave (ghost whistle), DollarEyes (cha-ching), WingedBills (flutter).
+  - Ideas next: jaw drops to the floor, piggy bank cracks, sweat flood, brain loading bar, freeze-frame + record scratch "yep, that's you", calculator smoking, wallet moths, receipt unrolling forever.
+- Frequency: about 1 every 20–30 s in long-form and 1–2 per Short (until Johnny says otherwise). Never repeat the same gag twice in one video.
+
+## Editing rhythm (from Johnny's reference video, 2026-11-08)
+- New framing every ~2–3 s (reference median shot 2.3 s): wide → medium → close-up, push-ins, a shake on impacts.
+- Word-by-word captions with accent-colored key words · numbers count up live · comparison bars · spotlight reveals · small joke stickers (Stix's side comments) · lower-third source labels ("IRS 2026").
+- Study, don't copy: the reference is 3D; we stay 2D.
+
 ## Visuals
 - Consistently **2D**. 3D is allowed whenever a scene calls for it (full permission).
 - **Lots of sound effects, balanced:** not every second; one hit per beat or reveal.
@@ -51,6 +69,7 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - Honest: every number in a title appears in the video; never claim we did something we didn't.
 
 ## Schedule & process
+- 2026-11-08 Johnny: "if I stop replying, work on tasks that you can work without my permission, and if you are done… make a question list full of everything you need." → Keep building anything that doesn't need approval (never publish, delete or pay). Collect open questions in `Questions for Johnny.md` (numbered, with a default answer for each so he can reply "defaults OK").
 - **"The pair"** (Johnny, 2026-11-08) = one long-form + its 2 Shorts on the same day. He'll ask "when's the next pair done / how many pairs this week / projected". Answer from [[Pairs]] (keep it current). While building, post an update every 2 hours.
 - 2026-11-08: Johnny wants every file he sends or Claude works on scanned for malware (Windows Defender `MpCmdRun -Scan -ScanType 3 -File <path> -DisableRemediation`) and checked for corruption (`.claude/skills/stix-improve/scripts/integrity_check.py`). Report findings; fix broken code; ask before deleting anything.
 - Central time. Long-form every 2 days (1 pm weekdays / 11 am weekends); Shorts 12 pm + 6:30 pm.

@@ -31,6 +31,12 @@ Built from session reviews (first: 2026-11-08, 12 messages). Each review adds ev
 - Likes clickable titles and big numbers, but is open to changing them if they don't perform.
 - Fine with 3D only when it earns its place; consistency matters to him.
 
+## From his own channel @mrjohnnybaby (seen 2026-11-08: 254 subs, 44 videos, "subscribe for more entertaining content!!!")
+- **Humor is playful, absurd and parody-based:** "Rizz Spray Advertisement", "BLIND MUTE DEAF COOKING CHALLENGE W/ SISTERS! (ft. Helen Keller?)", "7 WAYS TO GET 100 SUBSCRIBERS *MUST WATCH* (FUNNY)", "how to write a speech (the john version)", trolling and funny moments. → Stix gags can be silly and absurd. Parody ads and fake "infomercial" bits fit his taste.
+- **Worlds he lives in:** school life (day-in-the-life POVs, school interviews, field trip), **soccer + basketball** (GoPro, mic'd up), **music** (his own studio sessions, the 3-part song "Nangmah Le Kanmah"), family (sisters), creative school projects (Poe "Tell-Tale Heart" reenactment, F451 music video, campaign video, the 3D Sociology project). → Use these as story worlds: the hustle math of a sneaker flip, ref/coach side gigs, beat-making income, school-to-first-job money.
+- **Title style:** ALL CAPS hooks + "(FUNNY)", "!!!", "?!?" and "PT.2", the same energy as his chat messages.
+- **Ships a lot, learns by doing:** 44 uploads across many formats. Matches "trial and error until we find our style".
+
 ## Open questions to learn next
 - His real speaking voice and pacing (from the Tonor recording): fast or measured? Laugh? Catchphrases?
 - His humor: roast-y, wholesome, absurd? Test Stix lines and see which he keeps.
