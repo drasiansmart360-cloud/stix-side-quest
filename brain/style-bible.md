@@ -23,6 +23,7 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 
 ## Shorts
 - 2 a day: **one standalone on its own topic + one cliffhanger preview** cut from the latest long-form (it should feel like a cliffhanger).
+- TikTok/Instagram (2026-11-08, Johnny: "C"): post the 35–55 s Shorts as-is on TikTok + IG now (reach only; TikTok Creator Rewards pays only for videos over 1 min). Add a 61–90 s TikTok cut of each long-form once we're near 10K TikTok followers. Setup: [[09 TikTok + Instagram setup]].
 - Structure should follow Johnny's reference Instagram reel (he'll send it after the laptop is back; update this section then).
 
 ## Visuals
