@@ -57,6 +57,14 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
   - Ideas next: jaw drops to the floor, piggy bank cracks, sweat flood, brain loading bar, freeze-frame + record scratch "yep, that's you", calculator smoking, wallet moths, receipt unrolling forever.
 - Frequency: about 1 every 20–30 s in long-form and 1–2 per Short (until Johnny says otherwise). Never repeat the same gag twice in one video.
 
+## Stix = sound effects only (2026-11-08, Johnny — supersedes the Stix voice lines)
+- Johnny: "instead of making Stix talk, maybe keep him to only sound effects (gasps, sighs, anger)".
+- Stix never speaks words. He reacts with non-verbal sounds only: gasp, sigh, angry grunt/huff, laugh, groan, gulp. Remove his line VO (h02, p02, p06, m04, m11) and captions; keep his moments as reaction beats (face + sound + gag). Johnny's own voice is the source for the reaction sounds (his clone with no pitch shift, or record real ones). TODO: build them.
+
+## Signature music (2026-11-08, Johnny)
+- Johnny: "the background music sounds like it is used in most videos… find a top trending or unique audio track (not copyright) that only we will use".
+- Trending/stock tracks can't be exclusive → we OWN ours: **Stix Quest Theme** (`tools/gen_theme.py`): chiptune quest motif + warm keys + swung lo-fi drums + coin-clink percussion. Files: `public/music/theme_bed.wav` (under narration), `theme_full.wav` (intros/gaps/outros), `stix_sting.wav` (2 s sonic logo for LEVEL/quest/level-up). Listen: `previews/stix-quest-theme.mp3`. Replaces `lofi.wav` in every scene.
+
 ## Background sets change with the words (2026-11-08, Johnny)
 - Johnny: "I want the background scenes to change every so often… keeping it on one same background can be repetitive and boring, build some new scenes… but make sure it correlates to what is being said."
 - Sets in `stix-video/src/components/Sets.tsx`: bedroom (reality / gut-check), dream (fantasy money), taxoffice (taxes / deductions), bank (take-home, interest, balances), office (job / salary), street (car), kitchen (food / delivery). Switch with `SetSwitch` (whip-pan + whoosh) on the line that names the place; about every 5–10 s, never mid-sentence. Add new sets when a topic needs one (gym, mall, phone UI, map…).
