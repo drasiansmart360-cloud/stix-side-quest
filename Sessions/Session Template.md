@@ -3,6 +3,7 @@ date: {{date}}
 tags: [session]
 ---
 # {{date}} · <short topic>
+Lobe: [[Sessions lobe]]
 
 ## What we did
 -

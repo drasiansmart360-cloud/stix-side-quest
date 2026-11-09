@@ -1,7 +1,7 @@
 ---
 tags: [stix-side-quest, tracker]
 status: active
-updated: 2026-11-08 22:45 CT
+updated: 2026-11-08 22:59 CT
 ---
 # 🎮 Pair tracker
 
@@ -11,7 +11,7 @@ Claude posts a status update every 2 hours while building. Johnny makes the fina
 ## Pair 1 (launch) · Thu 12 Nov
 | Video | What | Status | Done |
 |---|---|---|---|
-| Long-form EP01 | "Why You're Broke on $60K a Year" (~9.5 min) | 🟡 Building: hook (0:00–0:30) done ✔; 8 sections left | ~5% |
+| Long-form EP01 | "Why You're Broke on $60K a Year" (~9.5 min) | 🟡 Hook v4 done ✔ (storyteller voice, camera, 4 gags, music); 8 sections left | ~8% (pipeline ~70% built) |
 | Short A (standalone) | from [[day01-shorts]] Short 1 | ⚪ Not started (rebuild to the 8-block structure) | 0% |
 | Short B (cliffhanger) | EP01 hook cut, vertical 9:16 | ⚪ Not started (reuses the hook) | 0% |
 | Upload as Private + metadata/thumbnail | | ⚪ | 0% |
@@ -41,4 +41,7 @@ Claude posts a status update every 2 hours while building. Johnny makes the fina
 **Honest odds:** pair 1 is slow because the pipeline is new (~8–12 build hours). Each pair after reuses Stix, the room, the captions, the camera and the SFX, so the target is ~4–6 build hours per pair, enough for one every 2 days. If a pair slips, its date moves and this table gets updated. A pair never goes out half-done.
 
 ## Update log
-- 11-08 22:45 · Pipeline built (voice clone, Remotion, SFX, music). EP01 hook v2 rendered. All files scanned clean (Defender + integrity check).
+- 11-08 ~22:40 · Pipeline built (voice clone, Remotion, SFX, music). EP01 hook v2 rendered. All files scanned clean (Defender + integrity check).
+- 11-08 22:55 · Hook v4: storyteller voice blend, distortion fixed, 4 signature gags, Shorts structure from John's reel. Waiting on John: voice A/B + questions.
+- 11-08 22:59 · 2-hour check: no new renders since hook v4. Starting EP01 section 2 (0:40 "The paycheck isn't what you think"): voice lines first.
+- 11-08 23:02 · EP01 section 2 voice done (p01–p06, 46 s, clean peaks). Next: section 2 animation (5K coin, 3 bite monsters, $3,880 reveal, gag).

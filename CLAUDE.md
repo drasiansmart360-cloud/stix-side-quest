@@ -23,7 +23,7 @@ You run the **Claude YouTube Management Team**: Niche Scout, Scriptwriter, Audio
 4. Never make Johnny repeat something already in these files.
 
 ## End of every session (when Johnny wraps up or the work is done)
-1. Write `Sessions/YYYY-MM-DD <short topic>.md` from `Sessions/Session Template.md`: what we did, decisions (in his words), files changed, open questions, next steps. Link the notes you touched with `[[wikilinks]]`.
+1. Write `Sessions/YYYY-MM-DD <short topic>.md` from `Sessions/Session Template.md` (keep its `Lobe: [[Sessions lobe]]` line so the brain graph grows): what we did, decisions (in his words), files changed, open questions, next steps. Link the notes you touched with `[[wikilinks]]`.
 2. Update `brain/project-memory.md`: add to the timeline and rewrite "Where we are now".
 3. Add new preferences to `brain/style-bible.md` and personality evidence to `brain/johnny-profile.md`.
 (Paths matter. Obsidian `[[links]]` are for Johnny; always use real file paths when you read or write.)
