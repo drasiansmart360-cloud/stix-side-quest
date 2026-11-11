@@ -1,0 +1,74 @@
+[
+ {
+  "agent": "Niche Scout",
+  "role": "Topics, trends, news-jack pitches",
+  "status": "working",
+  "now": "Watching money news for a 'Why ___ Just ___' pitch (pitch only)",
+  "next": "Weekly study of rising stick-figure 'What If' channels",
+  "updated": "2026-11-10T19:55:00-06:00"
+ },
+ {
+  "agent": "Scriptwriter",
+  "role": "Scripts in Johnny's voice",
+  "status": "working",
+  "now": "EP02 rewrite: Paper Billions hook + 4 numbered cracks",
+  "next": "EP03 hook pass with the same formula",
+  "updated": "2026-11-10T19:55:00-06:00"
+ },
+ {
+  "agent": "Audio Producer",
+  "role": "Voice D, Stix sounds, scene music",
+  "status": "working",
+  "now": "Stix mood SFX set (no voice) + scene music beds",
+  "next": "EP02 narration in Voice D",
+  "updated": "2026-11-10T19:55:00-06:00"
+ },
+ {
+  "agent": "Video Editor",
+  "role": "Remotion scenes and renders",
+  "status": "working",
+  "now": "Re-render EP01 + Shorts with the new choices (due Wed 11)",
+  "next": "Kit v2 + EP02 render",
+  "updated": "2026-11-10T19:55:00-06:00"
+ },
+ {
+  "agent": "Thumbnail Designer",
+  "role": "3 test thumbnails per video",
+  "status": "idle",
+  "now": "Ready for EP02",
+  "next": "EP02 thumbnails: 1-2 words + red number + panicked Stix",
+  "updated": "2026-11-10T19:55:00-06:00"
+ },
+ {
+  "agent": "Title & Description Writer",
+  "role": "Titles, descriptions, chapters",
+  "status": "idle",
+  "now": "Ready for EP02",
+  "next": "EP02 question titles + news-style description with sources",
+  "updated": "2026-11-10T19:55:00-06:00"
+ },
+ {
+  "agent": "Reviewer",
+  "role": "Fact, math and consistency checks",
+  "status": "working",
+  "now": "Number-consistency sweep (one number per quantity)",
+  "next": "Fact-check EP02 math sheet",
+  "updated": "2026-11-10T19:55:00-06:00"
+ },
+ {
+  "agent": "Publisher",
+  "role": "Uploads and schedule",
+  "status": "waiting",
+  "now": "Waiting for the re-rendered EP01 + Shorts",
+  "next": "Johnny re-uploads and publishes Thu 12 Nov",
+  "updated": "2026-11-10T19:55:00-06:00"
+ },
+ {
+  "agent": "Improvement Coach",
+  "role": "Self-improving loop",
+  "status": "working",
+  "now": "Paper Billions study done; competitor loop added to stix-improve",
+  "next": "After launch: read CTR and retention, keep or drop each rule",
+  "updated": "2026-11-10T19:55:00-06:00"
+ }
+]

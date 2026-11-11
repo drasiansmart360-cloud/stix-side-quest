@@ -34,7 +34,10 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - Caption style borrowed from reel 2 (raycfu): a big two-tone title at the top (white + **gold keywords**) with a small open-loop subtitle under it, on top of our mixed caption fonts.
 - Skipped from reel 2: the "comment a keyword → get a DM link" funnel. It needs a DM automation tool, we have no product to send yet, and YouTube doesn't support it. Revisit when there's a free guide or affiliate link to give away.
 
-## ✅ CHANNEL VOICE (locked 2026-11-08, until Johnny says otherwise)
+## ✅ CHANNEL VOICE = Voice D (locked 2026-11-10, Johnny: "Voice D")
+- **Narrator = Voice D:** Kokoro blend **40% am_onyx + 60% am_michael** (`stix-tools/stix-video/voices/onyx40_michael60.pt`), speed **0.82**, crisp documentary style (picked from the Paper Billions lineup). `tools/gen_vo_kokoro.py` uses it by default with Paper Billions pacing (`pb_pause`): 0.25 s sentence ends, 0.45 s before a number, commas capped at 0.15 s. Test 11-10: **161 wpm**, 0 silences over 0.6 s. Sample: `references/voiceD-test.mp3`. EP01 stays in Voice B.
+
+## ~~CHANNEL VOICE (locked 2026-11-08)~~ superseded 2026-11-10 by Voice D ↑
 - **Narrator = "Voice B":** a Kokoro-82M style blend, **50% am_fenrir + 50% am_adam** (`stix-tools/stix-video/voices/fenrir50_adam50.pt`), speed 0.95, no pitch shift. Generate with `tools/gen_vo_kokoro.py`.
 - Johnny's path to it: rejected his pitched clone ("I do not like this voice AT ALL, it sounds like the voice was just deepened"). Liked Fenrir but "just a bit too high pitched… needs a little more deepness like Adam, but not exactly to how deep his voice is". Picked **B** from the blends.
 - License: Kokoro is Apache 2.0 → free and monetization-safe. Tick "Altered or synthetic content" on uploads.
@@ -127,3 +130,62 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - On-screen estimate lower thirds for every derived number; outro keeps "I'm Johnny" in the AI narrator voice (disclosed). AI-disclosure line on every description.
 - Short B cliffhanger hides the big total; end screen = last 12 s (video left, subscribe right).
 
+## Stix = faces only, NO sounds (2026-11-10, Johnny, supersedes "Stix = sound effects only")
+- Johnny: "the sounds for Stix sound unrealistic, just give him facial emotions that are very expressive and easy to understand."
+- Stix makes no sound at all. His reaction beats stay as silent moments: the music swells (not ducked) and his face does the work.
+- Faces (`Stix.tsx`): neutral, happy, laugh, determined, shocked, angry, sad, despair. Each has big readable features plus an FX (tears, anger vein + red face, shock lines, blush, gloom lines), a squash "pop" when the feeling changes and a game-style emoji bubble for 1.8 s. Gallery: composition `QA-StixMoods`.
+
+## No background hum (2026-11-10, Johnny)
+- Johnny: "I hear a buzz sound in the background which can be very annoying or irritating."
+- Cause: the theme's sustained sub-bass note + a constant noise floor/crackle + a 55 Hz drone SFX (76% of the energy in quiet gaps was below 160 Hz).
+- Rule: no sustained sub-bass, noise floors or drones under narration. Music is high-passed at 110 Hz; every master adds a 70 Hz high-pass. Check quiet gaps with `stix-tools/quiet.py` before calling a mix done.
+
+
+## EP02+ upgrade from the Paper Billions study (2026-11-10, Johnny)
+Study: [[Paper Billions study]]. Johnny: "replicate the voice, the animation style/editing style, captions (keeping 3-5 words each line), try implementing quality motion graphics. Also, do not use italic font instead a brand font that will be unique to use, stop and use real screenshots from Google or Pinterest, cut deadspace (anything above 100ms), Not every popup needs to be animated but keep it interesting, and do not round corners for box, images, and labels."
+- **Captions:** 3–5 words per line, on every narrated line. One line at a time, key word in accent color.
+- **Brand font, never italic.** Default pick (Johnny can change): **Bricolage Grotesque ExtraBold** for captions and labels (free, OFL, unusual shapes that look like ours), **Anton** for big numbers and thumbnails, **JetBrains Mono** for clocks, receipts and HUD numbers. Retire Bangers and Permanent Marker (they're slanted). This supersedes "several fonts the whole time" in Visuals.
+- **Square corners everywhere:** boxes, images, screenshots, labels, lower thirds, buttons (border-radius 0). Thick dark outline + hard drop shadow instead.
+- **Real screenshots:** news headlines, official pages (IRS, BLS, the app's own pay page), real posts and real photos, framed in a square box with a small source tag ("Source: IRS.gov"). Never full screen and never left raw: always cropped, annotated or highlighted (that's what keeps it fair use and not "reused content"). Pinterest/Google Images are only for *finding* an image; we use it only when the original source is clear and it's news, official or free-licensed (Wikimedia Commons, Unsplash, Pexels). No other creators' art or thumbnails.
+- ~~**Dead space:** no gap longer than **100 ms**~~ (superseded 11-10 by the Paper Billions pace, below). Old rule: no gap longer than 100 ms between narrated sentences (measure it; trim in `gen_vo_kokoro.py`). Visual beats that need a pause get covered by a SFX or a picture change, not silence.
+- **Motion:** quality motion graphics (number counters, data-as-objects, split screens, clock HUD), but **not every popup animates**: about half of the elements just cut in, so the animated ones hit harder.
+- **Story formulas from the study:** paradox hook → "The short answer…" → "The long answer starts…"; numbered "cracks"/levels; every big number turned into *your* number; 2–3 s side-character skits every 30–60 s.
+- **News-jack lane:** a money story that hits regular people → a "Why ___ Just ___" video within 72 hours (Johnny OKs the topic).
+- **Narrator voice:** our own Kokoro blend in the crisp, dry documentary style (we never clone the reference). Lineup to pick from: `references/doc-voice-lineup.mp3` (A–D; C and D match his ~165 wpm). **Johnny picked D (2026-11-10).**
+
+## Johnny's answers on the EP01 build choices (2026-11-10)
+- **Music per scene (supersedes "theme under the whole video"):** Johnny: "I like the theme song, but maybe not for the whole entire video, different sound tracks that fit with the scene and the sound effects in the scene should be played as well." → The Stix Quest Theme plays only on the intro, section title stings and the outro. Each scene gets its own bed that fits its mood (tense / curious / sad / hopeful / hype / heist-clock), all made by us in code (`gen_music.py`), no hum (110 Hz high-pass). The scene's SFX always play on top.
+- **Stix gets sound again, in clear quality (supersedes "faces only, NO sounds"):** Johnny: "If you can also make a clearer-voice (i guess sound effect) sound for Stix the way you did for the narrator, it would be amazing, but yes keep the sound effects" + "make sure the audio from stix's voice is clear quality but still unique to his character." → Stix makes short, clean reaction sounds and interjections (gasp, "huh?!", "ohh no", "ayy!", "bro…", sigh, laugh), made with Kokoro like the narrator (clean, no clone artifacts) and his own distinct timbre. The expressive faces stay. Lineup: `references/stix-sound-lineup.mp3`.
+- **Slang:** "add little slang". Keep 4–8 per long-form, right after facts.
+- **No inconsistent numbers:** Johnny: "I want no inconsistencies, if the first is 19 than it should be 19 in the second." → Once a number is said, every later mention (VO, card, lower third, Short, thumbnail, description) shows the same value. If a different scenario gives a different number, don't show the second number at all unless the narration explains it. EP01's "~23 months" lower third was changed (11-10).
+- **Brand logos:** Johnny: "Add brand logo just to be visually appealing to the eye." → When a real brand is named (DoorDash, the IRS, Nvidia…), show its real logo small and square-framed next to the name, for recognition only (editorial use: never imply a sponsor, never edit the logo).
+- **Always do the extra steps:** Johnny: "always remember to do the extra steps that make audiences want to click on a video or stay on a video." → Every video gets the full click/stay checklist without being asked: question title, 1–2 word + number thumbnail, hook in 5 s, open loops, numbered sections, a picture change every 2–3 s, logos and real screenshots, a comment question, chapters, end screen.
+- Kept as is: title cards, rewritten lines, the outro "I'm Johnny", the AI disclosure, Short B's cliffhanger, the end screen.
+
+## Johnny's answers on the Paper Billions questions (2026-11-10)
+- **Fonts:** defaults OK (Bricolage Grotesque ExtraBold captions/labels, Anton big numbers, JetBrains Mono clocks). Johnny: "italics can be added, but when it is emphasizing something like a place or a certain name that has emotion to its name + bold". → Italic is allowed **only** as bold-italic on an emotional place or name ("*Ohio*", "*the IRS*"); everything else stays upright.
+- **EP02 rework:** yes. Paper Billions hook formula + numbered "cracks" for the 4 costs.
+- **Screenshots:** OK as written above.
+- **News-jack lane:** "yes, pitch only". Claude pitches a "Why ___ Just ___" video within 24 h; Johnny decides.
+- **Pacing (supersedes the strict 100 ms dead-space rule):** Johnny: "I don't want it to be strict, but the way the narrator spoke in the video I sent… is the pace I want you to match for the videos." → Match the Paper Billions narrator: **~155–160 wpm overall**, short natural pauses at sentence ends (~0.25 s), a slightly longer beat (~0.45 s) right before a big number or reveal, commas ~0.15 s. Still no dead air: no silence over ~0.6 s unless a skit or SFX fills it. `gen_vo_kokoro.py` does this automatically; measure wpm on every episode.
+
+## Stix = faces + mood sound effects, NO voice (2026-11-10 night, Johnny — supersedes "Stix gets sound again, in clear quality")
+- Johnny: "I do not like stix's sound, it sounds very robotic, maybe don't give it any sound effects or a voice, and just keep it to facial expressions and sound effects to help emphasize the mood/feeling that Stix is in."
+- Stix makes **no vocal sound at all** (no voice, no gasps, no Kokoro or clone sounds). His feelings come from his face + **non-vocal mood SFX**: e.g. shock = record scratch / zoom hit, sad = slow sad-trombone or rain, anger = rumble / steam hiss, joy = chime / coin sparkle, dread = low heartbeat (no sustained sub-bass, see the no-hum rule), shame = small "womp". The Stix sound lineup is retired.
+
+## Answers 2026-11-10 night (Still open list)
+- Re-render EP01 + both Shorts before Thursday with the new choices: **yes**.
+- Real brand logos next to names + our Stix logo as YouTube's branding watermark (Studio → Customization → Branding): **yes**.
+- EP02 stays **Sat 14 Nov 11 am CT** (slip to Mon 16 only if not done Fri night).
+- EP02 titles = the question in the viewer's head: **yes**. EP02 thumbnails = 1–2 words + one red number + panicked Stix: **yes**.
+
+## Dashboard follows the channel (2026-11-10, Johnny)
+- Johnny: "update this dashboard anytime any updates to the YouTube channel is created." → Every session that changes the channel updates the HQ dashboard before it ends (see CLAUDE.md). The HQ loop compares video count and stats each run and logs any change it finds.
+- Clarified (2026-11-10): "if any posts, thumbnails, or shorts are uploaded, update this data, and update the statistics of the channel daily." → HQ dashboard has an **Uploads** table (every video/Short: type, status, thumbnail set, views, likes, comments) and a **Channel by day** table. The HQ loop refreshes both once a day (Composio YouTube if connected = free; else vidIQ, 5 credits, paused under 10 credits).
+
+## Detailed scenic backgrounds, stick-figure Stix (2026-11-10, Johnny)
+- Johnny (sharing Ronnie Finance `ubxQLASBL5s`): "This video uses beautiful, high-quality detailed background (scenic picture), I want you to utilize this while still keeping that stick-man form."
+- → From EP02 on, every set is a **detailed illustrated scene** (comic style: clean outlines, soft shading, real perspective, story props that match the line), and Stix stays the same coded stick figure animated on top. One fixed style prompt so every scene matches. Study: [[Ronnie Finance backgrounds study]].
+- Source at $0: local FLUX.1-schnell (Apache 2.0) on the RTX 4080. Johnny OK'd the download 11-10 (real size ~34 GB: diffusers weights). Env `stix-tools/flux-env`, model `stix-tools/models/FLUX.1-schnell`, generator `stix-video/tools/gen_bg.py` (4-bit transformer, 8-bit T5, CPU offload; one fixed STYLE prompt; scenes have no people, Stix is drawn on top). Writes `public/<ep>/bg/<id>.png` 1920×1080.
+- Test 11-10: 3 EP02 backgrounds look right (kitchen, parking lot, tax desk), ~1 min each. The model scrambles any text ("Galver Prices", fake gas prices), so prompts keep signs/screens blank and all real words and numbers are Remotion overlays (one number per quantity).
+- **Locked for EP02 (2026-11-10, Johnny: "Do what you recommend is best")**: this FLUX comic style is the EP02 background style. Scene prompts must ask for *blank* signs/screens/boards and never name prices or words (asking for "a sign showing prices" makes the model write gibberish). Make 2–3 seeds per scene, keep the cleanest, and cover any small stray text with props/overlays. Blank boards and screens are where our real numbers go (Remotion overlays, square frames).

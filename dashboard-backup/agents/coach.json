@@ -1,0 +1,7 @@
+{
+  "current": "Pass 1 done: fixed EP02/EP03 running under 8 min, corrected a math error in EP03, closed 2 research items, logged 4 new mistakes → rules, added December topic queue.",
+  "name": "Improvement Coach (stix-improve loop)",
+  "order": 9,
+  "role": "Re-reads Johnny's preferences, audits everything, checks trends, rewrites, logs its own mistakes as rules",
+  "status": "done"
+}

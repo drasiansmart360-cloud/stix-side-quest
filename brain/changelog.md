@@ -15,3 +15,5 @@
 - New `session_digest.py` pulls Johnny's own messages + signals (CAPS, slang, approvals, pushback) from a transcript.
 - New `brain/johnny-profile.md` (voice, values, decision style, open questions), built from session 1's digest.
 - Session 1 reviewed and logged in `reviewed-sessions.txt`.
+- 2026-11-10: Re-rendered EP01 + Day-1 Shorts as v2 (previews/*-final-v2.mp4, -14 LUFS): own code-composed bed per scene (tools/gen_beds.py, 110 Hz HP; theme only on hook/stings/outro), Stix = faces + non-vocal mood SFX (stix_* in gen_sfx.py), monthly gap shown as $248 everywhere on screen, Short A 72.5¢ caption + DoorDash logo (Wikimedia Commons, public domain).
+- 2026-11-10: Re-voiced EP01 m10/c06 ("two hundred and forty-eight", "two-forty-eight gap") and Short A a03 ("seventy-two and a half cents") in Voice B (gen_vo_kokoro.py new --voice/--speed/--legacy-pauses flags); re-rendered Money, Card and Short A; v2 files re-mastered (-14 LUFS), narration now matches the screen.

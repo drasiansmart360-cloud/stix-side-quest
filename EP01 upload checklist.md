@@ -68,4 +68,23 @@ The video shows two dashed boxes there. Line the elements up on top of them:
 - Next: after the reset, run YOUTUBE_GET_VIDEO_DETAILS_BATCH on the 3 IDs (match each Short by its length: A 49.6 s, B 47.8 s), then YOUTUBE_UPDATE_VIDEO with title/description/tags/category 27 from metadata/november-uploads.json, privacy_status stays private.
 - Johnny in Studio: Altered/synthetic = Yes, not made for kids, thumbnails A/B/C Test & Compare (EP01).
 - Auto-uploader (`stix-video/tools/yt_upload.py` + `stix-tools/composio-env`) is built, but 3 Composio API keys (ck_, ak_, fresh ak_) got 401 from backend.composio.dev. Ask Composio support which key type the Python SDK needs.
+- **2026-11-10 18:24 CT (scheduled run, still blocked):** `quotaExceeded` (403) again on the first read (YOUTUBE_GET_VIDEO_DETAILS_BATCH) and on the one retry. Nothing was set; all 3 stay Private with their upload defaults. Short A vs B (A = DoorDash, 49.6 s; B = $60K/$3.17, 47.8 s) **not matched yet**: matching needs the same API call. The quota did not reset as expected, or something else on this Google project is using it up. Next: run again after 2 am CT, or paste the metadata in Studio by hand. Johnny still ticks in Studio: Altered/synthetic content = Yes, Not made for kids, EP01 thumbnails A/B/C (`thumbnails/ep01/*_v2.png`) in Test & Compare. Studio: [EP01](https://studio.youtube.com/video/cotgyyMjht4/edit) · [WS2APu09ztU](https://studio.youtube.com/video/WS2APu09ztU/edit) · [5JsvOqf0FsI](https://studio.youtube.com/video/5JsvOqf0FsI/edit)
 
+## Re-upload needed (2026-11-10 18:40 CT)
+- The 3 videos uploaded 11-09 have the OLD audio (background hum + Stix sounds). New finals (hum removed, Stix silent with expressive faces), all -14 LUFS, in `C:/Users/johnt/stix-tools/stix-video/previews/`:
+  - `ep01-full-final.mp4` (8:19)
+  - `shorts-day01-A-final.mp4` (DoorDash) and `shorts-day01-B-final.mp4` ($60K/$3.17)
+- Johnny: upload the 3 new files as Private, paste details from [[november-uploads]], tick Altered/synthetic = Yes + Not made for kids, then delete the 3 old uploads (cotgyyMjht4, WS2APu09ztU, 5JsvOqf0FsI) himself.
+- Thumbnails A/B/C Test & Compare: add when publishing (Johnny: the test only works once the video is public).
+
+## Final uploads (2026-11-10 18:49 CT): DONE, Private
+- Johnny uploaded the fixed files (no hum, Stix silent) and deleted the old ones. Claude set title/description/tags/privacy through **vidIQ** (15 of 150 free credits):
+  - EP01 Why You're Broke on $60K a Year (8:20): https://studio.youtube.com/video/SoPfAktVBWs/edit
+  - Short A Is DoorDash Actually Worth It? (50 s): https://studio.youtube.com/video/0UxwnAmMYz8/edit
+  - Short B $60K a Year and $3.17 in the Bank?? (48 s): https://studio.youtube.com/video/JvM_vj-9I7M/edit
+- Johnny already ticked Altered/synthetic = Yes + Not made for kids.
+- Disclosure line updated everywhere: "AI disclosure: the narrator is a synthetic AI voice. Stix makes no sounds."
+- Thursday 12 Nov: publish Short A 12:00, EP01 13:00 (then thumbnails A/B/C in Test & Compare), Short B 18:30 (Related video = EP01).
+- vidIQ is linked to both of Johnny's channels; always use channelId UC0TJx-hQfy2fKQpYN7E5rgQ (StixSideQuest), never DrAsianSmart.
+
+- 2026-11-10 20:01 CT: v2 Pair 1 uploaded Private by Johnny; details set via vidIQ. EP01 = 1VjOckMDiRk, Short A (DoorDash) = sUrEFF3Pi5o, Short B ($3.17) = wM6rtN5CQeY. Old copies SoPfAktVBWs / 0UxwnAmMYz8 / JvM_vj-9I7M: Johnny deletes. vidIQ credits left: 10.

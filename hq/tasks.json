@@ -1,0 +1,154 @@
+[
+ {
+  "id": "t04",
+  "task": "Publish Pair 1 (EP01 + 2 Shorts)",
+  "owner": "Publisher",
+  "stage": "Waiting on Johnny",
+  "due": "2026-11-12",
+  "kind": "long"
+ },
+ {
+  "id": "t05",
+  "task": "EP02 script rewrite (hook + cracks)",
+  "owner": "Scriptwriter",
+  "stage": "Doing",
+  "due": "2026-11-11",
+  "kind": "long"
+ },
+ {
+  "id": "t06",
+  "task": "Kit v2 components (square, captions, HUD, logos)",
+  "owner": "Video Editor",
+  "stage": "Doing",
+  "due": "2026-11-12",
+  "kind": "long"
+ },
+ {
+  "id": "t07",
+  "task": "Scene music beds (6 moods)",
+  "owner": "Audio Producer",
+  "stage": "Backlog",
+  "due": "2026-11-12",
+  "kind": "long"
+ },
+ {
+  "id": "t08",
+  "task": "EP02 narration in Voice D",
+  "owner": "Audio Producer",
+  "stage": "Backlog",
+  "due": "2026-11-12",
+  "kind": "long"
+ },
+ {
+  "id": "t09",
+  "task": "EP02 screenshots + brand logos",
+  "owner": "Video Editor",
+  "stage": "Backlog",
+  "due": "2026-11-13",
+  "kind": "long"
+ },
+ {
+  "id": "t10",
+  "task": "EP02 render + master (-14 LUFS)",
+  "owner": "Video Editor",
+  "stage": "Backlog",
+  "due": "2026-11-13",
+  "kind": "long"
+ },
+ {
+  "id": "t11",
+  "task": "EP02 thumbnails A/B/C",
+  "owner": "Thumbnail Designer",
+  "stage": "Backlog",
+  "due": "2026-11-13",
+  "kind": "long"
+ },
+ {
+  "id": "t12",
+  "task": "EP02 titles, description, chapters",
+  "owner": "Title & Description Writer",
+  "stage": "Backlog",
+  "due": "2026-11-13",
+  "kind": "long"
+ },
+ {
+  "id": "t13",
+  "task": "EP02 Shorts: standalone + cliffhanger",
+  "owner": "Video Editor",
+  "stage": "Backlog",
+  "due": "2026-11-14",
+  "kind": "short"
+ },
+ {
+  "id": "t14",
+  "task": "Paper Billions study",
+  "owner": "Improvement Coach",
+  "stage": "Done",
+  "due": "2026-11-10",
+  "kind": "long"
+ },
+ {
+  "id": "t15",
+  "task": "Voice D locked + Paper Billions pacing",
+  "owner": "Audio Producer",
+  "stage": "Done",
+  "due": "2026-11-10",
+  "kind": "long"
+ },
+ {
+  "id": "t16",
+  "task": "Stix sound lineup (rejected: faces + mood SFX instead)",
+  "owner": "Audio Producer",
+  "stage": "Done",
+  "due": "2026-11-10",
+  "kind": "long"
+ },
+ {
+  "id": "t17",
+  "task": "EP01 19-vs-23 months fix (source)",
+  "owner": "Reviewer",
+  "stage": "Done",
+  "due": "2026-11-10",
+  "kind": "long"
+ },
+ {
+  "id": "t18",
+  "task": "Re-render EP01: scene music, Stix mood SFX, fixed lower third",
+  "owner": "Video Editor",
+  "stage": "Backlog",
+  "due": "2026-11-11",
+  "kind": "long"
+ },
+ {
+  "id": "t19",
+  "task": "Re-render Shorts A + B (DoorDash logo on A)",
+  "owner": "Video Editor",
+  "stage": "Backlog",
+  "due": "2026-11-11",
+  "kind": "short"
+ },
+ {
+  "id": "t20",
+  "task": "Stix mood SFX set (non-vocal)",
+  "owner": "Audio Producer",
+  "stage": "Backlog",
+  "due": "2026-11-11",
+  "kind": "long"
+ },
+ {
+  "id": "t21",
+  "task": "Johnny re-uploads EP01 + Shorts in Studio",
+  "owner": "Johnny",
+  "stage": "Waiting on Johnny",
+  "due": "2026-11-12",
+  "kind": "long"
+ },
+ {
+  "id": "t22",
+  "task": "Answer the 6 open questions",
+  "owner": "Johnny",
+  "stage": "Done",
+  "due": "2026-11-10",
+  "kind": "long"
+ }
+]

@@ -51,3 +51,10 @@ Lobe: [[Sessions lobe]]
 - Johnny watches `ep01-full-final.mp4` + both Shorts, answers the choices.
 - Upload as Private per [[EP01 upload checklist]] (Thu 12 Nov 1 pm CT).
 - `audit.py` still expects Stix voice lines; update it for sounds-only.
+
+## 11-10: buzz fix + Stix faces only
+- Johnny: "I hear a buzz sound in the background… also the sounds for Stix sound unrealistic, just give him facial emotions that are very expressive and easy to understand."
+- Buzz = sustained sub-bass + noise floor in the theme, the hook's tense pad and a 55 Hz drone. Theme regenerated without them and high-passed; masters add a 70 Hz guard. Quiet-gap energy below 80 Hz: 37.5% to 0.3% (EP01), Shorts 0.2-0.3%.
+- Stix: all sounds removed (EP01 + Shorts); new expressive faces (8 feelings, FX, pop, emote bubble). Re-rendered EP01 (8:19) + both Shorts at -14 LUFS.
+- Uploads: the scheduled metadata task ran at 18:24 (the app was closed overnight) and still hit quotaExceeded. The old uploads need replacing; see [[EP01 upload checklist]].
+

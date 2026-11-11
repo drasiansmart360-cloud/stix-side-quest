@@ -23,7 +23,7 @@ You run the **Claude YouTube Management Team**: Niche Scout, Scriptwriter, Audio
 4. Never make Johnny repeat something already in these files.
 
 ## End of every session (when Johnny wraps up or the work is done)
-1. Write `Sessions/YYYY-MM-DD <short topic>.md` from `Sessions/Session Template.md` (keep its `Lobe: [[Sessions lobe]]` line so the brain graph grows): what we did, decisions (in his words), files changed, open questions, next steps. Link the notes you touched with `[[wikilinks]]`.
+1. Write `Sessions/YYYY-MM-DD <short topic>.md` from `Sessions/Session Template.md`: what we did, decisions (in his words), files changed, open questions, next steps. Link the notes you touched with `[[wikilinks]]`.
 2. Update `brain/project-memory.md`: add to the timeline and rewrite "Where we are now".
 3. Add new preferences to `brain/style-bible.md` and personality evidence to `brain/johnny-profile.md`.
 (Paths matter. Obsidian `[[links]]` are for Johnny; always use real file paths when you read or write.)
@@ -40,7 +40,7 @@ You run the **Claude YouTube Management Team**: Niche Scout, Scriptwriter, Audio
 | Thumbnails (coded, $0) | `thumbnails/render_*.js`, `thumbnails/epXX/` |
 | Memory: style bible, profile, mistakes, changelog | `brain/` |
 | Session notes | `Sessions/` |
-| Team dashboard (live) | https://claude.ai/artifact/MeRGUhckUhgRyY57hgFaod (DB via ArtifactData) |
+| Team dashboard (live) | https://claude.ai/artifact/MeRGUhckUhgRyY57hgFaod (DB via ArtifactData: agents, tasks, log, metrics/current). Backup + rebuild steps: `dashboard-backup/` |
 | Self-improving loop | `.claude/skills/stix-improve/` (audit: `python3 .claude/skills/stix-improve/scripts/audit.py .`) |
 
 ## Non-negotiables
@@ -48,4 +48,5 @@ You run the **Claude YouTube Management Team**: Niche Scout, Scriptwriter, Audio
 - Honest: never claim we did a hustle we didn't; every number in a title appears in the video; math is computed, not guessed.
 - Long-form 8–10 min (audit counts ≥1,150 spoken words); Shorts 35–55 s.
 - Never publish, schedule or delete on YouTube without Johnny's OK (until he says otherwise in the style bible).
+- **Dashboard follows the channel (Johnny, 11-10: "update this dashboard anytime any updates to the YouTube channel is created"):** right after ANY change to the channel (upload, title/description/thumbnail edit, publish, schedule, About/branding change, new stats checked), update the HQ dashboard https://claude.ai/artifact/MeRGUhckUhgRyY57hgFaod in the same session: the task card's stage/note, the agent's Now/Next, metrics/current (subs, views, videos, phase, updated) and a log row if something was tried. The `stix-hq-loop` also catches channel changes every 2 h.
 - Write in Johnny's voice: comforting, real, a little Gen Z slang after facts, Stix fills the gaps.

@@ -49,3 +49,9 @@ Claude posts a status update every 2 hours while building. Johnny makes the fina
 - 11-09 04:51 · 2-hour check: no new renders since 02:51 (EP01 session idle overnight). Still ~18%. Next: 1:50 "Follow the money" scene.
 - 11-09 06:51 · 2-hour check: no change (EP01 session still idle). 2-hour auto-updates paused to save tokens; restart them in the EP01 session when building resumes.
 - 2026-11-09 17:44: Pair 1 uploaded as Private by Johnny (EP01 cotgyyMjht4, Shorts WS2APu09ztU + 5JsvOqf0FsI). Details fill waits for the YouTube quota reset (2 am CT).
+
+## Upload status
+- **2026-11-10 18:24 CT (scheduled run, still blocked):** `quotaExceeded` (403) again on the first read (YOUTUBE_GET_VIDEO_DETAILS_BATCH) and on the one retry. Nothing was set; all 3 stay Private with their upload defaults. Short A vs B (A = DoorDash, 49.6 s; B = $60K/$3.17, 47.8 s) **not matched yet**: matching needs the same API call. The quota did not reset as expected, or something else on this Google project is using it up. Next: run again after 2 am CT, or paste the metadata in Studio by hand. Johnny still ticks in Studio: Altered/synthetic content = Yes, Not made for kids, EP01 thumbnails A/B/C (`thumbnails/ep01/*_v2.png`) in Test & Compare. Studio: [EP01](https://studio.youtube.com/video/cotgyyMjht4/edit) · [WS2APu09ztU](https://studio.youtube.com/video/WS2APu09ztU/edit) · [5JsvOqf0FsI](https://studio.youtube.com/video/5JsvOqf0FsI/edit)
+- 2026-11-10 18:49: Pair 1 final files uploaded + details set (Private): EP01 SoPfAktVBWs, Short A 0UxwnAmMYz8, Short B JvM_vj-9I7M. Johnny publishes Thu 12 Nov.
+
+- 2026-11-10 20:01 CT: v2 Pair 1 uploaded Private by Johnny; details set via vidIQ. EP01 = 1VjOckMDiRk, Short A (DoorDash) = sUrEFF3Pi5o, Short B ($3.17) = wM6rtN5CQeY. Old copies SoPfAktVBWs / 0UxwnAmMYz8 / JvM_vj-9I7M: Johnny deletes. vidIQ credits left: 10.

@@ -95,3 +95,12 @@ Send changed files with SendUserFile when he'd want to see them (contact sheets,
 - On demand: Johnny says "run the loop".
 - Weekly: after launch, a Sunday scheduled task runs this skill before the weekly approval (set it up only when Johnny asks, with the YouTube connector linked).
 - Within one session: `/loop` can repeat it, but one pass per day is plenty. More passes churn the content without adding new information.
+
+## Competitor study loop (added 2026-11-10, Johnny: "keep studying to have a self-improvement loop for long-form videos and short-form")
+Run once before each new long-form and once a week for Shorts. Keep it cheap (about 40–60 vidIQ credits):
+1. `vidiq_outliers` (thisMonth, maxSubscribers 300K) for our niche words ("money what if", "side hustle", "stickman finance") + one news check ("why ___ just ___" money stories from the last 72 h).
+2. Pick the **1** best breakout. `vidiq_video_transcript` (5) always; `vidiq_video_watch` (25) only if the visuals are new to us.
+3. Write 3 rules max into `Resources/<Channel> study.md` (same layout as [[Paper Billions study]]): why it got clicked, why people stayed, what we take.
+4. Apply **one** rule to the next video as a test, and log it in `brain/changelog.md` as "TEST: <rule> on EP0X".
+5. 48 h after that video goes live, compare CTR / average view duration / retention at 0:30 with our last video. Keep the rule (style bible) or drop it (changelog). Log mistakes in the mistakes log as usual.
+Studied so far: [[Ink Explainer study]] (11-08), [[Paper Billions study]] (11-10).

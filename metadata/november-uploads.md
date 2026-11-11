@@ -35,7 +35,7 @@ Chapters:
 
 Notes: Take-home varies by state, benefits and deductions. Interest math assumes 24% APR on $6,200 with fixed payments.
 This is education, not financial advice. Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
 
@@ -82,7 +82,7 @@ Notes: Example pay only: delivery pay varies by city, time and tips. Car cost us
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -129,7 +129,7 @@ Notes: Example: $6,200 balance, 24% APR, minimum = 1% of balance + interest (flo
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -162,7 +162,7 @@ Notes: Example numbers: 20 items at $8, 14 sold at $28, ~13.25% + $0.40/order in
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -195,7 +195,7 @@ Notes: Example: $15/hr × 20 hrs × 2 weeks = $600 gross; FICA 7.65% = $45.90. F
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -228,7 +228,7 @@ Notes: Pay varies a lot by location; check local rates. Overtime rules depend on
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -261,7 +261,7 @@ Notes: Late fees and credit reporting vary by company; read your plan's terms.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -294,7 +294,7 @@ Notes: Illustrative: ~$152/month, 7% average annual return compounded monthly, b
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -327,7 +327,7 @@ Notes: Rates vary widely; examples only. Read contracts carefully, especially us
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```
@@ -360,7 +360,7 @@ Notes: Examples at 9% APR. Your rate depends on credit and lender.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quest every 2 days, Shorts daily. Subscribe: youtube.com/@StixSideQuest
-AI disclosure: the narrator is a synthetic AI voice (Kokoro), and Stix's reaction sounds are made with an AI clone of the creator's own voice.
+AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```

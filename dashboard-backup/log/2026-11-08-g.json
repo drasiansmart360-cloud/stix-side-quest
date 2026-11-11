@@ -1,0 +1,6 @@
+{
+  "change": "After-every-session learning: hooks queue each session; next session reviews it and updates Johnny's personality profile, style bible and mistakes log",
+  "date": "2026-11-08",
+  "result": "Session 1 reviewed; johnny-profile.md created",
+  "why": "Johnny wants the videos to sound like him without repeating himself"
+}

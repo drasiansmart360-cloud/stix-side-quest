@@ -1,0 +1,38 @@
+[
+ {
+  "date": "2026-11-08",
+  "change": "Studied Ink Explainer: new picture every 1.8 s",
+  "why": "Our shots held 10-40 s",
+  "result": "Paper cards, split screens added to EP01"
+ },
+ {
+  "date": "2026-11-10",
+  "change": "Removed the hum from the theme music",
+  "why": "Johnny heard a buzz",
+  "result": "Quiet gaps checked with quiet.py"
+ },
+ {
+  "date": "2026-11-10",
+  "change": "Studied Paper Billions (712K views in 2 days)",
+  "why": "Learn why news explainers get clicked",
+  "result": "New EP02 rules: hook formula, cracks, captions, square frames"
+ },
+ {
+  "date": "2026-11-10",
+  "change": "Narrator switched to Voice D at 161 wpm",
+  "why": "Match the Paper Billions pace",
+  "result": "Test: no silence over 0.6 s"
+ },
+ {
+  "date": "2026-11-10",
+  "change": "One number per quantity rule",
+  "why": "EP01 showed 19 and 23 months",
+  "result": "Lower third fixed; mistake #23 logged"
+ },
+ {
+  "date": "2026-11-10",
+  "change": "Stix voice/sounds dropped for good; faces + mood SFX",
+  "why": "Johnny: Kokoro Stix sounds felt robotic",
+  "result": "Rule saved; lineup retired"
+ }
+]

@@ -1,0 +1,7 @@
+{
+  "current": "EP01 v2 math re-checked. Short 1 updated to the IRS 2026 mileage rate (72.5¢).",
+  "name": "Reviewer (QA)",
+  "order": 7,
+  "role": "Math, sources, policy scan before publish",
+  "status": "working"
+}

@@ -8,6 +8,7 @@ updated: 2026-11-09
 > ✅ **2026-11-08 23:03: Johnny: "defaults OK".** All defaults below are now decisions (voice A, script OK, original music, 12 / 1 / 6:30 pm, AI disclosure on, gag pace, Stix voice kept, 9:16 cuts yes, Claude picks topics, style-match only). New questions go in a new section below.
 
 ## EP01 build choices (11-09): what Claude picked while you were out
+> ✅ **2026-11-10 Johnny's answers:** 1 scene-fitting soundtracks, theme not the whole video · 2 Stix gets clear, unique reaction sounds · 3/4/7/8/10/11 keep · 5 no inconsistent numbers (19 must stay 19) · 6 a little slang, Stix audio clear · 9 add brand logos. Saved in the style bible.
 > ✅ **2026-11-09: Johnny: "defaults OK".** All 11 defaults are now decisions.
 Watch: `C:/Users/johnt/stix-tools/stix-video/previews/ep01-full-final.mp4` (8:19) + `shorts-day01-A-final.mp4` + `shorts-day01-B-final.mp4`. Reply by number or **"defaults OK"**.
 1. **Music:** our own Stix Quest Theme (`theme_bed`) under the whole video; the sting on every section title card. *Default: keep*
@@ -44,3 +45,21 @@ Answer by number, or just say **"defaults OK"** and Claude uses the default for 
 ## Later (no rush)
 9. Want a free **TikTok/IG vertical cut** of every Short too (same file, posted by you)? *Default: yes, Claude exports 9:16 files*
 10. Any **topics you personally care about** (gaming, sneakers, cars…) so stories feel like your world? *Default: Claude picks from trends*
+
+## Paper Billions upgrade (11-10) — answer before we build EP02
+> ✅ **2026-11-10 answered:** 1 Voice D · 2 defaults OK (bold-italic only on emotional places/names) · 3 yes · 4 OK · 5 yes, pitch only · 6 not strict: match the Paper Billions narrator's pace.
+1. ✅ **Answered 11-10: Voice D.** ~~Narrator voice: listen to `references/doc-voice-lineup.mp3` (A–D). Default: C~~
+2. **Brand font:** Bricolage Grotesque ExtraBold for captions/labels + Anton for big numbers + JetBrains Mono for clocks/receipts. No italics anywhere. *Default: OK*
+3. **EP02 rework:** keep the DoorDash topic, but rewrite the hook with the Paper Billions formula ("The app said $880. You didn't make $880." → short answer → long answer), and use numbered "cracks" for the 4 costs. *Default: yes*
+4. **Screenshots:** real news/official screenshots in square frames with a source tag. Pinterest/Google only to find images whose original source is news, official or free-licensed (no other creators' art). *Default: OK*
+5. **News-jack lane:** when a money story breaks, can Claude pitch a "Why ___ Just ___" video to you within 24 h for a 72-hour turnaround? *Default: yes, pitch only*
+6. **Dead space ≤100 ms** means very tight narration (~165–190 wpm). If it feels rushed, we can allow one 300 ms beat right before each big number. *Default: strict 100 ms; we'll test*
+
+## Still open (11-10 evening): reply by number or "defaults OK"
+> ✅ **Answered 11-10 night:** 1 no Stix voice/sounds at all: faces + mood SFX only · 2 yes, re-render · 3 yes · 4 keep Sat 14 · 5 yes · 6 yes.
+1. **Stix's sound:** listen to `references/stix-sound-lineup.mp3`. **A** playful · **B** playful + smoother · **C** A pitched up 2 semitones (more cartoon). *Default: B*
+2. **EP01 + both Shorts:** re-render them with the new choices before Thursday (music per scene, Stix sounds, the fixed lower third, DoorDash logo on Short A)? You'd re-upload the 3 files in Studio. *Default: yes, re-render; Claude has them ready by Wed night*
+3. **"Brand logo":** Claude read it as real brand logos (DoorDash, IRS…) next to their names. Also add **our** Stix logo as a small corner watermark? YouTube can add it for free on every video (Studio → Customization → Branding), so it's never burned in. *Default: both, using YouTube's watermark*
+4. **EP02 date:** the rework (new hook, cracks, scene music, screenshots, logos) is a bigger build. Keep **Sat 14 Nov 11 am**, or move it to Mon 16 Nov 1 pm? *Default: keep Sat 14; slip to Mon only if the build isn't done by Fri night*
+5. **EP02 titles:** rewrite the 3 test titles as the question in the viewer's head (Paper Billions style), e.g. "Where Did My $880 of DoorDash Money Go?" *Default: yes, Claude rewrites them in the metadata*
+6. **EP02 thumbnails:** redo them in the Paper Billions formula: 1–2 words + one red number + Stix panicking (e.g. "DOORDASH" + "-$530"). *Default: yes, the 3 test thumbnails follow it*

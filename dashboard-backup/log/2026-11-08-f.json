@@ -1,0 +1,6 @@
+{
+  "change": "stix-improve loop pass 1: EP02/EP03 lengthened to ~9 min, EP03 math fix, chapters updated, trends → Dec queue",
+  "date": "2026-11-08",
+  "result": "0 FAIL in audit; word-count check is now automatic",
+  "why": "Audit caught scripts under 8 minutes (a repeat mistake)"
+}
