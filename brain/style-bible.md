@@ -192,3 +192,7 @@ Study: [[Paper Billions study]]. Johnny: "replicate the voice, the animation sty
 
 ## Launch date change (2026-11-10, Johnny)
 - Johnny: "Im going with wednesday" → Pair 1 publishes **Wed 11 Nov** at 12:00 / 1:00 / 6:30 pm CT (was Thu 12 Nov). EP02 stays Sat 14 Nov.
+
+## End screen layout (2026-11-10, Johnny)
+- Johnny: "the video element for the endscreen is a big bugged, so try to put it lower as it blocks out the undertext... keep this minor mistake for this video only, fix this inconsistency for later videos."
+- From EP02 on, the last 12 s are an **end-screen card designed for YouTube's elements**: leave the video box (left) and Subscribe circle (right) zones empty, put them low in the frame, and keep all captions/text ABOVE those zones (top ~40%). Draw faint placeholder outlines while editing so the real elements line up, then remove them before the final render. EP01 stays as is.
