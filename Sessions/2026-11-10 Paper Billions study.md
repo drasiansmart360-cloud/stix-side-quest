@@ -32,3 +32,11 @@ Lobe: [[Sessions lobe]]
 - Music per scene (theme only on intro/stings/outro) · Stix gets clear, unique reaction sounds again · a little slang · no inconsistent numbers · real brand logos · always do the extra click/stay steps. All in [[style-bible]].
 - Fixed EP01's "~23 months" lower third (it clashed with "19 months"): `stix-tools/stix-video/src/ep01/Sections.tsx`. **Not re-rendered yet.**
 - Stix sound lineup (3 timbres × 8 sounds, Kokoro, clean): `references/stix-sound-lineup.mp3`, script `tools/stix_sound_lineup.py`.
+
+## Paused by Johnny (2026-11-10 20:05 CT)
+- Johnny: "I will build EP02 later do not continue any work, save progress and work once I tell you to continue in a new chat."
+- Done since the last update: EP01 + Shorts v2 re-rendered (scene beds, Stix mood SFX, $248 / 72.5¢ consistent, DoorDash logo; 3 lines re-voiced in Voice B). Johnny uploaded them Private; details set via vidIQ: EP01 1VjOckMDiRk, Short A sUrEFF3Pi5o, Short B wM6rtN5CQeY. Classic HQ dashboard restored + Uploads/Channel-by-day tables. FLUX.1-schnell installed (Johnny's HF account), background style locked (blank signs + overlays).
+- **Paused:** the `stix-hq-loop` scheduled task is DISABLED (re-enable in the Scheduled sidebar when work resumes). An EP02 build session card was proposed but not started.
+- **Johnny's Studio to-dos before Thu 12 Nov:** Altered/synthetic = Yes on all 3, EP01 end screen, Short B Related Video = EP01, Stix watermark, delete old copies (SoPfAktVBWs, 0UxwnAmMYz8, JvM_vj-9I7M), publish 12:00 / 1:00 / 6:30 pm CT.
+- **Resume in a new chat with:** "Continue Stix Side Quest: build EP02" → read CLAUDE.md, this note, style-bible bottom sections; re-enable stix-hq-loop.
+- Johnny moved Pair 1 to **Wed 11 Nov** (same times: Short A 12:00 pm, EP01 1:00 pm, Short B 6:30 pm CT).

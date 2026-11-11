@@ -55,3 +55,4 @@ Claude posts a status update every 2 hours while building. Johnny makes the fina
 - 2026-11-10 18:49: Pair 1 final files uploaded + details set (Private): EP01 SoPfAktVBWs, Short A 0UxwnAmMYz8, Short B JvM_vj-9I7M. Johnny publishes Thu 12 Nov.
 
 - 2026-11-10 20:01 CT: v2 Pair 1 uploaded Private by Johnny; details set via vidIQ. EP01 = 1VjOckMDiRk, Short A (DoorDash) = sUrEFF3Pi5o, Short B ($3.17) = wM6rtN5CQeY. Old copies SoPfAktVBWs / 0UxwnAmMYz8 / JvM_vj-9I7M: Johnny deletes. vidIQ credits left: 10.
+- Johnny moved Pair 1 to **Wed 11 Nov** (same times: Short A 12:00 pm, EP01 1:00 pm, Short B 6:30 pm CT).
