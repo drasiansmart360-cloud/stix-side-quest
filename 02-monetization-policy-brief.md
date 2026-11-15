@@ -16,7 +16,7 @@ Math check: 8,000 hrs ≈ 60,000 views at an average of 8 minutes watched. That'
 ## 2. Inauthentic content policy (the biggest risk to this channel)
 On 15 July 2025 YouTube renamed "repetitious content" to **inauthentic content**: mass-produced, templated, repetitive videos are ineligible for monetization, **whether or not AI was used**. Review is **channel-wide**: a batch of low-effort uploads can block the whole channel.
 
-Posting 1 long-form every 2 days plus 2 Shorts a day is exactly the volume reviewers look at closely. Our safeguards:
+Our old pace (1 long-form every 2 days plus 2 Shorts a day) was exactly the volume reviewers look at closely; since 14 Nov we post 2 long-forms a week plus 1 Short a day, which is one reason for the change. Our safeguards:
 - **Real human narration** (Johnny's voice). No generic text-to-speech.
 - **Original story and math in every episode**, with sources in the description.
 - **Varied structure**: rotate the 4 pillars; never reuse the same script skeleton with swapped numbers.

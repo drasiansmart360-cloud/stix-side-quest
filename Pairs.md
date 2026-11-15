@@ -5,7 +5,7 @@ updated: 2026-11-09 09:08 CT
 ---
 # 🎮 Pair tracker
 
-**A pair** (Johnny's word, 2026-11-08) = one long-form + its 2 Shorts that go out the same day (Short A standalone at 12 pm, long-form at 1 pm or 11 am on weekends, Short B cliffhanger at 6:30 pm CT). Days between pairs still get 2 "solo" Shorts.
+**A pair** (Johnny's word, 2026-11-08) = one long-form + its Shorts. **From 14 Nov (new schedule): 2 long-forms a week, Mon + Thu 1:00 pm CT, each with a cutdown Short at 12:00 pm the same day; every other day gets one 12 pm Short (cutdown or Stix's Rent Run). The 6:30 pm slot is retired.** The tables below are the old plan (history); the live calendar is [[05-november-plan]].
 Claude posts a status update every 2 hours while building. Johnny makes the final touch and publishes the launch pairs himself.
 
 ## Pair 1 (launch) · Thu 12 Nov

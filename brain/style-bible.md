@@ -22,7 +22,7 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - Long-form **8–10 minutes only**. Shorts 35–55 sec.
 
 ## Shorts
-- 2 a day: **one standalone on its own topic + one cliffhanger preview** cut from the latest long-form (it should feel like a cliffhanger).
+- ~~2 a day: one standalone + one cliffhanger preview~~ superseded 2026-11-14 by the new schedule (below): **1 Short a day at 12 pm CT**, 4 a week cut from that week's long-form skits (Related video set) + 3 a week Stix's Rent Run with a comment vote. Cliffhanger cutdowns still hold back the last body.
 - TikTok/Instagram (2026-11-08, Johnny: "C"): post the 35–55 s Shorts as-is on TikTok + IG now (reach only; TikTok Creator Rewards pays only for videos over 1 min). Add a 61–90 s TikTok cut of each long-form once we're near 10K TikTok followers. Setup: [[09 TikTok + Instagram setup]].
 - **Shorts structure (2026-11-08, from Johnny's reference reel 1, robin_linkerpro): 8 blocks.** Hook → Lead → Body 1 → Open loop → Body 2 → Open loop → Body 3 → CTA. In our 35–55 s:
   - Hook (0–2 s) breaks the scroll pattern: number or shock.
@@ -91,7 +91,7 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 
 ## Thumbnails (Johnny's spec, 2026-11-08)
 - 3 per long-form (A paradox/number · B mechanism · C emotion), all in Test & Compare.
-- One focal point readable at 320×180 · ≤3 words, never repeating the title · extreme emotion on Stix · warm subject on teal · thick dark outlines + drop shadow · show the problem, never the answer · subject fills 40–50% · bottom-right 15% empty · one condensed font (Anton) · ≤3 visual elements · same mascot style everywhere.
+- One focal point readable at 320×180 · ≤3 words, never repeating the title · extreme emotion on Stix · warm subject on teal (superseded by Thumbnail template v6: flat dark + role accent) · thick dark outlines + drop shadow · show the problem, never the answer · subject fills 40–50% · bottom-right 15% empty · one condensed font (Anton) · ≤3 visual elements · same mascot style everywhere.
 - Drawn in code, no paid image tools.
 
 ## Titles & descriptions
@@ -101,9 +101,9 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 
 ## Schedule & process
 - 2026-11-08 Johnny: "if I stop replying, work on tasks that you can work without my permission, and if you are done… make a question list full of everything you need." → Keep building anything that doesn't need approval (never publish, delete or pay). Collect open questions in `Questions for Johnny.md` (numbered, with a default answer for each so he can reply "defaults OK").
-- **"The pair"** (Johnny, 2026-11-08) = one long-form + its 2 Shorts on the same day. He'll ask "when's the next pair done / how many pairs this week / projected". Answer from [[Pairs]] (keep it current). While building, post an update every 2 hours.
+- **"The pair"** (Johnny, 2026-11-08; the 2-Shorts-per-long-form pairing ended 2026-11-14, now a long-form + one 12 pm Short on Mon/Thu) = one long-form + its 2 Shorts on the same day. He'll ask "when's the next pair done / how many pairs this week / projected". Answer from [[Pairs]] (keep it current). While building, post an update every 2 hours.
 - 2026-11-08: Johnny wants every file he sends or Claude works on scanned for malware (Windows Defender `MpCmdRun -Scan -ScanType 3 -File <path> -DisableRemediation`) and checked for corruption (`.claude/skills/stix-improve/scripts/integrity_check.py`). Report findings; fix broken code; ask before deleting anything.
-- Central time. Long-form every 2 days (1 pm weekdays / 11 am weekends); Shorts 12 pm + 6:30 pm.
+- Central time. ~~Long-form every 2 days; Shorts 12 pm + 6:30 pm~~ superseded 2026-11-14 (Johnny: "Okay lets do the change starting now, and rebuild the whole setup around it"): long-form **Mon + Thu 1:00 pm CT**, **one Short a day at 12:00 pm CT**, Sunday weekly review. See `video-playbook.md` section 0.
 - 2026-11-08 Johnny: "be ready to upload at the times you were scheduled (the most peak hours) starting tomorrow… but just for these startup videos, let me do the final touch or publish it after everything is set up." → For the launch videos, Claude renders, uploads as **Private** with title/description/tags/thumbnail, and lists the publish times. Johnny does the final touch and presses publish.
 - Johnny approves scripts **weekly** until he hands that over. Johnny publishes at first; later Claude may publish.
 - Launch once EP01 + 2 Shorts are ready. Weekly performance recap after launch (YouTube connector).
@@ -196,3 +196,56 @@ Study: [[Paper Billions study]]. Johnny: "replicate the voice, the animation sty
 ## End screen layout (2026-11-10, Johnny)
 - Johnny: "the video element for the endscreen is a big bugged, so try to put it lower as it blocks out the undertext... keep this minor mistake for this video only, fix this inconsistency for later videos."
 - From EP02 on, the last 12 s are an **end-screen card designed for YouTube's elements**: leave the video box (left) and Subscribe circle (right) zones empty, put them low in the frame, and keep all captions/text ABOVE those zones (top ~40%). Draw faint placeholder outlines while editing so the real elements line up, then remove them before the final render. EP01 stays as is.
+
+## Editing kit v3 + honest testing (2026-11-11, Johnny)
+- Johnny: "Watch these reels to maximize your ability, improve the videos, and relearn new method of editing that brings the most viewers and audience retentions" + "try implementing the features that you believe will drastically improve our videos by 10x". Study: [[Reels study 11-11]].
+- **Every long-form and Short uses Edit kit v3:** 3-layer parallax + slow push-in on every shot · reframe every 2–3 s · one SFX per new element, music out on punchlines · number odometers that land on the spoken word · calendar-flip match cuts for time jumps · whip pans between places · hub-and-orbit cards for lists · objects as characters (the app phone with stick legs) · cutaway every 5–8 s · persistent top-left HUD (clock/day + money bar) · a fourth-wall bridge into the end card.
+- **Shorts:** one hook type (anticipation / wrong place / danger) in the first 1.5 s, before narration. New lane **Stix's Rent Run**: serialized story Shorts that end on a money choice, the comment vote decides the next Part (`shorts/rent-run-series.md`).
+- **Honest testing (Johnny: "no emotional support answers I need true honest backup evidence that it is going to work or fail… doing one thing better than the last vid posted continously"):** every video gets the honest test in `video-playbook.md` §5 (run by stix-head) before publishing (evidence + founder panel + numeric prediction in `brain/verdict-log.md`) and a post-mortem at 48 h / 7 days. Each video carries exactly one **One Better Rule** to beat.
+
+## Reel pace, clear words, 60 fps (2026-11-11, Johnny — supersedes the ~155–160 wpm Paper Billions pace)
+- Johnny: "I need the long-form video to be 60 frames so it looks smoother, also the narrator slurs some words so I want more understandable enuncian/pronounciations, and also the rhythm or the speed/wpm he talks is a little slow, I want it to be more fast and feels like a short/reel, but it is posted in long-form content."
+- **Long-form renders at 60 fps** (Shorts stay 30 unless he says otherwise).
+- **Narrator pace ~185 wpm** (Johnny picked it over 200), still Voice D, still no dead air.
+- **Clear diction first:** no slurred words. Check every VO with a Whisper transcript; any line the transcript mishears gets re-generated or re-worded.
+- **Length:** long-form stays 8+ min at the faster pace (Johnny: "Add lines, stay 8+ min"), so scripts need ~1,450+ spoken words.
+
+## Numbers on screen = digits, correct commas (2026-11-12, Johnny)
+- **Applies from EP03 on.** EP02 + its Shorts ship with spelled-out caption numbers (Johnny: "dont fix the video now, but just note that there was a minor mistake in the videos"). Mistakes-log #26.
+- Johnny: "the numbers should be listed in number format not letter (for ex: 2 not two), and fix the commas for thousands or just correct placement."
+- Every caption, card and label shows numbers as digits: "$2,310", "105 hrs", "72.5¢", "Day 13", "3 cracks", never spelled out. Thousands get commas ($1,000, 1,575 mi); no comma in years. The narrator still SAYS the words (the TTS needs them), so captions come from a display text, not the TTS text.
+- Caption punctuation: a chunk never ends on a dangling comma or starts with one; commas sit right after the word, never alone on a line.
+
+## Painted 2D look for Stix, objects and scenes (2026-11-12, Johnny, applies to thumbnails AND videos from EP03 on)
+- Johnny (sharing a vidIQ-style "REAL PROFIT" thumbnail): "not just for thumbnails, but that quality of stickman, objects, and overall picture should now be a style of how the stickman quality 2d build should look."
+- **Stix:** same gold-coin head + dark stick body, but drawn at that quality: soft shading on the coin (light top-left, darker rim), thick dark outlines, glossy eye highlights, big readable emotion (sweat drops, stress "!" lines, hand-on-head poses), arms/hands with real gestures.
+- **Objects/props:** painted, saturated, thick-outlined, soft-shaded (gas pump, wrench, oil drop, receipts, clocks), never flat clip-art.
+- **Overall picture:** detailed painted background (FLUX, light depth blur) + crisp shaded foreground; bold white + yellow two-word headlines with thick outline, drop shadow and brush underline; receipt/paper cards in cream with square corners.
+- Reference: Johnny's image + the EP02 v3 thumbnails (`thumbnails/ep02/thumb-A/B/C.png`). EP02's video ships as is; `Stix.tsx` and the props kit get the upgrade before EP03 renders.
+
+## Thumbnail strength checklist (2026-11-12, Johnny, from vidIQ's thumbnail score)
+- Johnny: "Use these tips to increase the thumbnail strengths and qualities." Every thumbnail from now on:
+  1. Background blurred + desaturated (or a solid colour backdrop); only the subject, card and headline are saturated.
+  2. Vibrant colour grade on the subject; warm rim light/glow for dramatic lighting.
+  3. Crop tight on the subject; Stix and the key card fill the frame.
+  4. An arrow or other visual cue pointing at the key number. (superseded by Thumbnail template v6: one cue only)
+  5. Warning colours (red/yellow), a caution symbol or dramatic lighting. (Thumbnail template v6: colours + lighting only, no caution triangle)
+  6. Elements aligned on a clean grid (shared baselines, equal gaps, little tilt) for a professional look.
+  7. A time-sensitive cue when the story has a deadline (a calendar page "DAY 25 / 30", a countdown clock), not a generic "NEW" badge; each A/B/C variant gets its own bold accent colour so they look distinct in the test.
+- Still: bottom-right ~15% clear, numbers only from the math sheet, ≤3 headline words.
+- **vidIQ score lessons (EP03, 11-14):** thumb A scored 45 → 63 after: a blurred or flat backdrop, subject saturation pushed (~1.9), one accent colour per variant, a clean grid with no tilt, slightly softer edges. Round 2 (flat solid backdrops, a big yellow caution triangle, a red ring around the key number, no motion smears or glow clouds) is the template: `thumbnails/render_ep03_v5.js` (superseded by Thumbnail template v6; v5 is the fallback file only). Stop chasing the score past ~70; YouTube Test & Compare decides.
+
+## Thumbnail template v6 (2026-11-14, Johnny: "Make it so it applies to all thumbnails now"; Head-approved)
+Source: [[Thumbnail study 11-14]] (10 channels, 49 top thumbnails). Applies to every long-form from EP03.
+1. Max 3 elements: one hero (Stix or the boss/prop-monster), one story prop, one cue (red ring OR arrow OR split seam). No caution triangle; checklist item 5 is met by the red/yellow accent + rim light.
+2. Words: 0–2 tokens by default, 3 is the cap. A number with its unit or label is one token ("AGE 25", "$5,496 LEFT", "$8.65/HR"). Headline ends in . ? or ! (word headlines only; number+unit tokens and C label pairs are exempt, Head 11-14)
+3. Every number carries a unit or label ($, AGE, DAY, YEAR, /HR, LEFT), in the text or on the prop it is printed on. No bare numbers or bare pairs. An arrow pair is allowed only when both sides share one unit and the direction is bad news ("$392 → $173").
+4. The thumbnail shows the consequence or the problem; the title holds the premise. A headline may not repeat a phrase from any title it can be paired with. Pairing bans are written in metadata/november-uploads.json ("thumb_title_bans") and checked in code. A title number may be reused only as one side of a pair.
+5. Each episode sheet carries a "Thumbnail numbers:" line (the allowlist of full tokens checkSpec accepts). The key number lives in one place (headline OR prop), and there is at most one other number. Every digit comes from a writer-made sheet file for that episode; no sheet file = no render. The export greps SVG text against the sheet and fails on any other number. No countdown-to-a-date numbers.
+6. Hero 40–55% of frame height; Stix's eyes are the largest light shapes; gaze at the key number or the camera. Stress marks max 3.
+7. Grid 1280x720: margins 56 / 48; headline in the top band, cap height ≥16% of frame; bottom-right 15% empty; white/cream + ONE accent that takes the number; Anton only; ink outline + hard shadow.
+8. Background: flat dark or heavily blurred + desaturated, one rim light or glow, nothing busy behind text, headline contrast ≥3:1.
+9. Three roles, three different skeletons: A THE NUMBER (red, panic Stix, threat on the right) · B THE MECHANISM (cyan, deadpan Stix, number printed on a big prop) · C BEFORE/AFTER (orange, hard seam at x=640, warm left / cool right, labelled time or number pair).
+10. Upload order: the clearest thumbnail at 320x180 goes first (YouTube keeps the first one when Test & Compare is inconclusive, which it will be under ~500 impressions).
+11. QA before Head review: 320x180 read (headline, number, face) · number grep · title/pairing check · element count ≤3 · no two variants share a skeleton.
+12. vidIQ score is a sanity check only; never add an element to raise it. No thumbnail swap on a live video before its 48 h read.

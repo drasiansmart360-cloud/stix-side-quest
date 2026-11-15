@@ -37,8 +37,9 @@ for p in sorted((ROOT / "scripts").glob("ep*.md")):
     add(lvl, "script", ep, f"{words} spoken words (~{words/140:.1f} min + visual beats); need ≥{MIN_WORDS}")
     asks = len(re.findall(r"^\*\*\[ASK JOHNNY\]\*\*", text, re.M))
     if asks: add("TODO", "script", ep, f"{asks} open [ASK JOHNNY] line(s)")
-    stix = sum(1 for m in re.findall(r"^\*\*STIX:", text, re.M))
-    if stix < 6: add("WARN", "script", ep, f"only {stix} Stix lines (aim 8+ to fill dead space)")
+    # Stix is silent since 11-10: count his face beats (`[STIX]`) as well as old spoken lines
+    stix = len(re.findall(r"^\*\*STIX:", text, re.M)) + text.count("`[STIX]`")
+    if stix < 6: add("WARN", "script", ep, f"only {stix} Stix beats (aim 8+ to fill dead space)")
     low = " ".join(spoken).lower()
     n_slang = sum(len(re.findall(r"\b" + re.escape(s) + r"\b", low)) for s in SLANG)
     if not SLANG_RANGE[0] <= n_slang <= SLANG_RANGE[1]:

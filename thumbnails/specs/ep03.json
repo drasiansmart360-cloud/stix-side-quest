@@ -1,0 +1,196 @@
+{
+ "episode": "EP03",
+ "out": "ep03",
+ "backupSuffix": "_v5final",
+ "sheet": [
+  "scripts/ep03-bossfight-minimum-payment.md"
+ ],
+ "variants": {
+  "A": {
+   "role": "THE NUMBER",
+   "accent": "#ff3b30",
+   "bg": {
+    "base": "#17121a",
+    "glow": {
+     "x": 900,
+     "y": 430,
+     "rx": 380,
+     "ry": 250,
+     "color": "#ff2a3a",
+     "op": 0.3
+    }
+   },
+   "headline": {
+    "mode": "center",
+    "size": 165,
+    "y": 190,
+    "parts": [
+     {
+      "t": "21 ",
+      "a": 1
+     },
+     {
+      "t": "YEARS?!"
+     }
+    ]
+   },
+   "tokens": [
+    "21 YEARS?!"
+   ],
+   "elements": [
+    {
+     "type": "stix",
+     "mood": "panic",
+     "pose": "scratch",
+     "cx": 290,
+     "cy": 430,
+     "r": 150
+    },
+    {
+     "type": "boss",
+     "x": 640,
+     "y": 225,
+     "s": 1.05
+    }
+   ]
+  },
+  "B": {
+   "role": "THE MECHANISM",
+   "accent": "#19e6ff",
+   "bg": {
+    "base": "#0d1b26",
+    "glow": {
+     "x": 300,
+     "y": 420,
+     "rx": 380,
+     "ry": 250,
+     "color": "#19e6ff",
+     "op": 0.22
+    }
+   },
+   "headline": {
+    "mode": "left",
+    "size": 165,
+    "y": 190,
+    "parts": [
+     {
+      "t": "BARELY "
+     },
+     {
+      "t": "DENTED.",
+      "a": 1
+     }
+    ]
+   },
+   "tokens": [
+    "BARELY DENTED.",
+    "$5,496 LEFT"
+   ],
+   "elements": [
+    {
+     "type": "boss",
+     "x": 26,
+     "y": 225,
+     "s": 0.95
+    },
+    {
+     "type": "bar",
+     "x": 64,
+     "y": 534,
+     "w": 760,
+     "h": 124,
+     "hp": 0.89,
+     "size": 88,
+     "parts": [
+      {
+       "t": "$5,496 LEFT"
+      }
+     ]
+    },
+    {
+     "type": "stix",
+     "mood": "deadpan",
+     "pose": "hang",
+     "cx": 950,
+     "cy": 390,
+     "r": 130,
+     "gaze": [
+      -1,
+      0.2
+     ]
+    }
+   ]
+  },
+  "C": {
+   "role": "BEFORE/AFTER",
+   "accent": "#ff8a1f",
+   "split": {
+    "seamX": 640,
+    "glowL": [
+     330,
+     470
+    ],
+    "glowR": [
+     950,
+     470
+    ]
+   },
+   "headline": {
+    "mode": "pair",
+    "size": 170,
+    "y": 196,
+    "left": {
+     "parts": [
+      {
+       "t": "AGE "
+      },
+      {
+       "t": "25",
+       "a": 1
+      }
+     ]
+    },
+    "right": {
+     "parts": [
+      {
+       "t": "AGE "
+      },
+      {
+       "t": "46",
+       "a": 1
+      }
+     ]
+    }
+   },
+   "tokens": [
+    "AGE 25",
+    "AGE 46"
+   ],
+   "elements": [
+    {
+     "type": "stix",
+     "mood": "hopeful",
+     "pose": "hands-up",
+     "cx": 330,
+     "cy": 430,
+     "r": 140,
+     "panel": "left"
+    },
+    {
+     "type": "stix",
+     "mood": "drained",
+     "old": true,
+     "years": true,
+     "pose": "hang",
+     "cx": 950,
+     "cy": 435,
+     "r": 140,
+     "panel": "right"
+    },
+    {
+     "type": "seam"
+    }
+   ]
+  }
+ }
+}

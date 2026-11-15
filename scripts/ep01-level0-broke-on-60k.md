@@ -134,7 +134,7 @@ Key: **JOHNNY** = narration · **STIX** = Stix's reaction sound only, no words (
 Lives only in `metadata/november-uploads.json` (EP01), copy-paste view in `metadata/november-uploads.md`. Not duplicated here (mistakes #12/#16).
 
 ## Math sheet (Reviewer) — unchanged from v1, re-verified
-- $1,790 × 26 ÷ 12 = $3,878 ✔ · spending total $4,128 ✔ · gap −$248 ✔
+- $1,790 × 26 ÷ 12 = **$3,878 exact** (3,878.33; computed with `py`); the video shows the **display value $3,880** ("≈ $3,880/mo", live, unchanged). The gap on screen, **−$248**, is computed from display values: $3,880 − $4,128 = −$248 ✔. (From the exact $3,878 the gap would be −$250; no video change, the card is labelled ≈.) · spending total $4,128 ✔
 - 2%/mo × $6,200 = $124 interest, $56 principal ✔ · payoff at $180 ≈ 59 mo, ≈ $4,420 interest ✔
 - After moves: $4,128 − $390 − $78 = $3,660 → +$220 ✔ · payoff at $400 ≈ 18.7 mo ✔
 - Shield first (2026-11-09): $110/mo to the shield (~9 mo to $1,000) + $290/mo to the card, then $400 → card gone in ≈ 23 mo, ≈ $1,697 interest ✔ (shown as a lower third in the shield section)

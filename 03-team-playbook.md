@@ -5,7 +5,7 @@ Each "agent" is a role Claude plays, in order, for every video. You (Johnny) are
 | # | Agent | Owns | Output | Done when |
 |---|---|---|---|---|
 | 1 | **Niche Scout** | Topic queue, competitor watch, keyword/RPM checks | Next 10 topics, ranked, all inside the 4 pillars | Topic has a clear "specific problem" + search demand + a number for the title |
-| 2 | **Scriptwriter** | Long-form (1,300–1,600 words ≈ 8–10 min) + 2 Shorts/day (110–150 words) | Script with scene cues, on-screen text, sources | Hook in 5 sec, story arc, real math, one action at the end |
+| 2 | **Scriptwriter** | Long-form (1,300–1,600 words ≈ 8–10 min) + 1 Short/day (110–150 words) | Script with scene cues, on-screen text, sources | Hook in 5 sec, story arc, real math, one action at the end |
 | 3 | **Audio Producer** | Johnny's narration, music bed, SFX, loudness | `voice.wav` + `mix.wav` (-14 LUFS) | Clean read, no clipping, music ducks under voice |
 | 4 | **Video Editor / Animation Coder** | Scenes coded in Remotion (React video), captions, Stix animations | 1920×1080 long-form, 1080×1920 Shorts | Every scene cue in the script is on screen; captions synced |
 | 5 | **Thumbnail Designer** | 3 thumbnails per long-form (A/B/C) | 1280×720 PNGs | 3 distinct angles: paradox, leak/mechanism, shock/emotion |
@@ -14,8 +14,8 @@ Each "agent" is a role Claude plays, in order, for every video. You (Johnny) are
 | 8 | **Publisher** | Title, description, tags, chapters, schedule, Test & Compare | Upload checklist | Live, all 3 thumbnails loaded, end screen set |
 
 ## Cadence (Central time)
-- **Long-form:** every 2 days, 1:00 pm CT on weekdays, 11:00 am CT on weekends.
-- **Shorts:** 2/day: 12:00 pm CT standalone, 6:30 pm CT cliffhanger preview of the latest long-form (set as its Related Video).
+- **Long-form:** 2 a week, Mon + Thu at 1:00 pm CT (new schedule, Johnny 11-14).
+- **Shorts:** 1 a day at 12:00 pm CT: 4 a week cut from that week's long-form (set as its Related Video) + 3 a week Stix's Rent Run with a comment vote. Cross-post each to TikTok + Reels. Sunday = weekly review.
 - **Batching:** Johnny approves one week of scripts every Sunday; narration is generated (or recorded) in one sitting.
 
 ## Reviewer checklist (must pass before Publisher touches it)

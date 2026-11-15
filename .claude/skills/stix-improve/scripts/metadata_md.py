@@ -11,8 +11,17 @@ for x in [x for x in d if x["type"] == "long"]:
     md += [f"{i+1}. `{t}` ({len(t)} chars)" for i, t in enumerate(x["titles"])]
     md += ["", "**Description:**", "```", x["description"], "```", f"**Tags:** {', '.join(x['tags'])}", "",
            f"**Pinned comment:** {x['pinned_comment']}", "", f"**Thumbnails:** {', '.join(x['thumbnails'])}", ""]
+    for b in x.get("thumb_title_bans", []):
+        what = f"title {b['title']}" if "title" in b else f"any title containing `{b['title_contains']}`"
+        md += [f"**Never pair:** thumbnail {b['thumb']} with {what}. {b.get('why','')}".rstrip(), ""]
+    if x.get("flag"): md += [f"**Flag:** {x['flag']}", ""]
 md += ["## Shorts", ""]
 for x in [x for x in d if x["type"] == "short"]:
-    kind = f"Preview of {x['related']}" if x.get("related") else "Standalone"
-    md += [f"### {x['date']} · {x['time']} · {kind}", f"**Title:** `{x['title']}` ({len(x['title'])} chars)", "```", x["description"], "```", ""]
+    k = x.get("kind")
+    kind = (f"Rent Run Part {x['rent_run_part']}" if k == "rent-run" and x.get("rent_run_part") else "Rent Run") if k == "rent-run" else (f"Cutdown of {x['related']}" if k == "cutdown" or x.get("related") else "Standalone")
+    if x.get("status") == "placeholder": kind += " (placeholder)"
+    md += [f"### {x['date']} · {x['time']} · {kind}", f"**Title:** `{x['title']}` ({len(x['title'])} chars)"]
+    if x.get("idea"): md += [f"**Idea:** {x['idea']}"]
+    if x.get("numbers"): md += [f"**Numbers:** {x['numbers']}"]
+    md += ["```", x["description"], "```", ""]
 out = src.with_suffix(".md"); out.write_text("\n".join(md), encoding="utf-8"); print("wrote", out)

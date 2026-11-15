@@ -1,0 +1,237 @@
+// painted_kit.js - the "painted" 2D look for Stix (thumbnails now, Remotion Stix.tsx from EP03).
+// Pure functions that return SVG strings (no DOM, no Playwright), so they port to React by
+// swapping the template strings for JSX (or via dangerouslySetInnerHTML as a first step).
+// Usage: put paintedDefs() once inside <svg>, then call the pieces.
+// Rules: thick dark outlines (INK), soft gradient shading, square corners on paper/cards (no rx),
+// coin face is round, one outline weight for the mascot (OUTLINE).
+const INK = '#141414', OUTLINE = 9;
+const RED = '#e8262c', YEL = '#ffd21f';
+
+// ---- shared gradients/filters (ids are prefixed pk- so they never clash) ----
+function paintedDefs() {
+  return `<defs>
+  <radialGradient id="pk-coin" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#fff0a0"/><stop offset=".35" stop-color="#ffd23a"/><stop offset=".8" stop-color="#e8a010"/><stop offset="1" stop-color="#b87400"/></radialGradient>
+  <radialGradient id="pk-drop" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#e8f9ff"/><stop offset=".5" stop-color="#8fdcff"/><stop offset="1" stop-color="#3b9bd6"/></radialGradient>
+  <linearGradient id="pk-paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffbe8"/><stop offset=".7" stop-color="#fff0c4"/><stop offset="1" stop-color="#ecd9a2"/></linearGradient>
+  <linearGradient id="pk-red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a4d"/><stop offset="1" stop-color="#b8141a"/></linearGradient>
+  <linearGradient id="pk-steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9eef2"/><stop offset=".5" stop-color="#9aa6b0"/><stop offset="1" stop-color="#5e6a75"/></linearGradient>
+  <linearGradient id="pk-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6db4ff"/><stop offset="1" stop-color="#1b4fb0"/></linearGradient>
+  <filter id="pk-shadow" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="7" dy="11" stdDeviation="7" flood-color="#000" flood-opacity=".5"/></filter>
+  <filter id="pk-hard" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="7" dy="8" stdDeviation="0" flood-color="#000" flood-opacity=".9"/></filter>
+  <filter id="pk-bgsoft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="16"/><feColorMatrix type="saturate" values=".55"/></filter>
+  <filter id="pk-sat"><feColorMatrix type="saturate" values="1.3"/></filter>
+  <filter id="pk-sat2"><feColorMatrix type="saturate" values="1.55"/></filter>
+  <filter id="pk-glowblur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="26"/></filter>
+  <radialGradient id="pk-rim"><stop offset="0" stop-color="#ffb84a" stop-opacity=".95"/><stop offset=".55" stop-color="#ff8a2a" stop-opacity=".55"/><stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="pk-redvig" cx="50%" cy="50%" r="72%"><stop offset=".5" stop-color="#d00000" stop-opacity="0"/><stop offset="1" stop-color="#d00000" stop-opacity=".3"/></radialGradient>
+  <filter id="pk-blur"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>`;
+}
+
+// ---- small helpers ----
+const sq = (x, y, w, h, fill, sw = 7, extra = '') =>
+  `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${INK}" stroke-width="${sw}" stroke-linejoin="miter" ${extra}/>`;
+const limb = (pts, w = 16) => {
+  const d = pts.map(p => p.join(',')).join(' ');
+  return `<polyline points="${d}" fill="none" stroke="${INK}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="${d}" fill="none" stroke="#3b3b3b" stroke-width="${w * 0.22}" stroke-linecap="round" stroke-linejoin="round" transform="translate(-${w * 0.18} -${w * 0.18})"/>`;
+};
+// text with optional dark outline
+const txt = (x, y, size, fill, s, extra = '', stroke = true) =>
+  `<text x="${x}" y="${y}" class="t" font-size="${size}" fill="${fill}" ${stroke ? `stroke="${INK}" stroke-width="${size * 0.13}" paint-order="stroke" stroke-linejoin="round"` : ''} ${extra}>${s}</text>`;
+
+// ---- sweat drop (shaded) ----
+const sweat = (x, y, k = 1, rot = 0) =>
+  `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${k})"><path d="M0 0 q24 42 0 64 q-24 -22 0 -64z" fill="url(#pk-drop)" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/><path d="M-8 38 q2 11 9 14" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></g>`;
+
+// ---- yellow stress "!" marks ----
+const bang = (x, y, k = 1, rot = 0) =>
+  `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${k})"><path d="M-9 0 L9 0 L6 46 L-6 46z" fill="${YEL}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/><circle cx="0" cy="64" r="9" fill="${YEL}" stroke="${INK}" stroke-width="5"/></g>`;
+const stressLines = (cx, cy, r, a0, a1, n = 3) => {
+  let o = '';
+  for (let i = 0; i < n; i++) {
+    const a = (a0 + (a1 - a0) * (n === 1 ? .5 : i / (n - 1))) * Math.PI / 180;
+    const x1 = cx + Math.cos(a) * (r + 18), y1 = cy + Math.sin(a) * (r + 18), x2 = cx + Math.cos(a) * (r + 62), y2 = cy + Math.sin(a) * (r + 62);
+    o += `<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${INK}" stroke-width="17" stroke-linecap="round"/><path d="M${x1} ${y1} L${x2} ${y2}" stroke="${YEL}" stroke-width="9" stroke-linecap="round"/>`;
+  }
+  return o;
+};
+
+// ---- Stix coin head, painted. mood: 'panic' | 'flood' | 'shocked' ----
+function stixHead(cx, cy, r, mood = 'panic') {
+  const s = r / 100, P = (x, y) => `${cx + x * s} ${cy + y * s}`;
+  const eye = (x, y, rw, rh, px, py, pr) =>
+    `<ellipse cx="${cx + x * s}" cy="${cy + y * s}" rx="${rw * s}" ry="${rh * s}" fill="#fff" stroke="${INK}" stroke-width="${4.5 * s}"/>
+     <circle cx="${cx + px * s}" cy="${cy + py * s}" r="${pr * s}" fill="${INK}"/>
+     <circle cx="${cx + (px - pr * .35) * s}" cy="${cy + (py - pr * .4) * s}" r="${pr * .38 * s}" fill="#fff"/>`;
+  const brow = (x1, y1, x2, y2) => `<path d="M${P(x1, y1)} L${P(x2, y2)}" stroke="${INK}" stroke-width="${8 * s}" stroke-linecap="round"/>`;
+  let face = '', drops = '';
+  if (mood === 'shocked') {
+    face = eye(-33, -16, 21, 26, -33, -14, 8) + eye(33, -16, 21, 26, 33, -14, 8)
+      + brow(-56, -62, -14, -74) + brow(56, -62, 14, -74)
+      + `<ellipse cx="${cx}" cy="${cy + 44 * s}" rx="${18 * s}" ry="${26 * s}" fill="#3a1206" stroke="${INK}" stroke-width="${5.5 * s}"/><ellipse cx="${cx}" cy="${cy + 58 * s}" rx="${11 * s}" ry="${9 * s}" fill="#d9524a"/>`;
+    drops = sweat(cx + 95 * s, cy - 80 * s, 1.1 * s) + sweat(cx - 120 * s, cy - 20 * s, .9 * s, 15);
+  } else { // panic / flood: tiny pupils, worried brows, open frown with tongue
+    face = eye(-33, -14, 20, 24, -33, -10, 6.5) + eye(33, -14, 20, 24, 33, -10, 6.5)
+      + brow(-58, -38, -18, -62) + brow(58, -38, 18, -62)
+      + `<path d="M${P(-28, 50)} Q${P(0, 12)} ${P(28, 50)} Q${P(0, 40)} ${P(-28, 50)}z" fill="#3a1206" stroke="${INK}" stroke-width="${5.5 * s}" stroke-linejoin="round"/>
+         <path d="M${P(-12, 44)} Q${P(0, 30)} ${P(12, 44)} Q${P(0, 40)} ${P(-12, 44)}z" fill="#d9524a"/>`;
+    drops = sweat(cx + 100 * s, cy - 70 * s, 1.1 * s, -10) + sweat(cx - 125 * s, cy - 10 * s, .85 * s, 15);
+    if (mood === 'flood') {
+      drops += sweat(cx + 125 * s, cy + 10 * s, 1.0 * s, -25) + sweat(cx - 85 * s, cy - 95 * s, .8 * s, 25)
+        + sweat(cx + 40 * s, cy - 130 * s, .7 * s, -5) + sweat(cx - 140 * s, cy + 60 * s, .75 * s, 35)
+        + sweat(cx + 140 * s, cy + 80 * s, .7 * s, -35) + sweat(cx - 30 * s, cy + 120 * s, .6 * s, 5)
+        + `<path d="M${P(-52, -8)} q${-6 * s} ${40 * s} ${-2 * s} ${70 * s}" fill="none" stroke="#8fdcff" stroke-width="${7 * s}" stroke-linecap="round"/>`;
+    }
+  }
+  const head = `<g filter="url(#pk-shadow)">
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#pk-coin)" stroke="${INK}" stroke-width="${OUTLINE}"/></g>
+    <circle cx="${cx}" cy="${cy}" r="${r * 0.84}" fill="none" stroke="#a86a00" stroke-width="${4 * s}" stroke-dasharray="${7 * s} ${10 * s}" opacity=".75"/>
+    <path d="M${cx - r * .8} ${cy + r * .55} A${r * .97} ${r * .97} 0 0 0 ${cx + r * .8} ${cy + r * .55}" fill="none" stroke="#8a5400" stroke-width="${10 * s}" stroke-linecap="round" opacity=".35"/>
+    <ellipse cx="${cx - 52 * s}" cy="${cy - 58 * s}" rx="${24 * s}" ry="${10 * s}" fill="#fffbe0" opacity=".9" transform="rotate(-35 ${cx - 52 * s} ${cy - 58 * s})"/>
+    <circle cx="${cx - 24 * s}" cy="${cy - 78 * s}" r="${4.5 * s}" fill="#fffbe0" opacity=".9"/>
+    <ellipse cx="${cx - 62 * s}" cy="${cy + 18 * s}" rx="${12 * s}" ry="${8 * s}" fill="#ff7a3a" opacity=".35"/><ellipse cx="${cx + 62 * s}" cy="${cy + 18 * s}" rx="${12 * s}" ry="${8 * s}" fill="#ff7a3a" opacity=".35"/>`;
+  return head + face + drops;
+}
+
+// ---- body poses (dark stick limbs). head center cx,cy radius r. Returns {back, front} so limbs can sit behind/in front of head ----
+function stixPose(pose, cx, cy, r) {
+  const b = cy + r - 10; // neck
+  const torso = limb([[cx, b], [cx, b + 140]], 20);
+  if (pose === 'scratch') {
+    return torso
+      + limb([[cx, b + 60], [cx - r * .95, b - 40], [cx - r * .62, cy - r * .98]], 17) + hand(cx - r * .62, cy - r * 1.0, -20)
+      + limb([[cx, b + 60], [cx + r * .55, b + 100], [cx + r * .72, b + 45]], 17);
+  }
+  if (pose === 'hands-up') {
+    return torso
+      + limb([[cx, b + 55], [cx - r * 1.05, b - 60], [cx - r * 1.05, cy - r * .1]], 17) + hand(cx - r * 1.05, cy - r * .12, 0)
+      + limb([[cx, b + 55], [cx + r * 1.05, b - 60], [cx + r * 1.05, cy - r * .1]], 17) + hand(cx + r * 1.05, cy - r * .12, 0);
+  }
+  if (pose === 'hands-cheeks') {
+    return torso
+      + limb([[cx, b + 55], [cx - r * 1.1, b + 20], [cx - r * .8, cy + r * .2]], 17) + hand(cx - r * .8, cy + r * .2, 0)
+      + limb([[cx, b + 55], [cx + r * 1.1, b + 20], [cx + r * .8, cy + r * .2]], 17) + hand(cx + r * .8, cy + r * .2, 0);
+  }
+  return torso;
+}
+function hand(x, y, rot) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot})"><circle r="21" fill="#2a2a2a" stroke="${INK}" stroke-width="7"/>
+  ${[-12, 0, 12].map(d => `<path d="M${d} -16 l${d * .5} -17" stroke="${INK}" stroke-width="7" stroke-linecap="round"/>`).join('')}</g>`;
+}
+
+// ---- painted props ----
+function gasNozzle(x, y, rot = 0, k = 1) { // red gas pump nozzle with hose
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${k})" filter="url(#pk-shadow)">
+  <path d="M-10 -60 q-70 10 -90 60 q-10 40 -60 40" fill="none" stroke="${INK}" stroke-width="20" stroke-linecap="round"/>
+  <path d="M-10 -60 q-70 10 -90 60 q-10 40 -60 40" fill="none" stroke="#3a3a3a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M-30 -80 h70 q18 0 18 18 v70 q0 12 -12 12 h-22 q-10 0 -10 -12 v-40 h-44z" fill="url(#pk-red)" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M58 -70 l60 28 l-8 16 l-52 -16z" fill="url(#pk-steel)" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M-18 -70 h50" stroke="#ffd0c8" stroke-width="5" stroke-linecap="round"/></g>`;
+}
+function oilDrop(x, y, k = 1, rot = 0) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${k})" filter="url(#pk-shadow)"><path d="M0 -60 q46 62 38 96 q-6 28 -38 28 q-32 0 -38 -28 q-8 -34 38 -96z" fill="#2b2118" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M-18 -8 q-10 20 -4 34" fill="none" stroke="#8a6a3a" stroke-width="7" stroke-linecap="round"/><ellipse cx="-14" cy="-20" rx="6" ry="10" fill="#b99a66" transform="rotate(20 -14 -20)"/></g>`;
+}
+function wrench(x, y, rot = 0, k = 1) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${k})" filter="url(#pk-shadow)">
+  <path d="M-12 -10 h24 v110 q0 14 -12 14 q-12 0 -12 -14z" fill="url(#pk-steel)" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M-38 -66 l22 18 v28 h32 v-28 l22 -18 q16 20 -2 52 q-14 22 -36 22 q-22 0 -36 -22 q-18 -32 -2 -52z" fill="url(#pk-steel)" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M-4 20 v92" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/></g>`;
+}
+function taxesPaper(x, y, rot = -8, k = 1) { // small paper titled TAXES (square corners)
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${k})" filter="url(#pk-shadow)">
+  ${sq(-62, -52, 124, 104, 'url(#pk-paper)', 6)}
+  ${txt(0, -16, 38, '#b3141a', 'TAXES', 'text-anchor="middle" data-maxw="104"', false)}
+  <path d="M-42 6 h84 M-42 22 h84 M-42 38 h52" stroke="#9c8f6a" stroke-width="5"/></g>`;
+}
+function bill(x, y, rot = 0, k = 1) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${k})" filter="url(#pk-shadow)">${sq(-60, -30, 120, 60, '#7ed957', 5)}<circle r="15" fill="none" stroke="#2f6b1d" stroke-width="5"/><path d="M-50 -20 h20 M30 20 h20" stroke="#2f6b1d" stroke-width="4"/></g>`;
+}
+// angry car-monster prop (C): painted blue sedan with eyes + teeth, chewing a bill
+function carMonster(x, y, k = 1, rot = 0) {
+  const tooth = (tx, ty, up) => `<path d="M${tx} ${ty} l11 ${up ? 22 : -22} l11 ${up ? -22 : 22}z" fill="#fff" stroke="${INK}" stroke-width="3" stroke-linejoin="miter"/>`;
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${k})" filter="url(#pk-shadow)">
+  <path d="M-210 60 v-60 q0 -22 28 -30 l60 -16 l52 -50 q14 -12 34 -12 h96 q22 0 36 14 l46 46 l50 14 q20 6 20 28 v66z" fill="url(#pk-blue)" stroke="${INK}" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M-96 -50 l36 -40 h92 l34 40z" fill="#bfe6ff" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M-80 -14 h250" stroke="#8cc4ff" stroke-width="7" opacity=".7"/>
+  <ellipse cx="-20" cy="-64" rx="20" ry="22" fill="#fff" stroke="${INK}" stroke-width="5"/><circle cx="-14" cy="-60" r="8" fill="${INK}"/><circle cx="-17" cy="-64" r="3" fill="#fff"/>
+  <ellipse cx="60" cy="-64" rx="20" ry="22" fill="#fff" stroke="${INK}" stroke-width="5"/><circle cx="54" cy="-60" r="8" fill="${INK}"/><circle cx="51" cy="-64" r="3" fill="#fff"/>
+  <path d="M-48 -92 l50 18 M96 -92 l-50 18" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>
+  ${sq(-170, 6, 250, 50, '#2a0808', 7)}${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(i => tooth(-164 + i * 22.6, 10, true)).join('')}
+  <path d="M170 -4 q38 0 40 24 v22 h-40z" fill="${RED}" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="-120" cy="66" r="42" fill="#222" stroke="${INK}" stroke-width="8"/><circle cx="-120" cy="66" r="16" fill="#bbb"/>
+  <circle cx="110" cy="66" r="42" fill="#222" stroke="${INK}" stroke-width="8"/><circle cx="110" cy="66" r="16" fill="#bbb"/></g>`;
+}
+
+// ---- receipt card: cream paper, thick dark outline, square corners, zigzag tear at bottom ----
+// rows: [{label, value, red}]; x,y = top-left, w,h body size; rot degrees
+function receiptCard({ x, y, w, h, rot = -3, rows }) {
+  const zig = 16, n = Math.round(w / 34), step = w / n;
+  let tear = `M${x} ${y} H${x + w} V${y + h}`;
+  for (let i = 0; i < n; i++) tear += ` l${-step / 2} ${zig} l${-step / 2} ${-zig}`;
+  tear += 'z';
+  const cx = x + w / 2, cy = y + h / 2;
+  let body = '';
+  const rowH = (h - 40) / rows.length;
+  rows.forEach((r, i) => {
+    const top = y + 22 + i * rowH;
+    body += txt(x + 32, top + 42, 44, '#2a2a2a', r.label, 'letter-spacing="3" data-maxw="' + (w - 64) + '"', false);
+    body += txt(cx, top + rowH - 18, 106, r.red ? '#e3141c' : '#1d1d1d', r.value, `text-anchor="middle" letter-spacing="-2" data-maxw="${w - 70}"`, !!r.red);
+    if (i < rows.length - 1) body += `<path d="M${x + 24} ${top + rowH - 10} H${x + w - 24}" stroke="#2a2a2a" stroke-width="5" stroke-dasharray="16 10"/>`;
+  });
+  return `<g transform="rotate(${rot} ${cx} ${cy})"><g filter="url(#pk-shadow)"><path d="${tear}" fill="url(#pk-paper)" stroke="${INK}" stroke-width="10" stroke-linejoin="miter"/></g>
+  <path d="M${x + 8} ${y + 8} H${x + w - 8}" stroke="#fff" stroke-width="5" opacity=".8"/>${body}</g>`;
+}
+
+// ---- headline: word1 white + word2 yellow, centered, auto-fit via data-maxw, brush underline under word2 ----
+function headline(w1, w2, y = 170, size = 175, maxw = 1170) {
+  return `<g filter="url(#pk-hard)"><path id="pk-ul" d="" fill="${YEL}" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>
+  <text id="pk-h" x="640" y="${y}" class="t" font-size="${size}" text-anchor="middle" stroke="${INK}" stroke-width="${size * 0.15}" paint-order="stroke" stroke-linejoin="round" data-maxw="${maxw}" letter-spacing="2"><tspan fill="#fff">${w1}</tspan><tspan id="pk-w2" dx="26" fill="${YEL}">${w2}</tspan></text></g>`;
+}
+// run in page after fonts load: fits headline + shapes the underline brush stroke
+const headlineFitScript = `(() => {
+  document.querySelectorAll('text[data-maxw]').forEach(t => {
+    const bb = t.getBBox(), m = +t.dataset.maxw, fs = +t.getAttribute('font-size');
+    if (bb.width > m) { const k = m / bb.width; t.setAttribute('font-size', fs * k); const sw = t.getAttribute('stroke-width'); if (sw) t.setAttribute('stroke-width', sw * k); }
+  });
+  const h = document.getElementById('pk-h'); if (!h) return;
+  const w2 = document.getElementById('pk-w2'), n = h.getNumberOfChars(), c = w2.textContent.length;
+  const a = h.getStartPositionOfChar(n - c), b = h.getEndPositionOfChar(n - 1), y = a.y + 22, x0 = a.x - 6, x1 = b.x + 6, L = x1 - x0;
+  document.getElementById('pk-ul').setAttribute('d',
+    'M' + x0 + ' ' + (y + 4) + ' Q' + (x0 + L * .3) + ' ' + (y - 8) + ' ' + (x0 + L * .6) + ' ' + (y - 2) + ' T' + x1 + ' ' + (y - 8) +
+    ' L' + (x1 - 10) + ' ' + (y + 16) + ' Q' + (x0 + L * .6) + ' ' + (y + 20) + ' ' + (x0 + L * .35) + ' ' + (y + 24) + ' T' + (x0 + 6) + ' ' + (y + 22) + 'z');
+})()`;
+
+// warm rim glow behind Stix's head / behind a card
+const rimGlowCircle = (cx, cy, r) => '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r * 1.55) + '" fill="url(#pk-rim)"/>';
+const rimGlowRect = (x, y, w, h, rot, color = '#ffa23a') => '<rect x="' + (x - 20) + '" y="' + (y - 20) + '" width="' + (w + 40) + '" height="' + (h + 40) + '" fill="' + color + '" opacity=".85" filter="url(#pk-glowblur)" transform="rotate(' + rot + ' ' + (x + w / 2) + ' ' + (y + h / 2) + ')"/>';
+// thick hand-drawn red arrow with black outline: tail (x0,y0) -> tip (x1,y1); bow bends the shaft
+function arrow(x0, y0, x1, y1, bow = 40) {
+  const mx = (x0 + x1) / 2, my = (y0 + y1) / 2 + bow, a = Math.atan2(y1 - my, x1 - mx), L = 58, Wd = 40;
+  const bx = x1 - Math.cos(a) * L * .6, by = y1 - Math.sin(a) * L * .6;
+  const p1 = [x1 - Math.cos(a) * L + Math.cos(a + Math.PI / 2) * Wd, y1 - Math.sin(a) * L + Math.sin(a + Math.PI / 2) * Wd];
+  const p2 = [x1 - Math.cos(a) * L - Math.cos(a + Math.PI / 2) * Wd, y1 - Math.sin(a) * L - Math.sin(a + Math.PI / 2) * Wd];
+  const shaft = 'M' + x0 + ' ' + y0 + ' Q' + mx + ' ' + my + ' ' + bx + ' ' + by;
+  const head = x1 + ',' + y1 + ' ' + p1.join(',') + ' ' + p2.join(',');
+  return '<g filter="url(#pk-shadow)"><path d="' + shaft + '" fill="none" stroke="' + INK + '" stroke-width="36" stroke-linecap="round"/>'
+    + '<polygon points="' + head + '" fill="' + INK + '" stroke="' + INK + '" stroke-width="16" stroke-linejoin="round"/>'
+    + '<path d="' + shaft + '" fill="none" stroke="#ff1f1f" stroke-width="20" stroke-linecap="round"/>'
+    + '<polygon points="' + head + '" fill="#ff1f1f"/></g>';
+}
+// yellow/black caution triangle with !
+const cautionTriangle = (x, y, k = 1, rot = 0) => '<g transform="translate(' + x + ' ' + y + ') rotate(' + rot + ') scale(' + k + ')" filter="url(#pk-shadow)"><path d="M0 -52 L56 44 H-56z" fill="#ffd21f" stroke="' + INK + '" stroke-width="10" stroke-linejoin="round"/><path d="M-6 -18 h12 l-3 38 h-6z" fill="' + INK + '" stroke="' + INK + '" stroke-width="6" stroke-linejoin="round"/><circle cx="0" cy="32" r="6" fill="' + INK + '"/></g>';
+// red tear-off calendar page "DAY n / 30" with torn top edge + ring holes (square corners)
+function calendarPage(x, y, label) {
+  return '<g transform="translate(' + x + ' ' + y + ') rotate(-2)" filter="url(#pk-shadow)">'
+    + '<path d="M0 8 l16 -8 l16 8 l16 -8 l16 8 l16 -8 l16 8 l16 -8 l16 8 l16 -8 l16 8 l16 -8 l16 8 l16 -8 l16 8 l16 -8 l16 8 V90 H0z" fill="url(#pk-red)" stroke="' + INK + '" stroke-width="8" stroke-linejoin="miter"/>'
+    + '<circle cx="34" cy="20" r="6" fill="#4a0a0a"/><circle cx="262" cy="20" r="6" fill="#4a0a0a"/>'
+    + '<text x="148" y="76" class="t" font-size="56" fill="#fff" stroke="' + INK + '" stroke-width="7" paint-order="stroke" stroke-linejoin="round" text-anchor="middle" letter-spacing="2">' + label + '</text></g>';
+}
+// ticking-clock icon
+const clockIcon = (x, y, r = 36) => '<g transform="translate(' + x + ' ' + y + ')" filter="url(#pk-shadow)"><circle r="' + r + '" fill="#fffbe8" stroke="' + INK + '" stroke-width="8"/>'
+  + [0, 90, 180, 270].map(a => '<path d="M0 ' + (-r + 8) + ' v7" stroke="' + INK + '" stroke-width="4" transform="rotate(' + a + ')"/>').join('')
+  + '<path d="M0 0 V' + (-r * .6) + '" stroke="' + INK + '" stroke-width="6" stroke-linecap="round"/><path d="M0 0 L' + (r * .45) + ' ' + (r * .2) + '" stroke="#e3141c" stroke-width="6" stroke-linecap="round"/><circle r="4" fill="' + INK + '"/>'
+  + '<path d="M' + (-r - 16) + ' -10 q-10 10 0 20 M' + (r + 16) + ' -10 q10 10 0 20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>';
+module.exports = { rimGlowCircle, rimGlowRect, arrow, cautionTriangle, calendarPage, clockIcon, INK, OUTLINE, RED, YEL, paintedDefs, sq, limb, txt, sweat, bang, stressLines, stixHead, stixPose, hand,
+  gasNozzle, oilDrop, wrench, taxesPaper, bill, carMonster, receiptCard, headline, headlineFitScript };

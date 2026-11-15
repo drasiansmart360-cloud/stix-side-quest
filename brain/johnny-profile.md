@@ -37,6 +37,13 @@ Built from session reviews (first: 2026-11-08, 12 messages). Each review adds ev
 - **Title style:** ALL CAPS hooks + "(FUNNY)", "!!!", "?!?" and "PT.2", the same energy as his chat messages.
 - **Ships a lot, learns by doing:** 44 uploads across many formats. Matches "trial and error until we find our style".
 
+## Evidence 2026-11-12 (EP02 build)
+- Precise craft eye on the finished cut: asked for 60 fps, clearer diction, ~185 wpm ("feels like a short/reel"), digits instead of spelled-out numbers, comma placement.
+- Takes the recommended option fast when given one; still wants the honest trade-off first.
+- Pragmatic: "dont fix the video now, but just note that there was a minor mistake" = ship on time, log it, fix next video.
+- Wants the channel to look alive and hard-working (comment replies, community posts, playlists).
+- Hands work off overnight ("continue rendering, ima be sleeping") → long jobs must be crash-safe and finish without him.
+
 ## Open questions to learn next
 - His real speaking voice and pacing (from the Tonor recording): fast or measured? Laugh? Catchphrases?
 - His humor: roast-y, wholesome, absurd? Test Stix lines and see which he keeps.

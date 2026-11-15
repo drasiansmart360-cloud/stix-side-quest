@@ -1,0 +1,203 @@
+{
+ "episode": "EP04",
+ "out": "ep04",
+ "backupSuffix": "_prev",
+ "sheet": [
+  "scripts/ep04-plan.md"
+ ],
+ "variants": {
+  "A": {
+   "role": "THE NUMBER",
+   "accent": "#ff3b30",
+   "bg": {
+    "base": "#17121a",
+    "glow": {
+     "x": 870,
+     "y": 440,
+     "rx": 380,
+     "ry": 250,
+     "color": "#ff2a3a",
+     "op": 0.3
+    }
+   },
+   "headline": {
+    "mode": "center",
+    "size": 165,
+    "y": 190,
+    "parts": [
+     {
+      "t": "$8.65",
+      "a": 1
+     },
+     {
+      "t": "/HR"
+     }
+    ]
+   },
+   "tokens": [
+    "$8.65/HR"
+   ],
+   "elements": [
+    {
+     "type": "stix",
+     "mood": "shocked",
+     "pose": "hands-cheeks",
+     "cx": 290,
+     "cy": 425,
+     "r": 150,
+     "len": 100
+    },
+    {
+     "type": "jacket",
+     "x": 870,
+     "y": 478,
+     "k": 0.86
+    }
+   ]
+  },
+  "B": {
+   "role": "THE MECHANISM",
+   "accent": "#19e6ff",
+   "bg": {
+    "base": "#0d1b26",
+    "glow": {
+     "x": 420,
+     "y": 470,
+     "rx": 400,
+     "ry": 240,
+     "color": "#19e6ff",
+     "op": 0.2
+    }
+   },
+   "headline": {
+    "mode": "left",
+    "size": 165,
+    "y": 190,
+    "parts": [
+     {
+      "t": "$48",
+      "a": 1
+     },
+     {
+      "t": " STUCK."
+     }
+    ]
+   },
+   "tokens": [
+    "$48 STUCK.",
+    "6 UNSOLD"
+   ],
+   "elements": [
+    {
+     "type": "rack",
+     "x": 86,
+     "y": 300,
+     "w": 730,
+     "h": 350,
+     "n": 6,
+     "sign": {
+      "kind": "sign",
+      "x": 180,
+      "y": 518,
+      "w": 560,
+      "h": 124,
+      "size": 82,
+      "parts": [
+       {
+        "t": "6",
+        "a": 1
+       },
+       {
+        "t": " UNSOLD"
+       }
+      ]
+     }
+    },
+    {
+     "type": "stix",
+     "mood": "deadpan",
+     "pose": "hang",
+     "cx": 985,
+     "cy": 400,
+     "r": 120,
+     "len": 90,
+     "gaze": [
+      -1,
+      0.1
+     ]
+    }
+   ]
+  },
+  "C": {
+   "role": "BEFORE/AFTER",
+   "accent": "#ff8a1f",
+   "split": {
+    "seamX": 640,
+    "glowL": [
+     330,
+     470
+    ],
+    "glowR": [
+     950,
+     470
+    ]
+   },
+   "headline": {
+    "mode": "pair",
+    "size": 135,
+    "y": 168,
+    "left": {
+     "parts": [
+      {
+       "t": "SOLD "
+      },
+      {
+       "t": "$392",
+       "a": 1
+      }
+     ]
+    },
+    "right": {
+     "parts": [
+      {
+       "t": "KEPT "
+      },
+      {
+       "t": "$173",
+       "a": 1
+      }
+     ]
+    }
+   },
+   "tokens": [
+    "SOLD $392",
+    "KEPT $173"
+   ],
+   "elements": [
+    {
+     "type": "stix",
+     "mood": "hopeful",
+     "pose": "hands-up",
+     "cx": 330,
+     "cy": 430,
+     "r": 140,
+     "panel": "left"
+    },
+    {
+     "type": "stix",
+     "mood": "drained",
+     "old": true,
+     "years": false,
+     "pose": "hang",
+     "cx": 950,
+     "cy": 440,
+     "r": 140,
+     "panel": "right"
+    },
+    {
+     "type": "seam"
+    }
+   ]
+  }
+ }
+}

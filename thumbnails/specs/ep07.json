@@ -1,0 +1,29 @@
+{
+  "episode": "EP07", "out": "ep07", "backupSuffix": "_prev",
+  "sheet": ["scripts/math-sheet-ep07.md"],
+  "variants": {
+    "A": { "role": "THE NUMBER", "accent": "#ff3b30",
+      "bg": { "base": "#17121a", "glow": { "x": 900, "y": 440, "rx": 360, "ry": 250, "color": "#ff2a3a", "op": 0.3 } },
+      "headline": { "mode": "center", "size": 165, "y": 190, "parts": [{ "t": "$125", "a": 1 }, { "t": " / 2 WEEKS" }] },
+      "tokens": ["$125 / 2 WEEKS"],
+      "elements": [
+        { "type": "stix", "mood": "panic", "pose": "scratch", "cx": 290, "cy": 425, "r": 150, "len": 100 },
+        { "type": "phone", "x": 900, "y": 440, "k": 0.85 } ] },
+    "B": { "role": "THE MECHANISM", "accent": "#19e6ff",
+      "bg": { "base": "#0d1b26", "glow": { "x": 380, "y": 330, "rx": 400, "ry": 240, "color": "#19e6ff", "op": 0.2 } },
+      "headline": { "mode": "none" },
+      "tokens": ["$500 TOTAL"],
+      "elements": [
+        { "type": "receipts", "x": 56, "y": 110, "w": 770, "h": 420, "size": 135, "parts": [{ "t": "$500 TOTAL" }] },
+        { "type": "stix", "mood": "deadpan", "pose": "hang", "cx": 965, "cy": 400, "r": 115, "len": 90, "gaze": [-1, 0.1] } ] },
+    "C": { "role": "BEFORE/AFTER", "accent": "#ff8a1f",
+      "split": { "seamX": 640, "glowL": [330, 470], "glowR": [950, 470] },
+      "headline": { "mode": "pair", "size": 170, "y": 196,
+        "left": { "parts": [{ "t": "1 ", "a": 1 }, { "t": "PLAN" }] }, "right": { "parts": [{ "t": "5 ", "a": 1 }, { "t": "PLANS" }] } },
+      "tokens": ["1 PLAN", "5 PLANS"],
+      "elements": [
+        { "type": "stix", "mood": "hopeful", "pose": "hang", "cx": 330, "cy": 405, "r": 125, "len": 80, "panel": "left" },
+        { "type": "stix", "mood": "panic", "pose": "hang", "cx": 940, "cy": 405, "r": 125, "len": 80, "panel": "right" },
+        { "type": "seam" } ] }
+  }
+}

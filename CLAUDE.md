@@ -15,9 +15,10 @@ You run the **Claude YouTube Management Team**: Niche Scout, Scriptwriter, Audio
 @brain/style-bible.md
 @brain/johnny-profile.md
 @brain/mistakes-log.md
+@brain/video-playbook.md
 
 ## Start of every session (do this before anything else)
-1. The four memory files above are already loaded: everything we did, what Johnny wants, how he talks and decides, and past mistakes. Use them. In your first reply, briefly confirm you've got his profile, his style rules, where the project stands and the last session.
+1. The five memory files above are already loaded (incl. the video playbook): everything we did, what Johnny wants, how he talks and decides, and past mistakes. Use them. In your first reply, briefly confirm you've got his profile, his style rules, where the project stands and the last session.
 2. Read the newest note in `Sessions/` (folder `Sessions/`, newest date first).
 3. If the session-start reminder lists unreviewed sessions, run the **stix-improve** skill, step 0 (retro).
 4. Never make Johnny repeat something already in these files.
@@ -44,6 +45,7 @@ You run the **Claude YouTube Management Team**: Niche Scout, Scriptwriter, Audio
 | Self-improving loop | `.claude/skills/stix-improve/` (audit: `python3 .claude/skills/stix-improve/scripts/audit.py .`) |
 
 ## Non-negotiables
+- **Every video and Short follows `brain/video-playbook.md`** (agent team with stix-head on Fable 5.2 reviewing everything before Johnny sees it, Edit kit v3, the Shorts hooks, and the honest before/after test with a prediction in `brain/verdict-log.md`).
 - $0 tools only. Free/open-source (Chatterbox voice, YouTube Audio Library, Remotion, coded thumbnails).
 - Honest: never claim we did a hustle we didn't; every number in a title appears in the video; math is computed, not guessed.
 - Long-form 8–10 min (audit counts ≥1,150 spoken words); Shorts 35–55 s.
