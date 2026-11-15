@@ -71,3 +71,4 @@ Compact record of the whole project so far. Full word-for-word chat: `Sessions/2
 - Posting (CT, from 11-14): long-form Mon + Thu 1 pm; one Short a day at 12 pm (was 1 long-form every 2 days + Shorts 12 pm / 6:30 pm)
 - Voice plan: Chatterbox (MIT, free) on the ROG; Stix = Johnny's voice pitched up; turn on the synthetic-content disclosure for cloned voice
 - Upload tip: if Test & Compare is inconclusive, YouTube keeps the **first** thumbnail uploaded → upload Johnny's favorite first
+- 2026-11-14 eve: Studio check; EP02 description fixed in Studio; Rent Run P3 built (Head GO, previews/rent-run-p3.mp4). View-count API fix OK'd, blocked by quota. Next: EP04 script + Thu 19 cutdown. Note: [[2026-11-14 Studio check + Rent Run P3]]

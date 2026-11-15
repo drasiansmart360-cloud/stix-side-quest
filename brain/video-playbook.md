@@ -52,6 +52,13 @@ Johnny: "utilize and sort agents to perform task that they are best at to minimi
 - Shorts math always comes from the long-form math sheet (mistake #25).
 - **Shorts safe zone (EP03, 11-14):** Stix's head stays above y≈1,500 of 1,920 even at max push-in (YouTube's handle/title/related pill sit below); captions ~y 1,000; nothing in the right rail. Hide the "!" marker on the disclaimer line. Johnny sets Related video = the long-form on every Short.
 
+- **From [[Reels study 11-15]] (Johnny: "the script change for emotion/buildup, and strange hooks"), start with scripts written after 11-15 (EP07 + new Shorts):**
+  - **4th hook type: rule-world.** "In my town / In this world" + one absurd rule that makes money visible, and the rule is already on screen in frame 1 (e.g. bank balances float over heads). It's told as 2–4 s vignettes of recognisable people, escalating to a punchline. Test it as a pilot Short before any long-form uses it.
+  - **Emotional buildup arc** for cold opens and series finales: ritual → payoff → loss → time skip → role reversal. The callback reuses the same place and sound.
+  - **Life counter:** one small corner counter that rises, freezes, then moves once at the end (it lives in the top-left HUD). It carries the feeling without narration.
+  - **Feeling lines** in a calm upright serif, second person ("You were 19…"); Anton stays for shock numbers.
+  - **Emotional endings:** a share CTA ("Send this to someone who…") + one memory question. "Wait for the ending" only if the last 5 s really flip the meaning.
+
 ## 5. Honest test: before AND after every upload (done by `stix-head`)
 Johnny: "no emotional support answers I need true honest backup evidence that it is going to work or fail and continue by noting the mistakes, fixing problems, and doing one thing better than the last vid posted continously."
 **Before (verdict first, numbers, sources; never "this will go viral"):**

@@ -6,7 +6,7 @@
 **Sunday:** weekly review (views, retention, comments) and ONE rule to beat next week.
 **Kill trigger:** after 8 skit-first long-forms (about 4 weeks), if the median is under 100 views, change the format, not the schedule.
 **Targets (estimates, not promises):** 30 days: Shorts 500-2,000 views average, 50-150 subs · 90 days: 300-1,000 subs · YPP in 4-8 months · $4K/month is a 9-12 month goal. Analysis: [[Channel analysis 11-14]].
-**Approval:** Johnny reviews each week's batch on Sunday. Full scripts exist for EP01–EP03; EP04 has a plan ([[ep04-plan]]); EP05–EP10 are beat sheets that become full scripts the week before they air.
+**Approval:** Johnny reviews each week's batch on Sunday. Full scripts exist for EP01–EP04 ([[ep04-sidequest-thrift]]; plan kept as ep04-plan_v1); EP05–EP10 are beat sheets that become full scripts the week before they air.
 **Honesty rule:** we never claim we *did* a hustle. Titles say "What if you…" or "real math". Example numbers are labeled as examples, and research tasks are marked 🔎.
 
 ## Long-form calendar (Mon + Thu, 1:00 pm CT)
@@ -15,7 +15,7 @@
 | 01 | Thu 12 Nov | Level 0 | Why You're Broke on $60K a Year | Live (history) |
 | 02 | Sat 14 Nov | Side Quest | What If You Had to Pay Rent With Only DoorDash? | Live (history) |
 | 03 | **Mon 16 Nov** | Boss Fight | What If You Only Paid the Minimum on Your Credit Card? | Fixed point: re-render in progress |
-| 04 | **Thu 19 Nov** | Side Quest | What If You Flipped Thrift Clothes for a Month? | Plan ✔ ([[ep04-plan]]) · thumbs ✔ |
+| 04 | **Thu 19 Nov** | Side Quest | What If You Flipped Thrift Clothes for a Month? | Script v1 ✔ ([[ep04-sidequest-thrift]]) · math sheet ✔ · thumbs ✔ |
 | 07 | **Mon 23 Nov** | Boss Fight | Buy Now, Pay Later Is a Trap. Here's the Math. | Beat sheet · thumbs ✔ (title 3 and description now say Black Friday) · 🔎 math sheet + late-fee facts due Thu 19 Nov |
 | 06 | **Thu 26 Nov (Thanksgiving)** | Side Quest | 7 Holiday Side Quests That Pay Before Christmas | Beat sheet · thumbs ✔ |
 | 05 | **Mon 30 Nov (Cyber Monday)** | Level 0 | Your First Paycheck Is Smaller Than You Think | Beat sheet · thumbs ✔ (moved from Mon 23) |
@@ -37,7 +37,7 @@ Pillar rotation never repeats twice in a row (protects against "repetitive conte
 - **Beats:** the setup (sourcing trips, photos, listings) → the haul (example: 20 items, avg $8 = $160) → what sells (14 of 20 at avg $28 = $392) → fees (example 13.6% + $0.40/order ≈ $58.91) → profit ≈ $173 → hours (≈20 h) → **≈ $8.65/hour** → the catch: 6 unsold items = $48 stuck as inventory → how pros raise the rate (niche down, batch photos, sell bundles).
 - **Stix lines:** "Vintage? I'm vintage." · "Twenty hours for HOW much?"
 - **Ending:** honest verdict ("great second-round quest once you've learned what sells") + one move: check sold listings before you buy anything.
-- Fee verified 2026-11-14 (13.6% + $0.40/order over $10, source in ep04-plan); platform stays unnamed ("a typical resale app").
+- Fee verified 2026-11-14 (13.6% + $0.40/order over $10, source in math-sheet-ep04); platform stays unnamed ("a typical resale app").
 
 ### EP05 · Level 0: Your First Paycheck Is Smaller Than You Think (Mon 30 Nov, swapped from Mon 23)
 - **Hook:** "Fifteen bucks an hour, twenty hours a week. Two weeks. That's six hundred dollars, right? …Right?"
@@ -95,7 +95,7 @@ Mix per week: 4 cutdowns (C, from the week's long-form skits, Related video set)
 | Thu 19 | C EP04 | $8 Jacket → $40 Sale. Real or Fake? | EP04 | EP04 plan sheet ($8.65/hr) |
 | Fri 20 | R Part 4 | Day 13: The App Says You Won. Did You? | none | EP02 sheet ($1,001 vs $435) |
 | Sat 21 | C EP04 | The Thrift Flip Nobody Talks About | none | EP04 plan sheet ($48) |
-| Sun 22 | R Part 5 | One Slow Hour Costs You Rent | none | EP02 sheet ($913, $87) |
+| Sun 22 | R Part 5 | $1 Less an Hour Costs You Rent | none | EP02 sheet ($913, $87) |
 | Mon 23 | C EP07 | "It's Only $100" (Five Times) | EP07 | 🔎 EP07 sheet due Thu 19 |
 | Tue 24 | C EP07 | The 48-Hour Cart Rule Before Black Friday | none | 🔎 EP07 sheet due Thu 19 |
 | Wed 25 | R Part 6 | Day 30: Rent Paid at $9.55 an Hour (P7 merged in) | none | EP02 sheet ($1,003 vs $1,000, 105 hrs, $9.55/hr) |

@@ -5,7 +5,7 @@ updated: 2026-11-14
 ---
 # Video study (2026-11-14): why scenes beat math, 7 reference videos for EP04
 Lobe: [[Skills lobe]]
-Related: [[Reels study 11-13]] · [[video-playbook]] · mistakes #27 and #28 · EP04 plan `scripts/ep04-plan.md`
+Related: [[Reels study 11-13]] · [[video-playbook]] · mistakes #27 and #28 · EP04 plan `scripts/ep04-plan_v1.md` (script: `scripts/ep04-sidequest-thrift.md`)
 
 **Why this study:** Johnny's EP03 feedback: "these videos utilize TOO much math and not enough real-life application or visual examples/skits/scenes to elaborate instead of describing it with words... It also had some visuals blocking other visuals." He wants to know what makes these videos successful, and to put those skills into ours.
 

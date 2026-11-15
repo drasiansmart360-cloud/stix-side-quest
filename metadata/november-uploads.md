@@ -151,12 +151,21 @@ In this video:
 • Fees that eat your margin
 • What unsold items really cost
 • Your true hourly rate
-• How resellers raise it
+• A what-if: how resellers raise it
 
 Chapters:
-(added when the script is final)
+0:00 The jacket
+0:32 A month of Saturdays + the vote
+1:19 Saturday 1: The hunt
+3:17 Saturday 2: The studio
+4:28 The sale
+5:38 The toll booth
+6:13 The reveal
+7:31 The closet
+8:05 Same month, smarter (a what-if)
+8:41 Your Saturday
 
-Notes: Example numbers: 20 items at $8, 14 sold at $28, an example fee of 13.6% + $0.40/order, 20 hours. The $8.65 an hour leaves out gas, supplies and tax and assumes the buyer pays shipping.
+Notes: Example numbers: 20 items at $8, 14 sold at $28, an example fee of 13.6% + $0.40/order, 20 hours. The $8.65 an hour leaves out gas, supplies and tax and assumes the buyer pays shipping. The $20.37 an hour shown near the end is a labelled what-if (same prices, three smarter habits), not something Stix did. We did not actually flip; no app is named and the fee is an example.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
 🪙 New side quests every Mon + Thu, a Short every day. Subscribe: youtube.com/@StixSideQuest
@@ -474,47 +483,49 @@ Numbers are examples for education and entertainment, not financial, tax or lega
 
 ### Thu 19 Nov · 12:00 pm CT · Cutdown of EP04
 **Title:** `$8 Jacket → $40 Sale. Real or Fake?` (35 chars)
-**Numbers:** From the EP04 plan math sheet (scripts/ep04-plan.md): $8.65/hr true rate, $48 stuck in 6 unsold items.
+**Numbers:** From the EP04 math sheet (scripts/math-sheet-ep04.md): $8, $40, $32, $392, 20 hrs, $8.65/hr ($58.91 and $173.09 cut by Head 11-15, number cap). Hook: danger. 8 blocks, ~45 s.
 ```
-Thrift flipping, with fees and hours counted.
+Real or fake? The $8 jacket really can sell for $40. Follow the money: the pile, the example fee, the hours, and what's left per hour.
 ▶ Full video: What If You Flipped Thrift Clothes for a Month? (set as Related Video)
 
+Example numbers; the $8.65 an hour leaves out gas, supplies and tax and assumes the buyer pays shipping. We did not actually flip.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 #shorts #sidehustle #moneytips
 ```
 
-### Fri 20 Nov · 12:00 pm CT · Rent Run Part 4 (placeholder)
+### Fri 20 Nov · 12:00 pm CT · Rent Run Part 4
 **Title:** `Day 13: The App Says You Won. Did You?` (38 chars)
-**Idea:** Rent Run Part 4. Day 13: the app total passes $1,000. Stix cheers, then the car-monster eats the pile. Vote: keep dashing or quit?
-**Numbers:** From the EP02 math sheet: 13 x $77 = about $1,001 on the app vs about $435 kept after car and tax.
+**Idea:** Rent Run Part 4. Day 13: the app total passes $1,000. Stix cheers, then the car-monster eats the pile. Pays off the Part 3 tax vote (assumed: save a slice). Vote: keep dashing or quit?
+**Numbers:** From the EP02 math sheet (scripts/ep02-sidequest-doordash.md): 13 x $77 = about $1,001 on the app vs about $435 kept after car and tax (13 x $33.44); about $5.50 a day tax slice already inside the $435. Rent $1,000.
 ```
-Day 13: the app says $1,001. What's actually in your pocket? Keep going or quit? Vote below.
+Day 13: the app says $1,001. Rent is $1,000, so Stix is celebrating. But after the car and self-employment tax, about $435 is actually in his pocket. You voted save a slice last time, so the about $5.50 a day was already set aside. Keep dashing or quit? Vote in the comments. Part 5 shows what one dollar less per hour does.
 ▶ Full video: What If You Had to Pay Rent With Only DoorDash? (set as Related Video)
 
-Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
-#shorts #sidehustle #moneytips #doordash #rent
+Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up. Voiceover is AI-generated.
+#shorts #sidehustle #moneytips #doordash #rent #selfemploymenttax
 ```
 
 ### Sat 21 Nov · 12:00 pm CT · Cutdown of EP04
 **Title:** `The Thrift Flip Nobody Talks About` (34 chars)
-**Numbers:** From the EP04 plan math sheet (scripts/ep04-plan.md): $8.65/hr true rate, $48 stuck in 6 unsold items.
+**Numbers:** From the EP04 math sheet (scripts/math-sheet-ep04.md): $160, $8, 6 unsold, $48. Hook: wrong place. Holds back the hourly rate. 8 blocks, ~40 s.
 ```
-What the stuff that DOESN'T sell costs you.
+The thrift flip nobody talks about: the stuff that doesn't sell. Six unsold pieces, $48 stuck in a closet. (The hourly rate is in the full video.)
 ▶ Full video: What If You Flipped Thrift Clothes for a Month? (set as Related Video)
 
+Example numbers. The $48 is already part of the $160 spent, not an extra loss. We did not actually flip.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 #shorts #sidehustle #moneytips
 ```
 
-### Sun 22 Nov · 12:00 pm CT · Rent Run Part 5 (placeholder)
-**Title:** `One Slow Hour Costs You Rent` (28 chars)
-**Idea:** Rent Run Part 5. Same month at $21 an hour instead of $22: rent is missed. Vote: would you still dash for $21?
-**Numbers:** From the EP02 math sheet (crack #3): at $21/hr you keep about $913 and miss rent by about $87.
+### Sun 22 Nov · 12:00 pm CT · Rent Run Part 5
+**Title:** `$1 Less an Hour Costs You Rent` (30 chars)
+**Idea:** Rent Run Part 5. Same month at $21 an hour instead of $22: rent is missed. Pays off the Part 4 vote (assumed: keep dashing). Vote: would you still dash for $21?
+**Numbers:** From the EP02 math sheet (crack #3): at $21/hr you keep about $913 and miss rent by about $87 (105 hours, 1,575 miles, after mileage deduction and self-employment tax only).
 ```
-One dollar less per hour and the rent is gone. Would you still dash? Vote below.
+One dollar less per hour and the rent is short. Same 105 hours, same car, same self-employment tax: Stix keeps about $913 and misses $1,000 rent by about $87. You voted keep dashing, so would you still dash for $21 an hour? Vote below. Part 6 is the real Day 30.
 ▶ Full video: What If You Had to Pay Rent With Only DoorDash? (set as Related Video)
 
-Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
+Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up. Voiceover is AI-generated.
 #shorts #sidehustle #moneytips #doordash #rent
 ```
 
@@ -607,4 +618,16 @@ Your first paycheck, decoded.
 
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 #shorts #sidehustle #moneytips
+```
+
+### TBD · 12:00 pm CT · Standalone
+**Title:** `In My Town, Everyone's Bank Balance Floats Over Their Head` (58 chars)
+**Idea:** Rule-world pilot Short (Reels study 11-15). Frame 1 shows 3 stick people with balance tags. Vignettes: Dale's truck, the janitor, the influencer, the grocery line, the date. Honest turn: the loudest truck is the poorest guy; the number that matters is the one nobody sees.
+**Numbers:** All made up (shorts/pilot-rule-world-balance.md): -$41,000 (Dale), +$212,000 (janitor), +$6,900 (mailman, frame 1 only), +$2,340 (Stix and his date). No real-world stats, so no Sources line.
+```
+In my town, everyone's bank balance floats over their head. Dale just bought a truck. The quiet janitor is green. And my date looks up before she says hi.
+What is the biggest flex you have seen? Tell me below, and send this to the friend who just financed a truck.
+
+All people and numbers are made up, for entertainment and education, not financial advice. Voiceover is AI-generated.
+#shorts #money #moneytips #comedy
 ```

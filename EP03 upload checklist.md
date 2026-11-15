@@ -9,8 +9,8 @@ Copy-paste text for every item lives in [[november-uploads]] (`metadata/november
 ## Today / tomorrow (any time before Mon)
 - [ ] **Listen once** to `previews/ep03-full-final.mp4`, `ep03-short1.mp4` and `ep03-short2.mp4`. Check for any hum or buzz, and make sure nothing covers anything.
 - [ ] **Studio check (EP01 + EP02):** the API says they have **no custom thumbnail**. If it's true, upload `thumbnails/ep01/thumb-A-still-broke.png` and `thumbnails/ep02/thumb-A.png` in Studio → Details → Thumbnail.
-- [ ] **Old footer:** in the EP01 + EP02 descriptions, change "every 2 days" to "🪙 New side quests every Mon + Thu, a Short every day."
-- [ ] Studio → EP01 → turn on "show view count" if it's off (the API says its stats are hidden).
+- [x] **Old footer:** (done 11-15 by Claude via API) in the EP01 + EP02 descriptions, change "every 2 days" to "🪙 New side quests every Mon + Thu, a Short every day."
+- [x] Studio → EP01 → turn on "show view count" if it's off (the API says its stats are hidden).
 - [ ] Leave tonight's scheduled Short "Day 25: $164 Short on Rent" (6:30 pm CT) as is.
 
 ## Upload EP03 (do it Sun night or Mon morning, scheduled)
@@ -33,12 +33,13 @@ Copy-paste text for every item lives in [[november-uploads]] (`metadata/november
 - [x] EP03 scheduled Mon 16 1:00 pm CT, custom thumb, full description + chapters + new footer, tags, not for kids.
 - [x] Short 1 scheduled Mon 16 12 pm, Short 2 Tue 17 12 pm. Day 25 Short scheduled tonight 6:30 pm.
 - [x] **Done 11-14 by Claude in Studio (verified via API, title test untouched):** **EP02 description was almost empty** (only the disclaimer + old footer). Paste the full EP02 block from `metadata/november-uploads.md` (hook, chapters, notes, sources), with the new footer. Claude can do it via the API on your OK.
-- [ ] EP02 has only 7 of its 16 planned tags (Studio → Show more → Tags; list in `metadata/november-uploads.md`).
-- [ ] EP03: add it to the money playlist (none set).
-- [ ] EP03 "AI use" is set to **No**. YouTube's question only covers realistic people, scenes, footage or AI music, so No fits a cartoon with a made-up narrator voice. But EP03's description has no "AI disclosure" line, unlike EP01/EP02. Your call: add the line or leave it.
-- [ ] EP01: still no custom thumbnail, old footer, view count hidden (EP01 + the 2 Day-1 Shorts).
+- [x] (11-15: all 16 set via API) EP02 has only 7 of its 16 planned tags (Studio → Show more → Tags; list in `metadata/november-uploads.md`).
+- [x] EP03: added 11-15 to "Side Quests: What If You…". Rent Run P3 added to the Rent Run playlist.
+- [x] (11-15, John OK'd: AI disclosure line added to the EP03 description) EP03 "AI use" is set to **No**. YouTube's question only covers realistic people, scenes, footage or AI music, so No fits a cartoon with a made-up narrator voice. But EP03's description has no "AI disclosure" line, unlike EP01/EP02. Your call: add the line or leave it.
+- [ ] EP01: still no custom thumbnail (footer fixed 11-15). The API needs a public image URL, so John uploads it in Studio.
+- [x] (11-15: done via API, verified) View count hidden on EP01 + the 2 Day-1 Shorts (1VjOckMDiRk, wM6rtN5CQeY, sUrEFF3Pi5o). There's no Studio switch; John OK'd turning it on via the API (PUT videos part=status, publicStatsViewable=true, keeping the other status fields). Blocked 11-14 by API quota; retry after 2 am CT.
 
-## Upload Rent Run Part 3 (Wed 18 Nov, 12:00 pm CT)
+## Upload Rent Run Part 3 (Wed 18 Nov, 12:00 pm CT): ALREADY UPLOADED + scheduled (03M9PavYoGQ, verified 11-15)
 - [ ] Listen once: `previews/rent-run-p3.mp4` (41.7 s, Head GO).
 - [ ] Title, description, tags, pinned comment: the Rent Run Part 3 block in `metadata/november-uploads.md`. Altered/synthetic as for the other Shorts. Related video = EP02.
 

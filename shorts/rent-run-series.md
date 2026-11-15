@@ -15,7 +15,7 @@ Parts 1 and 2 were the two EP02 Shorts on Sat 14 Nov. Sun 15 Nov is skipped (no 
 |---|---|---|---|---|---|
 | 3 | Wed 18 Nov | Day 12: The Tax Envelope Stix Forgot | Day 12 envelope | self-employment tax about $165 for the month, about $5.50 a day. **Must say: self-employment tax only, not income tax.** | Save a slice of every payout, or pay it all in April? |
 | 4 | Fri 20 Nov | Day 13: The App Says You Won. Did You? | Day 13 | 13 x $77 = about $1,001 on the app vs about $435 kept after car and tax | Keep dashing or quit? |
-| 5 | Sun 22 Nov | One Slow Hour Costs You Rent | crack #3 | at $21/hr you keep about $913 and miss rent by about $87 | Would you still dash for $21? |
+| 5 | Sun 22 Nov | $1 Less an Hour Costs You Rent | crack #3 | at $21/hr you keep about $913 and miss rent by about $87 | Would you still dash for $21? |
 | 6 | Wed 25 Nov | Day 30: Rent Paid at $9.55 an Hour | Day 30 payoff (P7 merged in) | about $1,003 kept vs $1,000 rent = about $3 over; 105 hours; $1,003.07 / 105 = about $9.55 an hour | Worth it? Would you quit at this number? |
 | 8 | Fri 27 Nov | Black Friday: Rent Is Due Again | Month 2 | 🔎 needs a new Rent Run math sheet first | Buy the sale item or dash? |
 | 9 | Sun 29 Nov | Month 2: Which Car Rule Does Stix Use? | Month 2 | 🔎 needs a new Rent Run math sheet first (bike vs car per order from the 72.5c/mile rate) | Bike for short orders, or the car for everything? |
