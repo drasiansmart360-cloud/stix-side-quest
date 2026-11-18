@@ -14,7 +14,7 @@ Each "agent" is a role Claude plays, in order, for every video. You (Johnny) are
 | 8 | **Publisher** | Title, description, tags, chapters, schedule, Test & Compare | Upload checklist | Live, all 3 thumbnails loaded, end screen set |
 
 ## Cadence (Central time)
-- **Long-form:** 2 a week, Mon + Thu at 1:00 pm CT (new schedule, Johnny 11-14).
+- **Long-form:** 1 a week, Thursday 1:00 pm CT (Johnny 11-17; was Mon + Thu). Shorts daily 12 pm.
 - **Shorts:** 1 a day at 12:00 pm CT: 4 a week cut from that week's long-form (set as its Related Video) + 3 a week Stix's Rent Run with a comment vote. Cross-post each to TikTok + Reels. Sunday = weekly review.
 - **Batching:** Johnny approves one week of scripts every Sunday; narration is generated (or recorded) in one sitting.
 

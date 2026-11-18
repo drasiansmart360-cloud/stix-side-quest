@@ -3,7 +3,9 @@ tags: [stix-side-quest, shorts]
 status: active
 updated: 2026-11-14
 ---
-# Shorts lane: Stix's Rent Run (vote series)
+# Shorts lane: Stix's Rent Run
+
+> **11-17 (Johnny): no more comment votes.** "either you do it yourself, or we remove that" → Claude picks every branch. Parts 4 and 5 ship as the `-novote` files. From Part 6 on: no choice cards, no vote SFX, end on a comment question; each part stands alone (playbook rule S2).
 Lobe: [[Projects lobe]]
 From [[Reels study 11-11]] reel 3 ("SAVE THE GYM", comment votes decide Part 2). Each Part = 35-55 s, vertical, ends on a money choice. Viewers vote in the comments; the next Part shows what the real math says about the winning choice. It feeds EP02 ("What If You Had to Pay Rent With Only DoorDash?").
 Format: HUD top-left `DAY xx` + "rent bar" · hook type (anticipation / wrong place / danger) in the first 1.5 s, before any narration · 2-3 word captions, white with a black stroke · choice card at the end with two square buttons.

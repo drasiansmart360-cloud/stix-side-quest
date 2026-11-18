@@ -2,14 +2,29 @@
 
 Johnny (2026-11-11): "instead of adding everything as a skill, I want you to remember this and keep these new 'skills' into permanent knowledge that is stuck with you everytime we create a video or short." This file is imported by `CLAUDE.md`, so it loads every session. Sources: [[Reels study 11-11]], [[Pair 1 no-views review + stickman restudy]], [[Paper Billions study]]. Style details stay in `style-bible.md`.
 
-## 0. Upload schedule (Johnny 11-14)
-Johnny (11-14): "Okay lets do the change starting now, and rebuild the whole setup around it." Replaces "1 long-form + 2 Shorts every 2 days". Full plan: [[05-november-plan]]; analysis: [[Channel analysis 11-14]].
-- **Long-form:** 2 a week, **Mon + Thu 1:00 pm CT** (8-9 a month). **Shorts:** 1 a day at **12:00 pm CT**; on long-form days the Short goes at 12 pm and the long-form at 1 pm.
-- **Shorts mix:** 4 a week are cutdowns from that week's long-form skits (Related video = the long-form, set once it is live) + 3 a week **Stix's Rent Run** with a comment vote. Every Short is also posted to TikTok + Instagram Reels ([[09 TikTok + Instagram setup]]).
+## Living rules (Johnny 11-15)
+Johnny: "everytime i make you learn a skill or you learn a skill on your own, and it improves our channel, integrate it permanently and adapt through multiple changes or updates that we undergo."
+- Every skill that improves the channel lands in this file (or the style bible) the same session it's learned, whether Johnny taught it or we learned it from studies, post-mortems or mistakes. Each one is tagged with its source and date.
+- **Adapt, don't pile up:** when a later change touches a rule (schedule, series names, tone, a 48 h / 7-day result), rewrite the rule in place and mark the old one "superseded by …". No stale duplicates.
+- Self-learned rules start as **test**, become **permanent** when `brain/verdict-log.md` shows they helped, and are marked **retired** (with the reason) when they don't. stix-head checks this at every Sunday review.
+
+- **[test, from the EP04 render review 11-15] Acting beat every 8 s:** Stix changes pose/position, or another character acts, at least once every 8 s (on a 5 s frame sweep, never more than 2 frames in a row with the same Stix pose and place). Written skits must be acted, not shown as icons or prop cards. Becomes permanent if EP05's avg % viewed beats EP04's. Also: the long-form caption engine must use the Shorts engine's chunk rules (no flash-back, no trailing commas).
+
+## 0. Upload schedule (Johnny 11-17)
+Johnny (11-17): "change it to 1 long form vid once every week, shorts every day". Replaces Mon + Thu (11-14), which replaced "1 long-form + 2 Shorts every 2 days". Evidence + calendar: [[Channel analysis 11-17]] (one 49 s Short = 876 views; 4 long-forms = 71 views together).
+- **Long-form:** 1 a week, **Thursday 1:00 pm CT**. Exception: Thanksgiving week goes **Wed 25 Nov** (EP07 BNPL, before Black Friday).
+- **Shorts:** 1 every day at **12:00 pm CT** (7 a week). Mix: **3 cutdowns of that week's long-form, posted Thu–Sun after it is live** (Related video set before the Short goes up) + **4 standalone Shorts** (Mon–Wed + 1 flex) built on rule S1 below. Rent Run: Parts 4–5 ship as built, then at most 1 a week. Every Short is also posted to TikTok + Instagram Reels ([[09 TikTok + Instagram setup]]).
 - **Sunday:** weekly review, then ONE rule to beat next week (the "One Better Rule").
-- **Kill trigger:** after 8 skit-first long-forms (about 4 weeks), if the median is under 100 views, change the format, not the schedule.
-- **Why:** per-video reach is the bottleneck, not volume; EP03 quality suffered at the old pace; the Claude usage limit was hit mid-build; mass-produced pace is the inauthentic-content risk. Targets (estimates): 30 days Shorts 500-2,000 views avg and 50-150 subs; 90 days 300-1,000 subs; YPP 4-8 months; $4K/month is a 9-12 month goal.
+- **Kill trigger:** after 6 weekly long-forms (about 6 weeks), if the median is under 100 views, change the long-form format, not the schedule.
+- **Why:** at 2 subs, YouTube barely shows our long-forms; Shorts are the growth engine. The saved build time goes into Shorts packaging and the long-form's first 30 s.
 - Every Short's numbers come from its long-form's math sheet (or the Rent Run sheet); mark unknowns 🔎, never invent.
+- ~~Mon + Thu 1 pm long-form, 4 cutdowns + 3 Rent Run a week (11-14)~~ superseded 11-17.
+
+### Shorts lessons from the 11-17 analysis [test]
+- **S1 One shocking result, not two numbers to compare.** Title + hook = one number + its consequence + emotion ("Paying the Minimum = 21 YEARS?!", 876 views). Avoid "$X vs $Y" titles ($2,310 vs $1,142 = 2 views; $186 vs $500 = 5). Permanent if the next 4 S1 Shorts' median beats 50 views at 48 h.
+- **S2 Every Short stands alone.** No "Day 25" / "Part 4" in the title; the first 3 s must make sense to someone who never saw a part before. Comment votes got 0 replies, so no Short depends on a vote until we have ~100 subs.
+- **S3 Long-form first, cutdowns after.** A cutdown goes live only after its long-form is public and its Related video is set; pin a comment on the Short linking the long-form (manual in Studio, about 10 s; the YouTube API cannot pin). **Pins (11-17):** always on cutdowns (link to the long-form) and on each long-form (the pinned question, gate 6). Skip on standalone Shorts until a Short gets 10+ comments. (The 21 YEARS Short went up 1 h before EP03 and sent it ~1 view.)
+- **S4 Familiar brands + "is it worth it?"** beat abstract money topics (both DoorDash videos = best Short retention 78.6% and best long-form).
 
 ## 1. Who does what (agent team, to save usage and work faster)
 Johnny: "utilize and sort agents to perform task that they are best at to minimize usage credits, work faster, and also use Fable 5.2 as the 'Head' of everything before it is shown to me (so it works the hardest tasks that are needed)."
@@ -21,6 +36,7 @@ Johnny: "utilize and sort agents to perform task that they are best at to minimi
 | **`stix-head`** | **Fable 5.2** | **The Head:** reviews EVERYTHING before Johnny sees it, runs the go/fix/kill verdict, does the hardest thinking (premise, hook, packaging, honesty) | Bulk data pulls or routine edits (hand those down) |
 - **Flow:** scout gathers → writer/builder make → **head reviews and approves or sends it back** → shown to Johnny. Nothing reaches Johnny without a head pass (the main chat may do tiny fixes itself).
 - Run independent agents in parallel (scout + builder at once); agents never edit the same files.
+- **Fable out of credits (11-17):** Opus stands in as Head. Call `stix-head` with `model: opus`; the agent file stays `fable`, so it goes back to Fable once credits return. Opus caught real story and scheduling problems in the 11-17 review.
 - Cost honesty: Fable is the most expensive per token, so it only gets judgment work with a short, complete brief (the files to read, the question to answer). Haiku and Sonnet do the volume.
 
 ## 2. Edit kit v3 (every long-form and Short)
@@ -44,11 +60,11 @@ Johnny: "utilize and sort agents to perform task that they are best at to minimi
 - Stickman audiences click **"What If… you"** premises with stakes; faceless "real math" lessons get under 500 views. Real math goes **inside** a story with a goal and a deadline.
 - Title = the question in the viewer's head, ≤60 chars. Thumbnail ≤3 words + one red number + panicked Stix, readable at 320×180. (Role A only; all thumbnails follow **Thumbnail template v6** in the style bible: 3 roles A number / B mechanism / C before-after, max 3 elements, labelled numbers, no caution triangle.) **Custom thumbnail set and verified via API before publishing.**
 - Hook: a number or shock in 5 s, a paradox, "short answer… long answer starts on Day 1".
-- A comment vote early (~1:00) and paid off at the end.
+- ~~A comment vote early (~1:00)~~ (retired 11-17, no votes) → a comment question early (~1:00) answered by the video itself at the end.
 
 ## 4. Shorts
 - One hook type in the first 1.5 s, before narration: **anticipation** (something about to happen) · **wrong place** (something that doesn't belong) · **danger** (a near miss).
-- Lane **Stix's Rent Run** (`shorts/rent-run-series.md`): serialized parts that end on a money choice; the comment vote decides the next part; real math in the reveal.
+- Lane **Stix's Rent Run** (`shorts/rent-run-series.md`): ~~the comment vote decides the next part~~ **No comment votes (Johnny 11-17: "I do not want to respond to 'part 4 which options should i choose' so either you do it yourself, or we remove that")**. Claude picks every branch; Shorts end on a comment question, never a vote Johnny has to read. Real math in the reveal; each part stands alone (rule S2).
 - Shorts math always comes from the long-form math sheet (mistake #25).
 - **Shorts safe zone (EP03, 11-14):** Stix's head stays above y≈1,500 of 1,920 even at max push-in (YouTube's handle/title/related pill sit below); captions ~y 1,000; nothing in the right rail. Hide the "!" marker on the disclaimer line. Johnny sets Related video = the long-form on every Short.
 
@@ -58,6 +74,17 @@ Johnny: "utilize and sort agents to perform task that they are best at to minimi
   - **Life counter:** one small corner counter that rises, freezes, then moves once at the end (it lives in the top-left HUD). It carries the feeling without narration.
   - **Feeling lines** in a calm upright serif, second person ("You were 19…"); Anton stays for shock numbers.
   - **Emotional endings:** a share CTA ("Send this to someone who…") + one memory question. "Wait for the ending" only if the last 5 s really flip the meaning.
+
+- **From [[Reels study 11-15b]] (8 reels, Johnny 11-15), start with scripts written after 11-15:**
+  - **Escalating counter Shorts:** one simple doubling rule + a big corner counter that climbs to an absurd number, a new place each beat; the number is spectacle, then the honest turn uses the real math sheet. Ending = a 2-3 word imperative card ("LOCK IN.").
+  - **Pick-one grid** (27-35 s): 4 labelled stick figures, 1 challenge, "who did you pick before watching?". Use it in the Rent Run lane.
+  - **Odd-narrator emotion Shorts** (told by the wallet / piggy bank / bank app): ritual + day counter + callback. CTA = memory question + "Send this to…".
+  - **Stix running gag:** a sign he holds up in the same spot every beat (silent, one fixed SFX).
+  - **Never** "What if you were [billionaire]" (3K vs 76K from the same creator).
+  - Each pattern is tested as one Short before it becomes a rule.
+
+- **[permanent] Stix acts, never sits in the corner (Johnny 11-17, [[Reels study 11-17]]):** "the shorts are always with Stix in the corner while the vid explains the info/topic, I need it to be more engaging, make it like a video where stix has animations, can walk/run/move, emotions." From the BNPL acting Short on: Stix is the full-frame actor (50-80% of frame height) using `StixRig` (walk/jog/run, sit, kneel, jump, carry, phone, type, slump, celebrate); one physical action per 3-5 s beat that SHOWS the idea; counter HUD top-left is the only number; one serif line with ONE gold italic keyword; the reveal is a motion-graphics object (receipts fan out, calendar rips, coins pour), not a number card; ritual -> escalation -> turn -> callback + memory question. **Camera + perspective (Johnny 11-17: "add some different camera angles from different views, also change the perspective (make it first person, third person), time to time"):** mix wide / medium / face close-up / low angle / top-down / over-the-shoulder / dutch tilt on the shock, a new shot every 2-4 s on action changes, plus 2-3 first-person POV shots per Short (Stix's hand + phone screen, POV of the shelf, phone buzzing on the bed). Johnny approved the StixRig motion test 11-17 ("Looks good, finish it"). **PERMANENT (Johnny 11-18 after watching EP07 + 5 Shorts: "everything is better the way our new editing form is, make sure to permanently keep it like this"). Corner-Stix is retired for all videos.** The Sat 28 check now only reports performance to tune the format. Old test rule, kept for history:  acting is already the default for every new Short (all week 11-23 Shorts are built this way). Wed 25 = early read only (Mon 23 at 48 h, n = 1, BNPL + Black Friday week can inflate it). **Verdict Sat 28** on 3 acting Shorts (Mon 23, Tue 24, Thu 26, each at 48 h) vs the **median** of the old corner-Stix Shorts (median, so the 876-view 21 YEARS outlier does not set the bar). Metrics: 48 h views + "stayed to watch" % (Studio > Shorts, Johnny reads it; vidIQ if it has it). 2 of 3 win on both → permanent, corner-Stix retired. All 3 lose on both → go back to corner-Stix. Mixed → keep acting, read again at 6 Shorts.
+- **Cross-posting (Johnny 11-17):** every finished Short also goes to Instagram Reels + TikTok via vidIQ (accounts connected), 6:30 pm CT, caption + 5 hashtags + "AI voiceover", TikTok: public, comments on, AI label on. YouTube uploads: Claude may upload + schedule (Johnny 11-17 "Can you also post on YouTube").
 
 ## 5. Honest test: before AND after every upload (done by `stix-head`)
 Johnny: "no emotional support answers I need true honest backup evidence that it is going to work or fail and continue by noting the mistakes, fixing problems, and doing one thing better than the last vid posted continously."
@@ -69,3 +96,15 @@ Johnny: "no emotional support answers I need true honest backup evidence that it
 **After (48 h and 7 days):** views/likes/comments (`YOUTUBE_GET_VIDEO_DETAILS_BATCH`) + retention (`YOUTUBE_QUERY_ANALYTICS`, filters video==ID, metrics averageViewDuration, averageViewPercentage; dimension elapsedVideoTimeRatio + audienceWatchRatio for the curve). CTR/impressions aren't in the API: ask Johnny for Studio's Reach tab. Score vs the prediction, log mistakes, then set exactly **one "One Better Rule"** the next video must beat; write it at the top of the next script. Update the HQ dashboard.
 
 - **Low-heat renders (John, 11-12):** 60 fps and quality stay; render at low priority, --concurrency=2, one section at a time with 60 s cooldowns, --crf=18, ffmpeg -threads 4; never run FLUX and Remotion at the same time.
+- **[permanent] Caption standard (Johnny 11-18: "keep that as the new caption"):** the EP07 / week 11-23 caption look is the default for every long-form and Short. Captions: 3-5 words (Shorts 2-4), digits + $ on every money figure (never "$X dollars"), never split "pay in 4", "Black Friday" or a name, upright brand font ~70 px on Shorts. Feeling line: one calm serif line per key beat with ONE gold italic keyword, never on Stix's head or the HUD. Built in src/ep07/display.ts and src/wk1123/.
+  - **Tag exception (Head 11-18):** a money number may live on an in-scene tag instead of the caption when that tag is the hero element on screen at that moment (rule-world pilot).
+  - **Font note (Head 11-18):** captions use the upright brand font; the serif is only for the one feeling line (pilot v2 used serif captions; it's thin on busy backgrounds).
+
+## [permanent] Edit form v4 (Johnny 11-18, for every video from EP08 and next week's Shorts)
+Johnny: "the camera angles should be zooming in zooming out (or just scaling overall with emotions so, scary- zoom out, angry- explosions zoom-in...) also if it is in third person POV ... it should also have different perspectives or different angles not just camera scene change, and also build new scenes that are needed in the background, transition effects to make sure clips transition smoothly, and the music can sometimes be distracting as it changes awkwardly or the music may not fit the narration, script, or location."
+1. **Emotion drives the camera scale.** Every beat has a mood tag in the script and the camera follows it: scared / overwhelmed = slow zoom OUT (Stix gets small in a big frame); angry / shock = fast punch-IN with an impact burst (explosion/flash, screen shake, speed lines); happy / relief = soft push-in with a small bounce; sad = slow drift out + cooler grade; suspense = slow creep in; confused = small dutch wobble. Zoom eases, never linear; the scale change lands on the emotional word.
+2. **Real perspective changes, not just new places.** In third person, a scene shows the same moment from different viewpoints: front, 3/4, side profile, from behind / over the shoulder, low angle, high angle, bird's-eye. At least 3 different viewpoints per scene, changing on action. Sets are built so they can be seen from more than one side (parallax layers, a reverse-angle background per location).
+3. **Build the backgrounds each scene needs.** New FLUX background per location (plus its reverse angle) when the script calls for a place we don't have. No stand-ins that don't match (no gift shop as a grocery store, no sunset for a daylight scene).
+4. **Smooth transitions.** Every change of place gets a motion transition: whip pan with motion blur, match cut on a shape or action, zoom-through an object, push/slide wipe, or calendar flip for time jumps. Angle changes inside a scene can cut on action. No hard jump between unrelated shots.
+5. **Music fits and never jumps.** One music cue per scene or section, chosen to match the location and the script's mood (light for setups, tense for the boss/stakes, calm for the lesson). Changes only at scene boundaries, on a beat, with a 1-2 s crossfade; never mid-sentence. Duck music well under the narration (about 18-22 dB below VO) and drop it out on punchlines. Each video gets a short music cue sheet (time, track, mood, why) that the Head checks.
+**QA gate (Head):** the frame sweep also checks: a mood tag + matching camera scale on each key beat, at least 3 viewpoints per scene, a transition at every place change, no mismatched backgrounds, and the music cue sheet (no mid-line changes, no mood mismatch).

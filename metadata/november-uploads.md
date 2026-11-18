@@ -124,7 +124,7 @@ Chapters:
 Notes: Example card: $6,200 balance, 24% APR, minimum = 1% of balance + interest (floor $25), no new charges, paid on time. Balance transfer example: 5% fee, 0% for 15 months. Card formulas vary; check the Minimum Payment Warning box on your statement.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
-🪙 New side quests every Mon + Thu, a Short every day. Subscribe: youtube.com/@StixSideQuest
+🪙 New side quests every Thursday, a Short every day. Subscribe: youtube.com/@StixSideQuest
 AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #personalfinance #creditcard #moneytips
@@ -141,7 +141,7 @@ AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no soun
 **Titles to test:**
 1. `What If You Flipped Thrift Clothes for a Month?` (47 chars)
 2. `Is Flipping Thrift Store Clothes Actually Worth It?` (51 chars)
-3. `$8 Jacket, $40 Sale? The Thrift Flip Math Nobody Shows` (54 chars)
+3. `The Thrift Flip Math Nobody Shows You` (37 chars)
 
 **Description:**
 ```
@@ -155,27 +155,27 @@ In this video:
 
 Chapters:
 0:00 The jacket
-0:32 A month of Saturdays + the vote
-1:19 Saturday 1: The hunt
-3:17 Saturday 2: The studio
-4:28 The sale
-5:38 The toll booth
-6:13 The reveal
-7:31 The closet
-8:05 Same month, smarter (a what-if)
-8:41 Your Saturday
+0:25 A month of Saturdays + the vote
+1:10 Saturday 1: The hunt
+3:04 Saturday 2: The studio
+4:10 The sale
+5:17 The toll booth
+5:48 The reveal
+6:47 The closet
+7:13 Same month, smarter (a what-if)
+7:51 Your Saturday
 
 Notes: Example numbers: 20 items at $8, 14 sold at $28, an example fee of 13.6% + $0.40/order, 20 hours. The $8.65 an hour leaves out gas, supplies and tax and assumes the buyer pays shipping. The $20.37 an hour shown near the end is a labelled what-if (same prices, three smarter habits), not something Stix did. We did not actually flip; no app is named and the fee is an example.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
-🪙 New side quests every Mon + Thu, a Short every day. Subscribe: youtube.com/@StixSideQuest
+🪙 New side quests every Thursday, a Short every day. Subscribe: youtube.com/@StixSideQuest
 AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
 ```
 **Tags:** stix side quest, side hustle, personal finance, money tips, make money, budgeting, animated finance, thrift flipping, reselling, thrift store side hustle, depop, poshmark, ebay reselling
 
-**Pinned comment:** Guess the real hourly rate: what do you think Stix earned per hour flipping thrift clothes for a month? Drop your number 👇 (the answer is in the video)
+**Pinned comment:** Sold or stuck? One word 👇 And what's sitting in YOUR closet right now that you swore you'd sell?
 
 **Thumbnails:** thumbnails/ep04/thumb-A.png, thumbnails/ep04/thumb-B.png, thumbnails/ep04/thumb-C.png
 
@@ -183,11 +183,11 @@ AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no soun
 
 **Never pair:** thumbnail A with title 2. $8.65/HR answers 'Worth It?'
 
-### EP07 · Mon 23 Nov · 1:00 pm CT
+### EP07 · Wed 25 Nov · 1:00 pm CT
 **Titles to test:**
-1. `Buy Now, Pay Later Is a Trap. Here's the Math.` (46 chars)
-2. `"Only $100"… Five Times: The Pay-in-4 Trap` (42 chars)
-3. `Watch This Before Black Friday Checkout (Pay-in-4)` (50 chars)
+1. `Watch This Before Black Friday Checkout (Pay-in-4)` (50 chars)
+2. `Buy Now, Pay Later Is a Trap. Here's the Math.` (46 chars)
+3. `"Only $100"… Five Times: The Pay-in-4 Trap` (42 chars)
 
 **Description:**
 ```
@@ -197,15 +197,28 @@ In this video:
 • How pay-in-4 works
 • The stacking problem
 • What missing a payment can cost
+• The treadmill that never ends
 • The 48-hour cart rule
 
 Chapters:
-(added when the script is final)
+0:00 Five bags before lunch
+0:35 How pay-in-4 works
+1:34 One plan is fine
+1:58 The stacking problem
+2:36 $125 every two weeks
+3:24 Why it feels invisible
+4:01 Black Friday math
+4:31 What if you miss one
+5:12 The treadmill
+5:41 The boss fight
+6:45 The 48-hour cart rule
+7:33 One plan, not five + your answer
+(Times are from the final render.)
 
 Notes: Example: a $100 purchase split into 4 payments of $25, one every two weeks. Late fees and credit reporting vary by company; read your plan's terms.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
-🪙 New side quests every Mon + Thu, a Short every day. Subscribe: youtube.com/@StixSideQuest
+🪙 New side quests every Thursday, a Short every day. Subscribe: youtube.com/@StixSideQuest
 AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
@@ -216,9 +229,9 @@ AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no soun
 
 **Thumbnails:** thumbnails/ep07/thumb-A.png, thumbnails/ep07/thumb-B.png, thumbnails/ep07/thumb-C.png
 
-**Never pair:** thumbnail B with title 2. $500 TOTAL completes '$100 five times'
+**Never pair:** thumbnail B with title 3. $500 TOTAL completes '$100 five times'
 
-**Flag:** Math sheet written 11-14 (scripts/math-sheet-ep07.md): five $100 purchases, 4 x $25 each, $125 every 2 weeks, $500 in all. 🔎 late-fee and credit-reporting facts stay unsourced: no figure in any copy until an official company page is cited (due Thu 19 Nov). Script goes skit-first, one scene per item. Airs Mon 23 Nov.
+**Flag:** TITLE ORDER (launch week, Wed 25 Nov to Sun 29 Nov): test/use title 1 "Watch This Before Black Friday Checkout (Pay-in-4)". Switch to "Buy Now, Pay Later Is a Trap. Here's the Math." (title 2) on Mon 30 Nov, when the Black Friday window is over. Math sheet written 11-14 (scripts/math-sheet-ep07.md): five $100 purchases, 4 x $25 each, $125 every 2 weeks, $500 in all. 🔎 late-fee and credit-reporting facts stay unsourced: no figure in any copy until an official company page is cited (due Thu 19 Nov). Script goes skit-first, one scene per item. Airs Wed 25 Nov 1 pm CT (Thanksgiving week). Script written 11-17: scripts/ep07-finalboss-bnpl.md (script v1.1 softened the claim to 'some plans charge no interest if you pay on time'; still add an official company page link in the pinned comment if Head wants a source).
 
 ### EP06 · Thu 26 Nov · 1:00 pm CT
 **Titles to test:**
@@ -242,7 +255,7 @@ Chapters:
 Notes: Pay varies a lot by location; check local rates. Overtime rules depend on your job and state.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
-🪙 New side quests every Mon + Thu, a Short every day. Subscribe: youtube.com/@StixSideQuest
+🪙 New side quests every Thursday, a Short every day. Subscribe: youtube.com/@StixSideQuest
 AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
@@ -275,7 +288,7 @@ Chapters:
 Notes: Example: $15/hr × 20 hrs × 2 weeks = $600 gross; FICA 7.65% = $45.90. Federal and state income tax withholding depends on your W-4 and state.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
-🪙 New side quests every Mon + Thu, a Short every day. Subscribe: youtube.com/@StixSideQuest
+🪙 New side quests every Thursday, a Short every day. Subscribe: youtube.com/@StixSideQuest
 AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
@@ -310,7 +323,7 @@ Chapters:
 Notes: Illustrative: ~$152/month, 7% average annual return compounded monthly, before inflation and fees. Past returns don't guarantee future returns.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
-🪙 New side quests every Mon + Thu, a Short every day. Subscribe: youtube.com/@StixSideQuest
+🪙 New side quests every Thursday, a Short every day. Subscribe: youtube.com/@StixSideQuest
 AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
@@ -343,7 +356,7 @@ Chapters:
 Notes: Rates vary widely; examples only. Read contracts carefully, especially usage rights.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
-🪙 New side quests every Mon + Thu, a Short every day. Subscribe: youtube.com/@StixSideQuest
+🪙 New side quests every Thursday, a Short every day. Subscribe: youtube.com/@StixSideQuest
 AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
@@ -376,7 +389,7 @@ Chapters:
 Notes: Examples at 9% APR. Your rate depends on credit and lender.
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
 
-🪙 New side quests every Mon + Thu, a Short every day. Subscribe: youtube.com/@StixSideQuest
+🪙 New side quests every Thursday, a Short every day. Subscribe: youtube.com/@StixSideQuest
 AI disclosure: the narrator is a synthetic AI voice (Kokoro). Stix makes no sounds.
 
 #sidehustle #personalfinance #moneytips
@@ -529,26 +542,29 @@ Numbers are examples for education and entertainment, not financial, tax or lega
 #shorts #sidehustle #moneytips #doordash #rent
 ```
 
-### Mon 23 Nov · 12:00 pm CT · Cutdown of EP07
-**Title:** `"It's Only $100" (Five Times)` (29 chars)
+### Mon 23 Nov · 12:00 pm CT · Standalone
+**Title:** `Pay in 4 = $125 Gone Every 2 Weeks?!` (36 chars)
 **Numbers:** 🔎 EP07 sheet due Thu 19 Nov. Numbers from scripts/math-sheet-ep07.md (py): five $100 purchases = 4 x $25 each, so $125 every two weeks, $500 in all. No monthly figure.
 ```
-How buy now, pay later stacks up.
-▶ Full video: Buy Now, Pay Later Is a Trap. Here's the Math. (set as Related Video)
+Pay in 4 sounds like $25. Stack five $100 buys and $125 leaves every 2 weeks.
+Full video drops Wed 25 Nov, 1 pm CT: Buy Now, Pay Later Is a Trap. Here's the Math.
 
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
-#shorts #sidehustle #moneytips
+Voiceover is AI-generated.
+#shorts #personalfinance #moneytips
 ```
 
-### Tue 24 Nov · 12:00 pm CT · Cutdown of EP07
-**Title:** `The 48-Hour Cart Rule Before Black Friday` (41 chars)
-**Numbers:** 🔎 EP07 sheet due Thu 19 Nov; no number until it exists (no late-fee figure without a verified source).
+### Sun 29 Nov · 12:00 pm CT · Cutdown of EP07
+**Title:** `Black Friday Cart: $500 Owed by January?!` (41 chars)
+**Numbers:** scripts/math-sheet-ep07.md + math_sheet_week_11_23.py: five $100 plans, 4 x $25, $125 per due date, $500 total, last payment Jan 8 if checkout Black Friday, 48-hour rule.
 ```
-Black Friday is Friday. One rule before you tap Pay in 4. Full video below.
-▶ Full video: Buy Now, Pay Later Is a Trap. Here's the Math. (set as Related Video)
+Black Friday cart + pay in 4 = $125 leaving every 2 weeks, $500 owed by January if you stack five $100 buys. The one rule that stops it: wait 48 hours. ▶ Full video: Buy Now, Pay Later Is a Trap. Here's the Math. (set as Related Video)
+
+Example: five $100 purchases split into 4 payments of $25, one every 2 weeks (days 0, 14, 28, 42). Late fees and credit reporting vary by company; read your plan's terms.
 
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
-#shorts #sidehustle #moneytips
+Voiceover is AI-generated.
+#shorts #blackfriday #personalfinance
 ```
 
 ### Wed 25 Nov · 12:00 pm CT · Rent Run Part 6 (placeholder)
@@ -563,30 +579,35 @@ Numbers are examples for education and entertainment, not financial, tax or lega
 #shorts #sidehustle #moneytips #doordash #rent
 ```
 
-### Thu 26 Nov · 12:00 pm CT · Cutdown of EP06
-**Title:** `Side Quest #1 for Holiday Cash` (30 chars)
-**Numbers:** 🔎 EP06 script math sheet pending; no number may be used until it exists.
+### Thu 26 Nov · 12:00 pm CT · Cutdown of EP07
+**Title:** `Black Friday Haul: $125 Due on Christmas?!` (42 chars)
+**Numbers:** Sheet: $125 on Nov 27 / Dec 11 / Dec 25 / Jan 8 (five $100 plans started Black Friday), running total $125/$250/$375/$500.
 ```
-7 quests that can pay before Christmas.
-▶ Full video: 7 Side Hustles That Can Pay You Before Christmas (set as Related Video)
+If five $100 purchases start on Black Friday, each paid in 4 (days 0, 14, 28, 42), $125 leaves on Nov 27, Dec 11, Dec 25 and Jan 8: $500 in all. The third payment lands on Christmas Day.
+▶ Full video: Buy Now, Pay Later Is a Trap. Here's the Math. (set as Related Video)
+
+Dates are an example if you check out on Black Friday 2026. Late fees and credit reporting vary by company; read your plan's terms.
 
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
-#shorts #sidehustle #moneytips
+Voiceover is AI-generated.
+#shorts #blackfriday #personalfinance
 ```
 
-### Fri 27 Nov · 12:00 pm CT · Rent Run Part 8 (placeholder)
-**Title:** `Black Friday: Rent Is Due Again` (31 chars)
-**Idea:** Rent Run Part 8. Month 2 starts. Stix sees a 40% off sale while the rent bar is empty. Vote: buy it or dash?
-**Numbers:** 🔎 New numbers needed: add a Month 2 / sale example to a Rent Run math sheet before writing. Do not reuse unchecked numbers.
+### Fri 27 Nov · 12:00 pm CT · Cutdown of EP07
+**Title:** `48 Hours Before You Tap "Pay in 4"` (34 chars)
+**Numbers:** 48-hour rule (a rule, not a statistic); five $100 buys = $125 every 2 weeks, $500 in all (sheet).
 ```
-Rent is due again and the sale is tempting. Buy it or dash? Vote below.
-▶ Full video: What If You Had to Pay Rent With Only DoorDash? (set as Related Video)
+Black Friday timers push you to tap fast. The 48-hour cart rule: put it in the cart, close the app, wait 48 hours, then ask if you'd still buy it today with money you already have. Stacked pay-in-4 plans add up fast (five $100 buys = $125 every 2 weeks, $500 in all).
+▶ Full video: Buy Now, Pay Later Is a Trap. Here's the Math. (set as Related Video)
+
+Late fees and credit reporting vary by company; read your plan's terms.
 
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
-#shorts #sidehustle #moneytips #doordash #rent
+Voiceover is AI-generated.
+#shorts #blackfriday #shoppingtips
 ```
 
-### Sat 28 Nov · 12:00 pm CT · Cutdown of EP06
+### Dec (parked 11-15 for the rule-world pilot) · 12:00 pm CT · Cutdown of EP06
 **Title:** `The Holiday Side Hustle That Pays to Chill` (42 chars)
 **Numbers:** 🔎 EP06 script math sheet pending; pay shown only as 'check local rates'.
 ```
@@ -597,16 +618,15 @@ Numbers are examples for education and entertainment, not financial, tax or lega
 #shorts #sidehustle #moneytips
 ```
 
-### Sun 29 Nov · 12:00 pm CT · Rent Run Part 9 (placeholder)
-**Title:** `Month 2: Which Car Rule Does Stix Use?` (38 chars)
-**Idea:** Rent Run Part 9. Stix tries the cheaper-car idea. Vote: bike for short orders, or the car for everything?
-**Numbers:** 🔎 New numbers needed: compute bike vs car per order from the 72.5c/mile rate in a Rent Run math sheet first.
+### Tue 24 Nov · 12:00 pm CT · Standalone
+**Title:** `Who Took $45.90 From My First Paycheck?!` (40 chars)
+**Numbers:** Sheet: $15/hr x 20 hrs x 2 wks = $600; FICA 7.65% (IRS Topic 751) = $45.90; $554.10 before income tax. No income-tax withholding figure (unsourced).
 ```
-Month 2, new plan: bike for short orders or the car for everything? Vote below.
-▶ Full video: What If You Had to Pay Rent With Only DoorDash? (set as Related Video)
+Example: $15 an hour x 20 hours a week x 2 weeks = $600 before taxes. Most employees have 7.65% withheld for Social Security (6.2%) and Medicare (1.45%): $45.90 on $600, leaving $554.10, before federal and state income tax. Source: IRS Topic 751 (irs.gov/taxtopics/tc751). Exceptions exist, and income-tax withholding depends on your W-4 and your state.
 
 Numbers are examples for education and entertainment, not financial, tax or legal advice. Characters are made up.
-#shorts #sidehustle #moneytips #doordash #rent
+Voiceover is AI-generated.
+#shorts #firstjob #personalfinance
 ```
 
 ### Mon 30 Nov · 12:00 pm CT · Cutdown of EP05
@@ -620,7 +640,7 @@ Numbers are examples for education and entertainment, not financial, tax or lega
 #shorts #sidehustle #moneytips
 ```
 
-### TBD · 12:00 pm CT · Standalone
+### Sat 28 Nov · 12:00 pm CT · Standalone
 **Title:** `In My Town, Everyone's Bank Balance Floats Over Their Head` (58 chars)
 **Idea:** Rule-world pilot Short (Reels study 11-15). Frame 1 shows 3 stick people with balance tags. Vignettes: Dale's truck, the janitor, the influencer, the grocery line, the date. Honest turn: the loudest truck is the poorest guy; the number that matters is the one nobody sees.
 **Numbers:** All made up (shorts/pilot-rule-world-balance.md): -$41,000 (Dale), +$212,000 (janitor), +$6,900 (mailman, frame 1 only), +$2,340 (Stix and his date). No real-world stats, so no Sources line.

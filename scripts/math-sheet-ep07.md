@@ -27,3 +27,6 @@ Computed with `py scripts/math_sheet_ep07.py`. One definition everywhere (beat s
 
 
 Thumbnail numbers: $125 · 2 WEEKS · $500 TOTAL · 1 PLAN · 5 PLANS
+
+## Added 11-17 (week 11-23 scripts; `py scripts/math_sheet_week_11_23.py`)
+If five $100 plans all start on **Black Friday (Fri 27 Nov 2026)**, the 4 due dates are **Nov 27, Dec 11, Dec 25, Jan 8**; $125 leaves on each; running total paid $125 / $250 / $375 / $500. The 3rd payment lands on **Christmas Day**. Also: the **48-hour cart rule** (48 = a rule, not a statistic). Sun 29 Nov NPC Mode Short (not BNPL): $15/hr x 20 hrs x 2 weeks = $600; FICA 7.65% (6.2% Social Security + 1.45% Medicare, employee share, IRS Topic 751 verified 11-17) = **$45.90**; after FICA **$554.10**, before federal and state income tax (🔎 withholding unsourced, no figure). Applies to most employees; exceptions exist, so the Short says "most jobs".

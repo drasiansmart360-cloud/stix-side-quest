@@ -27,14 +27,14 @@ Recurring visuals: XP bar, LEVEL UP pop, quest log, loot drop (money), boss heal
 >
 > Stix Side Quest breaks down side hustles and money moves with animated stories and real math: what it costs, how many hours it takes, what it actually pays, and the catch nobody mentions.
 >
-> New quests every Mon + Thu. A Short every day.
+> New quests every Thursday. A Short every day.
 >
 > Narrated by Johnny. Stories use made-up characters and illustrative numbers. Education and entertainment only, not financial advice.
 >
 > Business: [new channel email]
 
 ## Short bio
-> Side hustles & money moves, with the real math. New quests Mon + Thu. 🪙❗
+> Side hustles & money moves, with the real math. New quests every Thu. 🪙❗
 
 ## Brand kit
 - Colors: teal #0C5652 / #062F2D (backgrounds), coin gold #F5B81F, headline yellow #F5C518, alert red #E8262C, XP green #7ED957.

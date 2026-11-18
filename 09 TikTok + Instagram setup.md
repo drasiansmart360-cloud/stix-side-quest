@@ -12,7 +12,7 @@ Both are **optional reach boosters** for the Shorts. YouTube stays the main chan
 | Username                   | `stixsidequest` (if taken: `stix.sidequest` → `stixsidequest.hq`)                                                                                         |
 | Name                       | `Stix Side Quest`                                                                                                                                         |
 | Profile photo              | `branding/profile-picture.png` (email it to yourself or save it to Google Drive, then pick it on your phone)                                              |
-| Bio (TikTok max 80 chars)  | `Side hustles & money moves, with the real math 🪙❗ New quests Mon + Thu`                                                                               |
+| Bio (TikTok max 80 chars)  | `Side hustles & money moves, with the real math 🪙❗ New quests every Thu`                                                                               |
 | Bio (Instagram, 150 chars) | `Your paycheck is the main quest. These are the side quests 🪙❗` ↵ `Side hustles & money moves, real math.` ↵ `Narrated by Johnny · not financial advice` |
 | Link                       | `youtube.com/@StixSideQuest` (TikTok only allows a bio link once you have enough followers. Add it when the option shows up)                              |
 | Birthday                   | Your real one. You must be 18+ for any payouts                                                                                                            |

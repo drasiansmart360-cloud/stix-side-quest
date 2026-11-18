@@ -9,19 +9,21 @@
 **Approval:** Johnny reviews each week's batch on Sunday. Full scripts exist for EP01–EP04 ([[ep04-sidequest-thrift]]; plan kept as ep04-plan_v1); EP05–EP10 are beat sheets that become full scripts the week before they air.
 **Honesty rule:** we never claim we *did* a hustle. Titles say "What if you…" or "real math". Example numbers are labeled as examples, and research tasks are marked 🔎.
 
+> **⚠ Superseded 11-17 (Johnny: "change it to 1 long form vid once every week, shorts every day").** Long-form is now **Thursday 1 pm CT, once a week**; Shorts daily 12 pm. New calendar: EP04 Thu 19 Nov · **EP07 Wed 25 Nov** (Thanksgiving week) · EP06 Thu 3 Dec · EP05 Thu 10 Dec · EP08 Thu 17 Dec · EP09 Thu 24 Dec · EP10 Thu 31 Dec. Shorts mix: 3 cutdowns after the long-form is live + 4 standalone. Details: [[Channel analysis 11-17]]. The tables below are the old Mon + Thu plan; cutdown dates move with their episode.
+
 ## Long-form calendar (Mon + Thu, 1:00 pm CT)
 | EP | Date | Pillar | Working title | Status |
 |---|---|---|---|---|
-| 01 | Thu 12 Nov | Level 0 | Why You're Broke on $60K a Year | Live (history) |
-| 02 | Sat 14 Nov | Side Quest | What If You Had to Pay Rent With Only DoorDash? | Live (history) |
-| 03 | **Mon 16 Nov** | Boss Fight | What If You Only Paid the Minimum on Your Credit Card? | Fixed point: re-render in progress |
-| 04 | **Thu 19 Nov** | Side Quest | What If You Flipped Thrift Clothes for a Month? | Script v1 ✔ ([[ep04-sidequest-thrift]]) · math sheet ✔ · thumbs ✔ |
-| 07 | **Mon 23 Nov** | Boss Fight | Buy Now, Pay Later Is a Trap. Here's the Math. | Beat sheet · thumbs ✔ (title 3 and description now say Black Friday) · 🔎 math sheet + late-fee facts due Thu 19 Nov |
-| 06 | **Thu 26 Nov (Thanksgiving)** | Side Quest | 7 Holiday Side Quests That Pay Before Christmas | Beat sheet · thumbs ✔ |
-| 05 | **Mon 30 Nov (Cyber Monday)** | Level 0 | Your First Paycheck Is Smaller Than You Think | Beat sheet · thumbs ✔ (moved from Mon 23) |
-| 08 | *Thu 3 Dec* (was Thu 26 Nov) | What If You… | What If You Invested $5 a Day Starting at 16? | Pushed to December |
-| 09 | *Mon 7 Dec* (was Sat 28 Nov) | Side Quest | Brands Pay Regular People to Make Videos (UGC) | Pushed to December |
-| 10 | *Thu 10 Dec* (was Mon 30 Nov) | Boss Fight | The Car Payment That's Keeping You Broke | Pushed to December |
+| 01 | Thu 12 Nov | NPC Mode | Why You're Broke on $60K a Year | Live (history) |
+| 02 | Sat 14 Nov | Hustlemaxxing | What If You Had to Pay Rent With Only DoorDash? | Live (history) |
+| 03 | **Mon 16 Nov** | Final Boss | What If You Only Paid the Minimum on Your Credit Card? | Fixed point: re-render in progress |
+| 04 | **Thu 19 Nov** | Hustlemaxxing | What If You Flipped Thrift Clothes for a Month? | Script v1 ✔ ([[ep04-sidequest-thrift]]) · math sheet ✔ · thumbs ✔ |
+| 07 | **Mon 23 Nov** | Final Boss | Buy Now, Pay Later Is a Trap. Here's the Math. | Beat sheet · thumbs ✔ (title 3 and description now say Black Friday) · 🔎 math sheet + late-fee facts due Thu 19 Nov |
+| 06 | **Thu 26 Nov (Thanksgiving)** | Hustlemaxxing | 7 Holiday Side Quests That Pay Before Christmas | Beat sheet · thumbs ✔ |
+| 05 | **Mon 30 Nov (Cyber Monday)** | NPC Mode | Your First Paycheck Is Smaller Than You Think | Beat sheet · thumbs ✔ (moved from Mon 23) |
+| 08 | *Thu 3 Dec* (was Thu 26 Nov) | Delulu Check | What If You Invested $5 a Day Starting at 16? | Pushed to December |
+| 09 | *Mon 7 Dec* (was Sat 28 Nov) | Hustlemaxxing | Brands Pay Regular People to Make Videos (UGC) | Pushed to December |
+| 10 | *Thu 10 Dec* (was Mon 30 Nov) | Final Boss | The Car Payment That's Keeping You Broke | Pushed to December |
 
 Five long-forms fit in Nov 16-30 (Mon 16, Thu 19, Mon 23, Thu 26, Mon 30). **EP05 and EP07 swapped 11-14:** BNPL (EP07) airs Mon 23, before Black Friday (Fri 27); the first-paycheck episode (EP05) airs Mon 30. Episode numbers stay with their content, only the dates changed, so the file order is EP04, EP07, EP06, EP05. Thu 26 is Thanksgiving Day, so EP06 may see lower views; the Short at 12 pm carries it.
 **Writing rule (Head, 11-14): EP06 (the 7-item list) and EP07 (BNPL) must be written skit-first, one scene per item** (one scene per quest in EP06; one scene per plan, rule or trap in EP07). No list or table as the main event; numbers only as the punchline of a scene.
@@ -32,27 +34,27 @@ Pillar rotation never repeats twice in a row (protects against "repetitive conte
 
 ## Beat sheets EP04–EP10
 
-### EP04 · Side Quest: Flipping Thrift Store Finds — Real Math (Thu 19 Nov)
+### EP04 · Hustlemaxxing: Flipping Thrift Store Finds — Real Math (Thu 19 Nov)
 - **Hook:** "You see it on TikTok: buy a jacket for eight bucks, sell it for forty. So… what if you actually tried it for a month?"
 - **Beats:** the setup (sourcing trips, photos, listings) → the haul (example: 20 items, avg $8 = $160) → what sells (14 of 20 at avg $28 = $392) → fees (example 13.6% + $0.40/order ≈ $58.91) → profit ≈ $173 → hours (≈20 h) → **≈ $8.65/hour** → the catch: 6 unsold items = $48 stuck as inventory → how pros raise the rate (niche down, batch photos, sell bundles).
 - **Stix lines:** "Vintage? I'm vintage." · "Twenty hours for HOW much?"
 - **Ending:** honest verdict ("great second-round quest once you've learned what sells") + one move: check sold listings before you buy anything.
 - Fee verified 2026-11-14 (13.6% + $0.40/order over $10, source in math-sheet-ep04); platform stays unnamed ("a typical resale app").
 
-### EP05 · Level 0: Your First Paycheck Is Smaller Than You Think (Mon 30 Nov, swapped from Mon 23)
+### EP05 · NPC Mode: Your First Paycheck Is Smaller Than You Think (Mon 30 Nov, swapped from Mon 23)
 - **Hook:** "Fifteen bucks an hour, twenty hours a week. Two weeks. That's six hundred dollars, right? …Right?"
 - **Beats:** gross vs net → FICA 7.65% = $45.90 → $554.10 before federal/state income tax → what a W-4 is (plain words) → why many part-timers get some withholding back at tax time → the first-paycheck plan: 50% spend / 30% save / 20% "future you" (example split, not advice).
 - **Audience:** 16–22, first job. Very shareable.
 - **Stix:** "Who is FICA and why do they have my money?"
 - 🔎 Verify how federal withholding applies at this pay level for 2026; keep it general if unsure.
 
-### EP06 · Side Quest: 7 Holiday Side Quests That Pay Before Christmas (Thu 26 Nov)
+### EP06 · Hustlemaxxing: 7 Holiday Side Quests That Pay Before Christmas (Thu 26 Nov)
 - **Hook:** "You've got about thirty days until the holidays. Here are seven side quests that can pay you before they're over."
 - **The 7:** seasonal retail shifts (overtime = 1.5×), package/warehouse peak season, gift wrapping for neighbors, holiday light hanging, pet/house sitting while people travel, selling old stuff before people shop, babysitting for holiday parties.
 - **Format:** each quest gets a "quest card": startup cost · hours · difficulty · catch. Pay shown only as "check local rates" or ranges we've verified 🔎.
 - **Stix:** "Hanging lights? I'm afraid of ladders." · "Pet sitting. I can do that. I AM basically a pet."
 
-### EP07 · Boss Fight: The Buy Now, Pay Later Trap (Mon 23 Nov, swapped from Mon 30; write skit-first, one scene per item; 🔎 math sheet + late-fee facts due Thu 19 Nov)
+### EP07 · Final Boss: The Buy Now, Pay Later Trap (Mon 23 Nov, swapped from Mon 30; write skit-first, one scene per item; 🔎 math sheet + late-fee facts due Thu 19 Nov)
 - **Hook:** "Four easy payments of twenty-five dollars. Sounds harmless. Now do that five times." (Black Friday framing: 48-hour cart rule at the checkout.)
 - **Beats:** how pay-in-4 works → one plan = fine → stacking: five $100 purchases, each 4 × $25 → **$125 leaves your account every two weeks, $500 over 6 weeks** (definition + math in `scripts/math-sheet-ep07.md`; the old "$500 every 2 weeks ≈ $1,083/month" is dropped) → why it feels invisible (no single big number) → what happens if you miss a payment (late fees and credit impact vary by company 🔎 no figure until sourced from an official company page) → the boss fight: a list of every plan + due dates + a "one plan at a time" rule → Black Friday defense: 48-hour cart rule.
 - **Stix:** "It's only a hundred dollars!" (the purchase price, said of each purchase) (×5, getting quieter each time)
@@ -67,12 +69,12 @@ Pillar rotation never repeats twice in a row (protects against "repetitive conte
 - **Stix:** "Wait, the money makes… more money? Without me?"
 - **Thanksgiving tie-in:** dropped (the episode moved to December); the pinned comment asks family when they started.
 
-### EP09 · Side Quest: Getting Paid to Make Videos for Brands (UGC) — Real Math (Mon 7 Dec, pushed from Sat 28 Nov)
+### EP09 · Hustlemaxxing: Getting Paid to Make Videos for Brands (UGC) — Real Math (Mon 7 Dec, pushed from Sat 28 Nov)
 - **Hook:** "Brands pay regular people to film videos of their products. No followers needed. So what does that actually pay?"
 - **Beats:** what UGC is → portfolio first (3 sample videos with stuff you own) → pitching (example: 50 pitches → a handful of replies) → example rate range 🔎 → hours per video (script, film, edit, revisions) → effective hourly rate → the catches: unpaid pitching time, slow first month, contracts/usage rights.
 - **Stix:** "I've been making free content for brands this whole time??"
 
-### EP10 · Boss Fight: The Car Payment That Ate Your Paycheck (Thu 10 Dec, pushed from Mon 30 Nov)
+### EP10 · Final Boss: The Car Payment That Ate Your Paycheck (Thu 10 Dec, pushed from Mon 30 Nov)
 - **Hook:** pays off EP01's cliffhanger. "Remember the five-hundred-dollar car payment from Level 0? Let's fight it."
 - **Math (9% APR examples):**
   - $28,000 over 72 months → **$504.72/month**, ≈ **$8,339 interest**
@@ -101,7 +103,9 @@ Mix per week: 4 cutdowns (C, from the week's long-form skits, Related video set)
 | Wed 25 | R Part 6 | Day 30: Rent Paid at $9.55 an Hour (P7 merged in) | none | EP02 sheet ($1,003 vs $1,000, 105 hrs, $9.55/hr) |
 | Thu 26 | C EP06 | Side Quest #1 for Holiday Cash | EP06 | 🔎 EP06 sheet pending |
 | Fri 27 | R Part 8 | Black Friday: Rent Is Due Again | none | 🔎 new Rent Run sheet |
-| Sat 28 | C EP06 | The Holiday Side Hustle That Pays to Chill | none | 🔎 EP06 sheet pending |
+| Sat 28 | PILOT rule-world | In My Town, Your Bank Balance Floats Over Your Head (Johnny OK 11-15; `shorts/pilot-rule-world-balance.md`) | none | numbers sheet in the script (made-up props) |
+
+Parked for December: Sat 28 EP06 cutdown "The Holiday Side Hustle That Pays to Chill" (replaced by the rule-world pilot, Johnny 11-15).
 | Sun 29 | R Part 9 | Month 2: Which Car Rule Does Stix Use? | none | 🔎 new Rent Run sheet |
 | Mon 30 | C EP05 | Who Is FICA and Why Did They Take My Money? | EP05 | 🔎 EP05 sheet pending |
 

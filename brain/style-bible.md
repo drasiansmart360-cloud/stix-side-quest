@@ -7,7 +7,8 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - **Niche (locked):** side hustles and money moves with real math, framed as a video game. Don't drift topics video to video.
 - **Audience:** US, 13–30 (core 18–30; under-18 views earn less because their ads can't be personalized).
 - **Goal:** YPP monetization (from 1 Feb 2027 new channels need 1,000 subs plus 8,000 watch hrs, or 20M Shorts views in 90 days), then about $4K/month.
-- **Video types:** Level 0 · Side Quest · Boss Fight · What If You… Never the same type twice in a row.
+- ~~**Video types:** Level 0 · Side Quest · Boss Fight · What If You…~~ superseded 2026-11-15 ↓
+- **Video types (Johnny 11-15, "rename them to tiers that genz audience… understand… but still is funny", picked Set A):** **NPC Mode** (money basics, autopilot spending; was Level 0) · **Hustlemaxxing** (side hustles; was Side Quest) · **Final Boss** (debt traps; was Boss Fight) · **Delulu Check** (what-if premises; was What If You…). Never the same type twice in a row. The channel name Stix Side Quest stays. EP04 is already being built with its old card.
 - **Budget:** $0 for tools. Free/open-source only (Chatterbox voice, YouTube Audio Library, coded thumbnails, Remotion on the ROG Strix G16).
 
 ## Voice & scripts
@@ -21,8 +22,13 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - Strong hook every video (number or shock in the first 5 seconds).
 - Long-form **8–10 minutes only**. Shorts 35–55 sec.
 
+## "Maxxing" tone (2026-11-15, Johnny)
+- Johnny: "the word of the dictionary is 'maxxing' which obviously you know means to maximize, so instead of leveling up, try to tone utilizing Gen-z slang, instareel, tiktok shorts, youtube shorts".
+- In new scripts, titles, Short hooks, captions and comment CTAs, "level up" wording becomes **-maxxing** (savemaxxing, rentmaxxing, hustlemaxxing, brokemaxxing as the roast). Fitting Gen Z words: lock in, cooked, aura (+/- aura points), it's giving, delulu, W / L, no cap, fr, lowkey, valid. Still after facts, never stacked, 4-8 per long-form, 1-3 per Short.
+- Applies from scripts written after 11-15 (EP07 on). The EP04 batch and the pilot are already built as written. Series names: renamed 11-15 to NPC Mode / Hustlemaxxing / Final Boss / Delulu Check (see Channel).
+
 ## Shorts
-- ~~2 a day: one standalone + one cliffhanger preview~~ superseded 2026-11-14 by the new schedule (below): **1 Short a day at 12 pm CT**, 4 a week cut from that week's long-form skits (Related video set) + 3 a week Stix's Rent Run with a comment vote. Cliffhanger cutdowns still hold back the last body.
+- ~~2 a day: one standalone + one cliffhanger preview~~ superseded 2026-11-14, then 2026-11-17: **1 Short a day at 12 pm CT**, 3 a week cut from that week's long-form (posted after it is live) + 4 standalone one-shocking-number Shorts; Rent Run at most 1 a week (playbook §0). Cliffhanger cutdowns still hold back the last body.
 - TikTok/Instagram (2026-11-08, Johnny: "C"): post the 35–55 s Shorts as-is on TikTok + IG now (reach only; TikTok Creator Rewards pays only for videos over 1 min). Add a 61–90 s TikTok cut of each long-form once we're near 10K TikTok followers. Setup: [[09 TikTok + Instagram setup]].
 - **Shorts structure (2026-11-08, from Johnny's reference reel 1, robin_linkerpro): 8 blocks.** Hook → Lead → Body 1 → Open loop → Body 2 → Open loop → Body 3 → CTA. In our 35–55 s:
   - Hook (0–2 s) breaks the scroll pattern: number or shock.
@@ -103,7 +109,7 @@ The stix-improve loop reads this first, every run. When Johnny gives new feedbac
 - 2026-11-08 Johnny: "if I stop replying, work on tasks that you can work without my permission, and if you are done… make a question list full of everything you need." → Keep building anything that doesn't need approval (never publish, delete or pay). Collect open questions in `Questions for Johnny.md` (numbered, with a default answer for each so he can reply "defaults OK").
 - **"The pair"** (Johnny, 2026-11-08; the 2-Shorts-per-long-form pairing ended 2026-11-14, now a long-form + one 12 pm Short on Mon/Thu) = one long-form + its 2 Shorts on the same day. He'll ask "when's the next pair done / how many pairs this week / projected". Answer from [[Pairs]] (keep it current). While building, post an update every 2 hours.
 - 2026-11-08: Johnny wants every file he sends or Claude works on scanned for malware (Windows Defender `MpCmdRun -Scan -ScanType 3 -File <path> -DisableRemediation`) and checked for corruption (`.claude/skills/stix-improve/scripts/integrity_check.py`). Report findings; fix broken code; ask before deleting anything.
-- Central time. ~~Long-form every 2 days; Shorts 12 pm + 6:30 pm~~ superseded 2026-11-14 (Johnny: "Okay lets do the change starting now, and rebuild the whole setup around it"): long-form **Mon + Thu 1:00 pm CT**, **one Short a day at 12:00 pm CT**, Sunday weekly review. See `video-playbook.md` section 0.
+- Central time. ~~Long-form every 2 days; Shorts 12 pm + 6:30 pm~~ superseded 2026-11-14 (Johnny: "Okay lets do the change starting now, and rebuild the whole setup around it"): long-form ~~Mon + Thu 1:00 pm CT~~ (superseded 2026-11-17, Johnny: "change it to 1 long form vid once every week, shorts every day") → **Thursday 1:00 pm CT, once a week**, **one Short a day at 12:00 pm CT**, Sunday weekly review. See `video-playbook.md` section 0.
 - 2026-11-08 Johnny: "be ready to upload at the times you were scheduled (the most peak hours) starting tomorrow… but just for these startup videos, let me do the final touch or publish it after everything is set up." → For the launch videos, Claude renders, uploads as **Private** with title/description/tags/thumbnail, and lists the publish times. Johnny does the final touch and presses publish.
 - Johnny approves scripts **weekly** until he hands that over. Johnny publishes at first; later Claude may publish.
 - Launch once EP01 + 2 Shorts are ready. Weekly performance recap after launch (YouTube connector).
@@ -163,7 +169,7 @@ Study: [[Paper Billions study]]. Johnny: "replicate the voice, the animation sty
 - Kept as is: title cards, rewritten lines, the outro "I'm Johnny", the AI disclosure, Short B's cliffhanger, the end screen.
 
 ## Johnny's answers on the Paper Billions questions (2026-11-10)
-- **Fonts:** defaults OK (Bricolage Grotesque ExtraBold captions/labels, Anton big numbers, JetBrains Mono clocks). Johnny: "italics can be added, but when it is emphasizing something like a place or a certain name that has emotion to its name + bold". → Italic is allowed **only** as bold-italic on an emotional place or name ("*Ohio*", "*the IRS*"); everything else stays upright.
+- **Fonts:** defaults OK (Bricolage Grotesque ExtraBold captions/labels, Anton big numbers, JetBrains Mono clocks). Johnny: "italics can be added, but when it is emphasizing something like a place or a certain name that has emotion to its name + bold". → Italic is allowed **only** as bold-italic on an emotional place or name ("*Ohio*", "*the IRS*"); everything else stays upright. **Update 11-18 (Johnny: "whatever will get more viewers"):** the one gold italic keyword per serif feeling line (acting template, 11-17) stays. The gold color is what pulls the eye; captions and labels stay upright.
 - **EP02 rework:** yes. Paper Billions hook formula + numbered "cracks" for the 4 costs.
 - **Screenshots:** OK as written above.
 - **News-jack lane:** "yes, pitch only". Claude pitches a "Why ___ Just ___" video within 24 h; Johnny decides.
@@ -249,3 +255,11 @@ Source: [[Thumbnail study 11-14]] (10 channels, 49 top thumbnails). Applies to e
 10. Upload order: the clearest thumbnail at 320x180 goes first (YouTube keeps the first one when Test & Compare is inconclusive, which it will be under ~500 impressions).
 11. QA before Head review: 320x180 read (headline, number, face) · number grep · title/pairing check · element count ≤3 · no two variants share a skeleton.
 12. vidIQ score is a sanity check only; never add an element to raise it. No thumbnail swap on a live video before its 48 h read.
+
+## Posting permission: Instagram + TikTok (2026-11-17, Johnny)
+- Johnny: "you might as well post the reels we already have and put them here, also posting on Tiktok, I give you full access and permission to post shorts/vids with titles, descriptions, tags, etc."
+- → Claude may publish Shorts/videos to **Instagram Reels and TikTok** on its own, with captions, hashtags and metadata, without asking each time. Only finished, Head-approved files; same honesty + AI-disclosure rules; log every post in the HQ dashboard. YouTube publishing/scheduling still needs his OK unless he extends this. Never touch his passwords; he signs in himself.
+- **[permanent] Caption standard (Johnny 11-18: "keep that as the new caption"):** the EP07 / week 11-23 caption look is the default for every long-form and Short. Captions: 3-5 words (Shorts 2-4), digits + $ on every money figure (never "$X dollars"), never split "pay in 4", "Black Friday" or a name, upright brand font ~70 px on Shorts. Feeling line: one calm serif line per key beat with ONE gold italic keyword, never on Stix's head or the HUD. Built in src/ep07/display.ts and src/wk1123/.
+  - **Tag exception (Head 11-18):** a money number may live on an in-scene tag instead of the caption when that tag is the hero element on screen at that moment (rule-world pilot).
+  - **Font note (Head 11-18):** captions use the upright brand font; the serif is only for the one feeling line (pilot v2 used serif captions; it's thin on busy backgrounds).
+- **[permanent] Edit form (Johnny 11-18):** the acting format (Stix full-frame, camera kit, POV) is the channel style; corner-Stix is retired. Edit form v4 rules (emotion-driven zoom, real perspective changes, new backgrounds per scene, smooth transitions, fitting music) live in brain/video-playbook.md.
