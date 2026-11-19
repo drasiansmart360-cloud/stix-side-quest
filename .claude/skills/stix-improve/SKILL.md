@@ -36,6 +36,9 @@ The project's hooks (`.claude/settings.json`) queue each finished session in `br
 Why: Johnny wants the channel to sound like him, and he shouldn't have to repeat himself. Every session should leave the profile a little sharper.
 If a transcript path no longer exists (cloud sessions get wiped), say so in the changelog and learn from the conversation summary instead.
 
+### 0b. Underperformers (Johnny 11-19, permanent)
+For any video that hit a trigger in `brain/video-playbook.md` section 6, run the Underperformer protocol: diagnose (order, packaging, description/tags, hook, topic), fix what can be fixed live, and log the lesson in verdict-log, mistakes-log and the playbook before finishing.
+
 ### 1. Take in new feedback
 Read anything Johnny said since the last pass (this conversation, dashboard log rows he added, comments on the dashboard). For each new preference: add it to `style-bible.md` in his words with the date. If it contradicts an old rule, mark the old one "superseded". His wording always beats yours.
 
