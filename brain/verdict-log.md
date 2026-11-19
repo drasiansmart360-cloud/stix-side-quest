@@ -221,3 +221,5 @@ Reviewed the contact sheets in `previews/ep04-review/`, the 12 frames in `previe
 - 48 h · Short "Paying the Minimum = 21 YEARS?!" (hNM8mt7sW6g, 49.6 h): **876 views, 9 likes, 0 comments**; retention not in analytics yet. Breakout; S1 evidence.
 - 7 d · EP01 (1VjOckMDiRk, 7.0 d): **9 views**, avg 1:49, **21.9% viewed** (<30% trigger hit, already acted on via the acting format).
 - 7 d · Short A DoorDash (sUrEFF3Pi5o, 7.1 d): **31 views, 2 likes, 3 comments**, avg 40 s, **78.6% viewed** (best retention; S4 evidence).
+- 48 h · Short "$186 vs $500 a Month: The Debt Race" (Y2cnwdZuWm0, ~44 h): **163 views, 1 like, 0 comments**; retention not in analytics yet (reads 0). Beats the 5-view "$X vs $Y" Short (S1 said avoid), but far below the 21 YEARS Short.
+- 7 d · Short B "$60K a Year and $3.17 in the Bank??" (wM6rtN5CQeY, 7.6 d): **27 views, 0 likes, 0 comments**, avg 27 s, **57.7% viewed**.
