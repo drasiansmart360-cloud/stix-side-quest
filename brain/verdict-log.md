@@ -223,3 +223,8 @@ Reviewed the contact sheets in `previews/ep04-review/`, the 12 frames in `previe
 - 7 d · Short A DoorDash (sUrEFF3Pi5o, 7.1 d): **31 views, 2 likes, 3 comments**, avg 40 s, **78.6% viewed** (best retention; S4 evidence).
 - 48 h · Short "$186 vs $500 a Month: The Debt Race" (Y2cnwdZuWm0, ~44 h): **163 views, 1 like, 0 comments**; retention not in analytics yet (reads 0). Beats the 5-view "$X vs $Y" Short (S1 said avoid), but far below the 21 YEARS Short.
 - 7 d · Short B "$60K a Year and $3.17 in the Bank??" (wM6rtN5CQeY, 7.6 d): **27 views, 0 likes, 0 comments**, avg 27 s, **57.7% viewed**.
+
+## Daily scores 2026-11-21 (cloud, 8:20 am CT)
+- 7 d · EP02 What If You Had to Pay Rent With Only DoorDash? (uBrYEhuAeig, 6.9 d): **100 views, 1 like, 0 comments**, avg 2:25, **27.1% viewed** (<30% trigger hit; views inside the 60–400 range, low end). Retention is below the 30% bar: rebuild the first minute rule applies to the next long-form (EP07).
+- 48 h · Short "$8 Jacket → $40 Sale. Real or Fake?" (Y5ajhYiobVg, 44 h): **386 views, 2 likes, 0 comments**; retention not in analytics yet (empty). 2nd best Short on the channel; S4 (familiar "real or fake?" question) evidence.
+- 48 h · EP04 thrift long-form (SriWzo40rUo, 43 h): **2 views**, 0 likes; retention empty. Same pattern as EP03: long-forms get ~0 impressions at 2 subs.
