@@ -228,3 +228,8 @@ Reviewed the contact sheets in `previews/ep04-review/`, the 12 frames in `previe
 - 7 d · EP02 What If You Had to Pay Rent With Only DoorDash? (uBrYEhuAeig, 6.9 d): **100 views, 1 like, 0 comments**, avg 2:25, **27.1% viewed** (<30% trigger hit; views inside the 60–400 range, low end). Retention is below the 30% bar: rebuild the first minute rule applies to the next long-form (EP07).
 - 48 h · Short "$8 Jacket → $40 Sale. Real or Fake?" (Y5ajhYiobVg, 44 h): **386 views, 2 likes, 0 comments**; retention not in analytics yet (empty). 2nd best Short on the channel; S4 (familiar "real or fake?" question) evidence.
 - 48 h · EP04 thrift long-form (SriWzo40rUo, 43 h): **2 views**, 0 likes; retention empty. Same pattern as EP03: long-forms get ~0 impressions at 2 subs.
+
+## Daily scores 2026-11-25 (cloud, 8:20 am CT)
+- 48 h · Short "Pay in 4 = $125 Gone Every 2 Weeks?!" (obKA_j975jo, 44 h): **258 views, 3 likes, 0 comments**; retention not in analytics yet (lag). Third-best Short on the channel; one number + consequence (S1) and a familiar topic work.
+- 7 d · Short "Day 12: The Tax Envelope Stix Forgot" (03M9PavYoGQ, 6.8 d): **56 views, 2 likes, 0 comments**, avg 14 s, **35.2% viewed** (weak retention; a "Day N" title breaks S2).
+- 7 d · Short "$186 vs $500 a Month: The Debt Race" (Y2cnwdZuWm0, 7.8 d): **190 views, 1 like, 0 comments**, avg 26 s, **53.4% viewed** (decent hold; "$X vs $Y" packaging still caps views).
