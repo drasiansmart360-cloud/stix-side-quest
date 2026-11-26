@@ -233,3 +233,8 @@ Reviewed the contact sheets in `previews/ep04-review/`, the 12 frames in `previe
 - 48 h · Short "Pay in 4 = $125 Gone Every 2 Weeks?!" (obKA_j975jo, 44 h): **258 views, 3 likes, 0 comments**; retention not in analytics yet (lag). Third-best Short on the channel; one number + consequence (S1) and a familiar topic work.
 - 7 d · Short "Day 12: The Tax Envelope Stix Forgot" (03M9PavYoGQ, 6.8 d): **56 views, 2 likes, 0 comments**, avg 14 s, **35.2% viewed** (weak retention; a "Day N" title breaks S2).
 - 7 d · Short "$186 vs $500 a Month: The Debt Race" (Y2cnwdZuWm0, 7.8 d): **190 views, 1 like, 0 comments**, avg 26 s, **53.4% viewed** (decent hold; "$X vs $Y" packaging still caps views).
+
+## Daily scores 2026-11-26 (cloud, 8:20 am CT)
+- 7 d · Short "$8 Jacket → $40 Sale. Real or Fake?" (Y5ajhYiobVg, 6.8 d): **445 views, 3 likes, 0 comments**, avg 22 s, **46.4% viewed**. Second-best older Short; the familiar "real or fake?" question (S4) works, hold is average.
+- 7 d · EP04 thrift long-form (SriWzo40rUo, 6.8 d): **2 views**, 0 likes, avg 8:34, 98.7% viewed on 2 views (sample too small). Long-forms still get ~0 impressions at 3 subs.
+- 48 h · Short "Who Took $45.90 From My First Paycheck?!" (AZxw0lrKEpU, 44 h): **157 views, 4 likes, 0 comments**; retention not in analytics yet (lag).
