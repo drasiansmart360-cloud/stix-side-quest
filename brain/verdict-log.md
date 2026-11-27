@@ -238,3 +238,6 @@ Reviewed the contact sheets in `previews/ep04-review/`, the 12 frames in `previe
 - 7 d · Short "$8 Jacket → $40 Sale. Real or Fake?" (Y5ajhYiobVg, 6.8 d): **445 views, 3 likes, 0 comments**, avg 22 s, **46.4% viewed**. Second-best older Short; the familiar "real or fake?" question (S4) works, hold is average.
 - 7 d · EP04 thrift long-form (SriWzo40rUo, 6.8 d): **2 views**, 0 likes, avg 8:34, 98.7% viewed on 2 views (sample too small). Long-forms still get ~0 impressions at 3 subs.
 - 48 h · Short "Who Took $45.90 From My First Paycheck?!" (AZxw0lrKEpU, 44 h): **157 views, 4 likes, 0 comments**; retention not in analytics yet (lag).
+
+## Daily scores 2026-11-27 (cloud, 8:20 am CT)
+- 7 d · Short "The App Says You Won. Did You?" (S9i9Xu3eeEE, 6.8 d): **43 views, 2 likes, 0 comments**, avg 15 s, **33.0% viewed** (weak hold, low views; abstract "did you win?" packaging, no number).
