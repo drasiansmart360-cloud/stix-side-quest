@@ -241,3 +241,9 @@ Reviewed the contact sheets in `previews/ep04-review/`, the 12 frames in `previe
 
 ## Daily scores 2026-11-27 (cloud, 8:20 am CT)
 - 7 d · Short "The App Says You Won. Did You?" (S9i9Xu3eeEE, 6.8 d): **43 views, 2 likes, 0 comments**, avg 15 s, **33.0% viewed** (weak hold, low views; abstract "did you win?" packaging, no number).
+
+## Daily scores 2026-12-02 (cloud, 8:15 am CT)
+- 48 h · Short "Lil Bro Has $6 on Cyber Monday (Pay in 4 Trap)" (HLci5FjLr38, 44.7 h): **232 views, 1 like, 0 comments**; analytics lag (1 view, avg 16 s, 33.4% viewed, not reliable yet). Posted at 12:30 pm CT Mon; far below the other Lil Bro Shorts (1,161-1,309) that went out at 6:30 pm.
+- 7 d · Short "Lil Bro Stacked 5 Pay in 4s on Black Friday" (IPqHf_PLgR4, 6.6 d): **1,212 views, 10 likes, 0 comments**, avg 42 s, **110.2% viewed** (replays; best hold on the channel). Lil Bro / S4 familiar-character format is the repeatable winner.
+- 7 d · EP07 Black Friday long-form (xaxnRq1Rc1M, 6.8 d): **3 views**, 0 likes, avg 33 s, **6.6% viewed** (n=3). Long-forms still get ~0 impressions at 7 subs.
+- 7 d · Short "Who Took $45.90 From My First Paycheck?!" (AZxw0lrKEpU, 7.8 d): **187 views, 4 likes, 0 comments**, avg 24 s, **55.7% viewed** (good hold, mid views).
