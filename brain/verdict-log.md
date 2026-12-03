@@ -247,3 +247,6 @@ Reviewed the contact sheets in `previews/ep04-review/`, the 12 frames in `previe
 - 7 d · Short "Lil Bro Stacked 5 Pay in 4s on Black Friday" (IPqHf_PLgR4, 6.6 d): **1,212 views, 10 likes, 0 comments**, avg 42 s, **110.2% viewed** (replays; best hold on the channel). Lil Bro / S4 familiar-character format is the repeatable winner.
 - 7 d · EP07 Black Friday long-form (xaxnRq1Rc1M, 6.8 d): **3 views**, 0 likes, avg 33 s, **6.6% viewed** (n=3). Long-forms still get ~0 impressions at 7 subs.
 - 7 d · Short "Who Took $45.90 From My First Paycheck?!" (AZxw0lrKEpU, 7.8 d): **187 views, 4 likes, 0 comments**, avg 24 s, **55.7% viewed** (good hold, mid views).
+
+## Daily scores 2026-12-03 (cloud, 8:25 am CT)
+- 7 d · Short "Black Friday Haul: $125 Due on Christmas?!" (pcX2nyvCaGE, 6.8 d): **44 views, 1 like, 0 comments**, avg 16 s, **39.2% viewed**. Weak hold and views; "$ due on date" haul packaging without the Lil Bro character underperforms (~1,200 for Lil Bro Shorts).
